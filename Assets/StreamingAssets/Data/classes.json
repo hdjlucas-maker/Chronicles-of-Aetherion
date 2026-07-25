@@ -1,0 +1,252 @@
+{
+  "classes": [
+    {
+      "id": "warrior",
+      "name": "Guerreiro",
+      "description": "Mestre do combate corpo a corpo, resistente e devastador.",
+      "lore": "Os Guerreiros de Aetherion foram os primeiros a enfrentar os exércitos de Malachar.",
+      "primaryResource": "stamina",
+      "playstyle": "Tank/DPS melee",
+      "allowedWeapons": [
+        "Sword",
+        "Axe",
+        "Mace",
+        "Spear",
+        "Shield"
+      ],
+      "allowedArmor": [
+        "Heavy",
+        "Medium"
+      ],
+      "baseStats": {
+        "health": 150,
+        "mana": 30,
+        "stamina": 120,
+        "strength": 18,
+        "agility": 10,
+        "intelligence": 6,
+        "defense": 15,
+        "attackSpeed": 1.0,
+        "critChance": 5.0
+      },
+      "perLevelStats": {
+        "health": 12,
+        "mana": 2,
+        "strength": 3,
+        "agility": 1,
+        "intelligence": 0.5
+      },
+      "skills": [
+        "war_b1_t1",
+        "war_b1_t2",
+        "war_b1_t3",
+        "war_b2_t1",
+        "war_b2_t2",
+        "war_b3_t1",
+        "war_b3_t2"
+      ]
+    },
+    {
+      "id": "mage",
+      "name": "Mago",
+      "description": "Conjurador de magias arcanas, frágil mas imensamente poderoso.",
+      "lore": "Os Magos guardam os segredos dos Sábios que esconderam as relíquias.",
+      "primaryResource": "mana",
+      "playstyle": "Ranged DPS/Control",
+      "allowedWeapons": [
+        "Staff",
+        "Wand",
+        "Tome"
+      ],
+      "allowedArmor": [
+        "Cloth",
+        "Light"
+      ],
+      "baseStats": {
+        "health": 70,
+        "mana": 200,
+        "stamina": 50,
+        "strength": 5,
+        "agility": 8,
+        "intelligence": 22,
+        "defense": 4,
+        "attackSpeed": 0.8,
+        "critChance": 8.0
+      },
+      "perLevelStats": {
+        "health": 5,
+        "mana": 15,
+        "strength": 0.5,
+        "agility": 1,
+        "intelligence": 4
+      },
+      "skills": [
+        "mag_b1_t1",
+        "mag_b1_t2",
+        "mag_b2_t1",
+        "mag_b3_t1"
+      ]
+    },
+    {
+      "id": "archer",
+      "name": "Arqueiro",
+      "description": "Especialista em combate à distância, ágil e preciso.",
+      "lore": "Os Arqueiros das Florestas Encantadas foram os olhos dos reinos durante a Grande Guerra.",
+      "primaryResource": "stamina",
+      "playstyle": "Ranged DPS/Mobility",
+      "allowedWeapons": [
+        "Bow",
+        "Crossbow",
+        "Dagger"
+      ],
+      "allowedArmor": [
+        "Light",
+        "Medium"
+      ],
+      "baseStats": {
+        "health": 90,
+        "mana": 60,
+        "stamina": 100,
+        "strength": 10,
+        "agility": 20,
+        "intelligence": 8,
+        "defense": 7,
+        "attackSpeed": 1.4,
+        "critChance": 12.0
+      },
+      "perLevelStats": {
+        "health": 7,
+        "mana": 4,
+        "strength": 1.5,
+        "agility": 3,
+        "intelligence": 1
+      },
+      "skills": [
+        "arc_b1_t1",
+        "arc_b2_t1",
+        "arc_b3_t1"
+      ]
+    },
+    {
+      "id": "rogue",
+      "name": "Ladino",
+      "description": "Mestre das sombras, veneno e golpes críticos devastadores.",
+      "lore": "Os Ladinos sobreviveram à queda dos reinos operando nas sombras.",
+      "primaryResource": "energy",
+      "playstyle": "Stealth/Burst DPS",
+      "allowedWeapons": [
+        "Dagger",
+        "Sword",
+        "Bow"
+      ],
+      "allowedArmor": [
+        "Light"
+      ],
+      "baseStats": {
+        "health": 80,
+        "mana": 50,
+        "stamina": 90,
+        "strength": 12,
+        "agility": 22,
+        "intelligence": 10,
+        "defense": 5,
+        "attackSpeed": 1.6,
+        "critChance": 18.0
+      },
+      "perLevelStats": {
+        "health": 6,
+        "mana": 3,
+        "strength": 2,
+        "agility": 3.5,
+        "intelligence": 1
+      },
+      "skills": [
+        "rog_b1_t1",
+        "rog_b2_t1",
+        "rog_b3_t1"
+      ]
+    },
+    {
+      "id": "paladin",
+      "name": "Paladino",
+      "description": "Guerreiro sagrado que combina combate e cura divina.",
+      "lore": "Os Paladinos são os últimos guardiões da Luz em Aetherion.",
+      "primaryResource": "faith",
+      "playstyle": "Tank/Support/Healer",
+      "allowedWeapons": [
+        "Sword",
+        "Mace",
+        "Shield",
+        "Holy Staff"
+      ],
+      "allowedArmor": [
+        "Heavy",
+        "Medium"
+      ],
+      "baseStats": {
+        "health": 130,
+        "mana": 80,
+        "stamina": 100,
+        "strength": 15,
+        "agility": 8,
+        "intelligence": 12,
+        "defense": 18,
+        "attackSpeed": 0.9,
+        "critChance": 6.0
+      },
+      "perLevelStats": {
+        "health": 10,
+        "mana": 6,
+        "strength": 2,
+        "agility": 0.8,
+        "intelligence": 1.5
+      },
+      "skills": [
+        "pal_b1_t1",
+        "pal_b2_t1",
+        "pal_b3_t1"
+      ]
+    },
+    {
+      "id": "necromancer",
+      "name": "Necromante",
+      "description": "Conjurador de mortos-vivos, drena vida e comanda exércitos de ossos.",
+      "lore": "Os Necromantes caminham na fronteira entre a vida e a morte.",
+      "primaryResource": "souls",
+      "playstyle": "Summoner/DoT/Drain",
+      "allowedWeapons": [
+        "Staff",
+        "Scythe",
+        "Tome",
+        "Wand"
+      ],
+      "allowedArmor": [
+        "Cloth",
+        "Light"
+      ],
+      "baseStats": {
+        "health": 85,
+        "mana": 180,
+        "stamina": 40,
+        "strength": 6,
+        "agility": 7,
+        "intelligence": 20,
+        "defense": 5,
+        "attackSpeed": 0.85,
+        "critChance": 10.0
+      },
+      "perLevelStats": {
+        "health": 6,
+        "mana": 12,
+        "strength": 0.5,
+        "agility": 0.8,
+        "intelligence": 3.5
+      },
+      "skills": [
+        "nec_b1_t1",
+        "nec_b2_t1",
+        "nec_b3_t1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "quests": [
+    {
+      "id": "Q001",
+      "title": "O Despertar",
+      "description": "Você acordou sem memória em um reino devastado. Descubra onde está e o que aconteceu.",
+      "giver": "Sistema",
+      "isMainQuest": true,
+      "loreContext": "Prólogo: Você desperta sem memória em um reino devastado. À sua frente existe apenas um caminho.",
+      "prerequisiteIds": [],
+      "objectives": [
+        { "id": "Q001_01", "description": "Explore os arredores das ruínas", "type": "ReachLocation", "targetId": "zone_ruins_01", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q001_02", "description": "Encontre um sobrevivente", "type": "TalkToNPC", "targetId": "npc_survivor_01", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q001_03", "description": "Leia o Capítulo 1 do Codex Aetherion", "type": "ReadLoreBook", "targetId": "lore_book_001", "requiredCount": 1, "currentCount": 0 }
+      ],
+      "reward": { "experience": 100, "gold": 50, "itemIds": ["item_rusty_sword", "item_leather_armor"], "loreBookIds": ["lore_book_002"] },
+      "status": "Active"
+    },
+    {
+      "id": "Q002",
+      "title": "A Primeira Relíquia",
+      "description": "Os sábios esconderam relíquias pelo mundo. Encontre a primeira delas na Fortaleza de Valdris.",
+      "giver": "npc_elder_01",
+      "isMainQuest": true,
+      "loreContext": "Os sábios reuniram suas últimas forças para esconder relíquias capazes de derrotar a escuridão.",
+      "prerequisiteIds": ["Q001"],
+      "objectives": [
+        { "id": "Q002_01", "description": "Chegue à Fortaleza de Valdris", "type": "ReachLocation", "targetId": "zone_valdris_fortress", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q002_02", "description": "Derrote o Cavaleiro Negro Eterno", "type": "DefeatBoss", "targetId": "boss_black_knight", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q002_03", "description": "Recupere a Espada da Aurora", "type": "FindRelic", "targetId": "relic_aurora_sword", "requiredCount": 1, "currentCount": 0 }
+      ],
+      "reward": { "experience": 500, "gold": 200, "itemIds": ["relic_aurora_sword"], "loreBookIds": ["lore_book_071"] },
+      "status": "Locked"
+    },
+    {
+      "id": "Q003",
+      "title": "O Exército das Trevas",
+      "description": "Orcs corrompidos estão atacando a vila. Proteja os sobreviventes.",
+      "giver": "npc_guard_01",
+      "isMainQuest": false,
+      "loreContext": "Seu exército era formado por orcs, trolls, aranhas gigantes e outras criaturas corrompidas.",
+      "prerequisiteIds": [],
+      "objectives": [
+        { "id": "Q003_01", "description": "Elimine 10 Orcs Corrompidos", "type": "KillCreature", "targetId": "creature_corrupted_orc", "requiredCount": 10, "currentCount": 0 },
+        { "id": "Q003_02", "description": "Fale com o Líder da Vila", "type": "TalkToNPC", "targetId": "npc_village_leader", "requiredCount": 1, "currentCount": 0 }
+      ],
+      "reward": { "experience": 200, "gold": 100, "itemIds": [], "loreBookIds": [] },
+      "status": "Available"
+    },
+    {
+      "id": "Q004",
+      "title": "Os Dragões Corrompidos",
+      "description": "Um dragão corrompido por Malachar está destruindo as aldeias ao norte. Encontre uma forma de purificá-lo ou destruí-lo.",
+      "giver": "npc_dragon_scholar",
+      "isMainQuest": false,
+      "loreContext": "Os dragões não foram destruídos — foram corrompidos. Talvez possam ser salvos.",
+      "prerequisiteIds": ["Q001"],
+      "objectives": [
+        { "id": "Q004_01", "description": "Investigue as aldeias destruídas", "type": "ReachLocation", "targetId": "zone_burned_village", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q004_02", "description": "Encontre o Cristal de Purificação", "type": "CollectItem", "targetId": "item_purification_crystal", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q004_03", "description": "Enfrente o Dragão Corrompido Ignarath", "type": "DefeatBoss", "targetId": "boss_ignarath", "requiredCount": 1, "currentCount": 0 }
+      ],
+      "reward": { "experience": 800, "gold": 400, "itemIds": ["item_dragon_scale_armor"], "loreBookIds": ["lore_book_002"] },
+      "status": "Locked"
+    },
+    {
+      "id": "Q005",
+      "title": "O Codex Perdido",
+      "description": "Encontre os 9 primeiros capítulos do Codex Aetherion espalhados pelo mundo.",
+      "giver": "npc_librarian_01",
+      "isMainQuest": false,
+      "loreContext": "Os livros de magia foram espalhados pelo mundo, protegidos por armadilhas e guardiões.",
+      "prerequisiteIds": [],
+      "objectives": [
+        { "id": "Q005_01", "description": "Encontre o Capítulo 1 do Codex", "type": "ReadLoreBook", "targetId": "lore_book_001", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q005_02", "description": "Encontre o Capítulo 2 do Codex", "type": "ReadLoreBook", "targetId": "lore_book_002", "requiredCount": 1, "currentCount": 0 },
+        { "id": "Q005_03", "description": "Encontre o Capítulo 3 do Codex", "type": "ReadLoreBook", "targetId": "lore_book_003", "requiredCount": 1, "currentCount": 0 }
+      ],
+      "reward": { "experience": 300, "gold": 150, "itemIds": ["item_mage_staff"], "loreBookIds": [] },
+      "status": "Available"
+    }
+  ]
+}

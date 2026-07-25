@@ -1,0 +1,497 @@
+[
+  {
+    "Id": "boss_01",
+    "Name": "Malachar the Undying",
+    "Title": "Lord of Shadowmere",
+    "Level": 20,
+    "MaxHealth": 15000,
+    "Arena": "Shadowmere Throne Room",
+    "Music": "boss_malachar",
+    "Lore": "Once a noble king, Malachar made a pact with the Void to achieve immortality. Now he rules Shadowmere as an undead tyrant.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Summons skeleton warriors, uses dark magic"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.6,
+        "Description": "Gains shadow form"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.3,
+        "Description": "Reveals phylactery"
+      }
+    ],
+    "Attacks": [
+      "Shadow Bolt",
+      "Summon Undead",
+      "Death Grip",
+      "Soul Drain",
+      "Void Explosion"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "GuaranteedDrops": [
+      "Void_Blade",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Malachar_Crown",
+    "XPReward": 5000,
+    "GoldReward": 2000
+  },
+  {
+    "Id": "boss_02",
+    "Name": "Ignaroth the Eternal Flame",
+    "Title": "Phoenix King",
+    "Level": 30,
+    "MaxHealth": 25000,
+    "Arena": "Volcano Summit",
+    "Music": "boss_ignaroth",
+    "Lore": "Ignaroth is the oldest phoenix, born from the first volcanic eruption of Aetherion.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Fire attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.5,
+        "Description": "Explodes and is reborn"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.2,
+        "Description": "Entire arena becomes lava"
+      }
+    ],
+    "Attacks": [
+      "Inferno Breath",
+      "Phoenix Dive",
+      "Meteor Rain",
+      "Rebirth Explosion",
+      "Solar Flare"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Water"
+    ],
+    "Resistances": [
+      "Fire",
+      "Light"
+    ],
+    "GuaranteedDrops": [
+      "Dragon_Scale",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Ignaroth_Feather",
+    "XPReward": 8000,
+    "GoldReward": 3000
+  },
+  {
+    "Id": "boss_03",
+    "Name": "Glacius the Frozen King",
+    "Title": "Ruler of Frostpeak",
+    "Level": 28,
+    "MaxHealth": 20000,
+    "Arena": "Glacial Palace",
+    "Music": "boss_glacius",
+    "Lore": "Glacius was a frost giant chieftain who absorbed the power of an ancient ice artifact.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Ice attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.5,
+        "Description": "Blizzard fills arena"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.2,
+        "Description": "Merges with the glacier"
+      }
+    ],
+    "Attacks": [
+      "Blizzard",
+      "Ice Spike",
+      "Freeze Breath",
+      "Glacial Slam",
+      "Absolute Zero"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [
+      "Ice",
+      "Physical"
+    ],
+    "GuaranteedDrops": [
+      "Ice",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Glacius_Crown",
+    "XPReward": 7000,
+    "GoldReward": 2500
+  },
+  {
+    "Id": "boss_04",
+    "Name": "Vorgath the Corrupted",
+    "Title": "Champion of the Void",
+    "Level": 40,
+    "MaxHealth": 35000,
+    "Arena": "Corruption Nexus",
+    "Music": "boss_vorgath",
+    "Lore": "Vorgath was the greatest warrior of Aethoria, until he was captured by the Void Emperor.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Physical attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.6,
+        "Description": "Gains void powers"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.3,
+        "Description": "Summons void rifts"
+      }
+    ],
+    "Attacks": [
+      "Corruption Strike",
+      "Void Rift",
+      "Chaos Slam",
+      "Soul Rend",
+      "Void Explosion"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Aether"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "GuaranteedDrops": [
+      "Corrupted_Sword",
+      "Void_Shard"
+    ],
+    "RareDrop": "Vorgath_Armor",
+    "XPReward": 12000,
+    "GoldReward": 5000
+  },
+  {
+    "Id": "boss_05",
+    "Name": "Zara the Archmage",
+    "Title": "Keeper of Crystalmere",
+    "Level": 35,
+    "MaxHealth": 22000,
+    "Arena": "Crystal Tower",
+    "Music": "boss_zara",
+    "Lore": "Zara is the most powerful mage in Aetherion, having studied magic for 300 years.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Elemental magic"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.5,
+        "Description": "Time magic"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.2,
+        "Description": "Aether overload"
+      }
+    ],
+    "Attacks": [
+      "Arcane Blast",
+      "Crystal Prison",
+      "Time Stop",
+      "Meteor Shower",
+      "Aether Nova"
+    ],
+    "Weaknesses": [
+      "Physical",
+      "Silence"
+    ],
+    "Resistances": [
+      "Magic",
+      "Fire",
+      "Ice"
+    ],
+    "GuaranteedDrops": [
+      "Mage_Staff",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Zara_Grimoire",
+    "XPReward": 10000,
+    "GoldReward": 4000
+  },
+  {
+    "Id": "boss_06",
+    "Name": "Durgin Ironheart",
+    "Title": "King of Deepstone",
+    "Level": 32,
+    "MaxHealth": 28000,
+    "Arena": "Deepstone Throne",
+    "Music": "boss_durgin",
+    "Lore": "Durgin is the dwarven king who delved too deep and awakened an ancient evil.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Hammer attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.6,
+        "Description": "Stone armor"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.3,
+        "Description": "Becomes a colossus"
+      }
+    ],
+    "Attacks": [
+      "Mountain Slam",
+      "Earthquake",
+      "Stone Throw",
+      "Lava Geyser",
+      "Colossus Stomp"
+    ],
+    "Weaknesses": [
+      "Magic",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Physical",
+      "Fire"
+    ],
+    "GuaranteedDrops": [
+      "Iron_Ingot",
+      "Gold_Ingot"
+    ],
+    "RareDrop": "Durgin_Hammer",
+    "XPReward": 9000,
+    "GoldReward": 3500
+  },
+  {
+    "Id": "boss_07",
+    "Name": "Sylvan the Corrupted Elder",
+    "Title": "Fallen Guardian of Thornwood",
+    "Level": 38,
+    "MaxHealth": 30000,
+    "Arena": "Ancient Grove",
+    "Music": "boss_sylvan",
+    "Lore": "Sylvan was the oldest ent in Aetherion, guardian of the ancient forest for millennia.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Root attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.5,
+        "Description": "Toxic spores"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.2,
+        "Description": "Void tendrils"
+      }
+    ],
+    "Attacks": [
+      "Root Slam",
+      "Spore Cloud",
+      "Vine Whip",
+      "Corruption Pulse",
+      "Ancient Wrath"
+    ],
+    "Weaknesses": [
+      "Fire",
+      "Axe",
+      "Holy"
+    ],
+    "Resistances": [
+      "Physical",
+      "Water"
+    ],
+    "GuaranteedDrops": [
+      "Wood_Oak",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Sylvan_Heart",
+    "XPReward": 11000,
+    "GoldReward": 4500
+  },
+  {
+    "Id": "boss_08",
+    "Name": "Admiral Crest the Drowned",
+    "Title": "Ghost Admiral of Tidehaven",
+    "Level": 25,
+    "MaxHealth": 18000,
+    "Arena": "Ghost Ship",
+    "Music": "boss_crest",
+    "Lore": "Admiral Crest was the greatest naval commander in Aetherion's history.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Cannon fire"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.5,
+        "Description": "Water attacks"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.2,
+        "Description": "Summons sea monster"
+      }
+    ],
+    "Attacks": [
+      "Cannon Barrage",
+      "Ghost Anchor",
+      "Tidal Wave",
+      "Summon Kraken",
+      "Maelstrom"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Physical",
+      "Water"
+    ],
+    "GuaranteedDrops": [
+      "Gold",
+      "Aether_Crystal"
+    ],
+    "RareDrop": "Crest_Compass",
+    "XPReward": 6000,
+    "GoldReward": 2500
+  },
+  {
+    "Id": "boss_09",
+    "Name": "Krag the Warlord",
+    "Title": "Conqueror of the Ashlands",
+    "Level": 45,
+    "MaxHealth": 40000,
+    "Arena": "Ashlands Fortress",
+    "Music": "boss_krag",
+    "Lore": "Krag is the most feared warlord in Aetherion, having conquered half the continent.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Berserker attacks"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.6,
+        "Description": "Calls his army"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.3,
+        "Description": "Berserker rage"
+      }
+    ],
+    "Attacks": [
+      "Berserker Rage",
+      "War Cry",
+      "Siege Cannon",
+      "Army Charge",
+      "Death Blow"
+    ],
+    "Weaknesses": [
+      "Magic"
+    ],
+    "Resistances": [
+      "Physical",
+      "Fire"
+    ],
+    "GuaranteedDrops": [
+      "Iron_Chestplate",
+      "Gold_Ingot"
+    ],
+    "RareDrop": "Krag_Axe",
+    "XPReward": 15000,
+    "GoldReward": 6000
+  },
+  {
+    "Id": "boss_10",
+    "Name": "The Void Emperor",
+    "Title": "Ruler of the Void Realm",
+    "Level": 60,
+    "MaxHealth": 100000,
+    "Arena": "Void Throne",
+    "Music": "boss_void_emperor",
+    "Lore": "The Void Emperor is the ultimate antagonist. An ancient being of pure void energy, he seeks to consume all of Aetherion.",
+    "Phases": [
+      {
+        "Phase": 1,
+        "HealthThreshold": 1.0,
+        "Description": "Void magic"
+      },
+      {
+        "Phase": 2,
+        "HealthThreshold": 0.7,
+        "Description": "Summons void copies of all bosses"
+      },
+      {
+        "Phase": 3,
+        "HealthThreshold": 0.4,
+        "Description": "Merges with the Void"
+      },
+      {
+        "Phase": 4,
+        "HealthThreshold": 0.1,
+        "Description": "Final form: pure void energy"
+      }
+    ],
+    "Attacks": [
+      "Void Annihilation",
+      "Reality Shatter",
+      "Void Singularity",
+      "Existence Erasure",
+      "Void Pulse"
+    ],
+    "Weaknesses": [
+      "Aether",
+      "Holy"
+    ],
+    "Resistances": [
+      "Everything except Aether"
+    ],
+    "GuaranteedDrops": [
+      "Void_Shard",
+      "Aether_Crystal",
+      "Dragon_Scale"
+    ],
+    "RareDrop": "Void_Emperor_Crown",
+    "XPReward": 100000,
+    "GoldReward": 50000
+  }
+]

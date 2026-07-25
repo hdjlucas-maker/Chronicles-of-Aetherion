@@ -1,0 +1,383 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 23
+  productGUID: a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 3
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: AetherionStudios
+  productName: Chronicles of Aetherion
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.05, g: 0.02, b: 0.1, a: 1}
+  m_ShowUnitySplashScreen: 0
+  m_ShowUnitySplashLogo: 0
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationZoom: 1
+  m_SplashScreenLogoAnimationZoom: 1
+  m_SplashScreenBackgroundLandscapeAspect: 1
+  m_SplashScreenBackgroundPortraitAspect: 1
+  m_SplashScreenBackgroundLandscapeUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenBackgroundPortraitUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenLogos: []
+  m_VirtualRealitySplashScreen: {fileID: 0}
+  m_HolographicTrackingLossScreen: {fileID: 0}
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_StereoRenderingPath: 0
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  mipStripping: 1
+  numberOfMipsStripped: 0
+  m_StackTraceTypes: 010000000100000001000000010000000100000001000000
+  iosShowActivityIndicatorOnLoading: -1
+  androidShowActivityIndicatorOnLoading: -1
+  displayResolutionDialog: 0
+  iosUseCustomAppBackgroundBehavior: 0
+  allowedAutorotateToPortrait: 1
+  allowedAutorotateToPortraitUpsideDown: 0
+  allowedAutorotateToLandscapeRight: 1
+  allowedAutorotateToLandscapeLeft: 1
+  useOSAutorotation: 1
+  use32BitDisplayBuffer: 1
+  preserveFramebufferAlpha: 0
+  disableDepthAndStencilBuffers: 0
+  androidStartInFullscreen: 1
+  androidRenderOutsideSafeArea: 1
+  androidUseSwappy: 1
+  androidBlitType: 0
+  androidResizableWindow: 0
+  androidDefaultWindowWidth: 1920
+  androidDefaultWindowHeight: 1080
+  androidMinimumWindowWidth: 400
+  androidMinimumWindowHeight: 300
+  androidFullscreenMode: 1
+  defaultIsNativeResolution: 1
+  macRetinaSupport: 1
+  runInBackground: 0
+  captureSingleScreen: 0
+  muteOtherAudioSources: 0
+  Prepare IOS For Recording: 0
+  Force IOS Speakers When Recording: 0
+  deferSystemGesturesMode: 0
+  hideHomeButton: 0
+  submitAnalytics: 0
+  usePlayerLog: 1
+  bakeCollisionMeshes: 1
+  forceSingleInstance: 0
+  useFlipModelSwapchain: 1
+  resizableWindow: 0
+  useMacAppStoreValidation: 0
+  macAppStoreCategory: public.app-category.games
+  gpuSkinning: 1
+  xboxPIXTextureCapture: 0
+  xboxEnableAvatar: 0
+  xboxEnableKinect: 0
+  xboxEnableKinectAutoTracking: 0
+  xboxEnableFitness: 0
+  visibleInBackground: 1
+  allowFullscreenSwitch: 1
+  fullscreenMode: 1
+  xboxSpeechDB: 0
+  xboxEnableHeadOrientation: 0
+  xboxEnableGuest: 0
+  xboxEnableKinectGesture: 0
+  xboxOneResolution: 0
+  xboxOneSResolution: 0
+  xboxOneXResolution: 3
+  xboxOneMonoLoggingLevel: 0
+  xboxOneLoggingLevel: 1
+  xboxOneDisableEsram: 0
+  xboxOneEnableTypeOptimization: 0
+  xboxOnePresentImmediateThreshold: 0
+  switchQueueCommandMemory: 1048576
+  switchQueueControlMemory: 16384
+  switchQueueComputeMemory: 262144
+  switchNVNShaderPoolsGranularity: 33554432
+  switchNVNDefaultPoolsGranularity: 16777216
+  switchNVNOtherPoolsGranularity: 16777216
+  switchNVNMaxPublicTextureIDCount: 0
+  switchNVNMaxPublicSamplerIDCount: 0
+  switchNVNGraphicsFirmwareMemory: 32
+  stadiaPresentMode: 0
+  stadiaTargetFramerate: 0
+  vulkanEnableSetSRGBWrite: 0
+  vulkanNumSwapchainBuffers: 3
+  vulkanEnableLateAcquireNextImage: 0
+  vulkanEnableCommandBufferRecycling: 1
+  m_SupportedAspectRatios:
+    4:3: 1
+    5:4: 1
+    16:10: 1
+    16:9: 1
+    Others: 1
+  bundleVersion: 0.1.0
+  preloadedAssets: []
+  metroInputSource: 0
+  wsaTransparentSwapchain: 0
+  m_HolographicPauseOnTrackingLoss: 1
+  xboxOneDisableKinectGpuReservation: 1
+  xboxOneEnable7thCore: 1
+  vrSettings:
+    cardboard:
+      depthFormat: 0
+      enableTransitionView: 0
+    daydream:
+      depthFormat: 0
+      useSustainedPerformanceMode: 0
+      enableVideoLayer: 0
+      useProtectedVideoMemory: 0
+      minimumSupportedHeadTracking: 0
+      maximumSupportedHeadTracking: 1
+    hololens:
+      depthFormat: 1
+      depthBufferSharingEnabled: 1
+    lumin:
+      depthFormat: 0
+      frameTiming: 0
+      enableGLCache: 0
+      glCacheMaxBlobSize: 524288
+      glCacheMaxFileSize: 8388608
+    oculus:
+      sharedDepthBuffer: 1
+      dashSupport: 1
+      lowOverheadMode: 0
+      optimizeBufferDiscards: 1
+      phaseSync: 0
+      v2Signing: 1
+      protectedContext: 0
+      focusAware: 1
+  openGLRequireES31: 0
+  openGLRequireES31AEP: 0
+  openGLRequireES32: 0
+  m_TemplateCustomTags: {}
+  mobileMTRendering:
+    Android: 1
+    iPhone: 1
+    tvOS: 1
+  m_BuildTargetBatching:
+  - m_BuildTarget: Android
+    m_Batching: 1
+  - m_BuildTarget: Standalone
+    m_Batching: 1
+  m_BuildTargetGraphicsAPIs:
+  - m_BuildTarget: AndroidPlayer
+    m_APIs: 160000000
+    m_Automatic: 0
+  m_BuildTargetVRSettings: []
+  openGLInsanityCheck: 0
+  iPhoneSdkVersion: 988
+  iOSTargetOSVersionString: 12.0
+  tvOSSdkVersion: 0
+  tvOSRequireExtendedGameController: 0
+  tvOSTargetOSVersionString: 12.0
+  uIPrerenderedIcon: 0
+  uIRequiresPersistentWiFi: 0
+  uIRequiresFullScreen: 1
+  uIStatusBarHidden: 1
+  uIExitOnSuspend: 0
+  uIStatusBarStyle: 0
+  appleTVSplashScreen: {fileID: 0}
+  appleTVSplashScreen2x: {fileID: 0}
+  tvOSSmallIconLayers: []
+  tvOSSmallIconLayers2x: []
+  tvOSLargeIconLayers: []
+  tvOSLargeIconLayers2x: []
+  tvOSTopShelfImageLayers: []
+  tvOSTopShelfImageLayers2x: []
+  tvOSTopShelfImageWideLayers: []
+  tvOSTopShelfImageWideLayers2x: []
+  iOSLaunchScreenType: 0
+  iOSLaunchScreenPortrait: {fileID: 0}
+  iOSLaunchScreenLandscape: {fileID: 0}
+  iOSLaunchScreenBackgroundColor:
+    serializedVersion: 2
+    rgba: 4278190080
+  iOSLaunchScreenFillPct: 100
+  iOSLaunchScreenSize: 100
+  iOSLaunchScreenCustomXibPath: 
+  iOSLaunchScreeniPadType: 0
+  iOSLaunchScreeniPadImage: {fileID: 0}
+  iOSLaunchScreeniPadBackgroundColor:
+    serializedVersion: 2
+    rgba: 4278190080
+  iOSLaunchScreeniPadFillPct: 100
+  iOSLaunchScreeniPadSize: 100
+  iOSLaunchScreeniPadCustomXibPath: 
+  iOSUseLaunchScreenStoryboard: 0
+  iOSLaunchScreenCustomStoryboardPath: 
+  iOSDeviceRequirements: []
+  iOSURLSchemes: []
+  iOSBackgroundModes: 0
+  iOSMetalForceHardShadows: 0
+  metalEditorSupport: 1
+  metalAPIValidation: 1
+  iOSRenderExtraFrameOnPause: 0
+  iOSAppInBackgroundBehavior: 0
+  iOSExtensionProjectReferences: []
+  iOSAllowHTTPDownload: 1
+  iOSCustomEntitlements: 
+  iOSRequireARKit: 0
+  iOSAutomaticallyDetectAndAddCapabilities: 1
+  appleEnableProMotion: 0
+  shaderPrecisionModel: 0
+  iPhoneSplashScreen: {fileID: 0}
+  iPhoneHighResSplashScreen: {fileID: 0}
+  iPhoneTallHighResSplashScreen: {fileID: 0}
+  iPhone47inSplashScreen: {fileID: 0}
+  iPhone55inPortraitSplashScreen: {fileID: 0}
+  iPhone55inLandscapeSplashScreen: {fileID: 0}
+  iPhone58inPortraitSplashScreen: {fileID: 0}
+  iPhone58inLandscapeSplashScreen: {fileID: 0}
+  iPadPortraitSplashScreen: {fileID: 0}
+  iPadHighResPortraitSplashScreen: {fileID: 0}
+  iPadLandscapeSplashScreen: {fileID: 0}
+  iPadHighResLandscapeSplashScreen: {fileID: 0}
+  iPhone65inPortraitSplashScreen: {fileID: 0}
+  iPhone65inLandscapeSplashScreen: {fileID: 0}
+  iPhone61inPortraitSplashScreen: {fileID: 0}
+  iPhone61inLandscapeSplashScreen: {fileID: 0}
+  iPhone67inPortraitSplashScreen: {fileID: 0}
+  iPhone67inLandscapeSplashScreen: {fileID: 0}
+  iPhone67in3PortraitSplashScreen: {fileID: 0}
+  iPhone67in3LandscapeSplashScreen: {fileID: 0}
+  iPad13inPortraitSplashScreen: {fileID: 0}
+  iPad13inLandscapeSplashScreen: {fileID: 0}
+  androidSplashScreen: {fileID: 0}
+  androidKeystoreName: 
+  androidKeyaliasName: 
+  androidBuildApkPerCpuArchitecture: 0
+  androidTVCompatibility: 0
+  androidGamepadSupportLevel: 0
+  androidMaxAspectRatio: 2.1
+  androidMinSdkVersion: 29
+  androidTargetSdkVersion: 34
+  androidSdkVersion: 0
+  androidBuildType: 0
+  androidPublicKeyModulus: 
+  androidPublicKeyExponent: 0
+  androidApkExpansionMainFileSize: 0
+  androidApkExpansionPatchFileSize: 0
+  androidInstallLocation: 1
+  androidInternetAccess: 1
+  androidEnableWrite: 0
+  androidVibrateOnTouch: 1
+  androidCreateShortcut: 0
+  androidEnableFilter: 1
+  androidEnableBanner: 0
+  androidUseLowLatencyAudioIfPossible: 0
+  androidSupportedABIs: 1
+  androidArchitecture: 1
+  androidBannerImage: {fileID: 0}
+  androidGamepadSupportLevel: 0
+  androidEnableGamepadSupport: 0
+  androidEnableGamepadSupportForTV: 0
+  androidEnableGamepadSupportForPhone: 0
+  androidEnableGamepadSupportForTablet: 0
+  androidEnableGamepadSupportForChromebook: 0
+  androidEnableGamepadSupportForDesktop: 0
+  androidEnableGamepadSupportForOther: 0
+  androidEnableGamepadSupportForAll: 0
+  androidEnableGamepadSupportForNone: 0
+  androidEnableGamepadSupportForUnknown: 0
+  androidEnableGamepadSupportForVR: 0
+  androidEnableGamepadSupportForAR: 0
+  androidEnableGamepadSupportForMR: 0
+  androidEnableGamepadSupportForXR: 0
+  androidEnableGamepadSupportForHMD: 0
+  androidEnableGamepadSupportForController: 0
+  androidEnableGamepadSupportForKeyboard: 0
+  androidEnableGamepadSupportForMouse: 0
+  androidEnableGamepadSupportForTouch: 0
+  androidEnableGamepadSupportForPen: 0
+  androidEnableGamepadSupportForStylus: 0
+  androidEnableGamepadSupportForJoystick: 0
+  androidEnableGamepadSupportForGamepad: 0
+  androidEnableGamepadSupportForRemote: 0
+  androidEnableGamepadSupportForWheelchair: 0
+  androidEnableGamepadSupportForEyeTracker: 0
+  androidEnableGamepadSupportForHeadTracker: 0
+  androidEnableGamepadSupportForHandTracker: 0
+  androidEnableGamepadSupportForBodyTracker: 0
+  androidEnableGamepadSupportForFaceTracker: 0
+  androidEnableGamepadSupportForFingerTracker: 0
+  androidEnableGamepadSupportForToeTracker: 0
+  androidEnableGamepadSupportForLipTracker: 0
+  androidEnableGamepadSupportForEarTracker: 0
+  androidEnableGamepadSupportForNoseTracker: 0
+  androidEnableGamepadSupportForChinTracker: 0
+  androidEnableGamepadSupportForNeckTracker: 0
+  androidEnableGamepadSupportForShoulderTracker: 0
+  androidEnableGamepadSupportForElbowTracker: 0
+  androidEnableGamepadSupportForWristTracker: 0
+  androidEnableGamepadSupportForKneeTracker: 0
+  androidEnableGamepadSupportForAnkleTracker: 0
+  androidEnableGamepadSupportForHipTracker: 0
+  androidEnableGamepadSupportForSpineTracker: 0
+  androidEnableGamepadSupportForChestTracker: 0
+  androidEnableGamepadSupportForBackTracker: 0
+  androidEnableGamepadSupportForAbdomenTracker: 0
+  androidEnableGamepadSupportForPelvisTracker: 0
+  androidEnableGamepadSupportForThighTracker: 0
+  androidEnableGamepadSupportForCalfTracker: 0
+  androidEnableGamepadSupportForFootTracker: 0
+  androidEnableGamepadSupportForHandTracker: 0
+  androidEnableGamepadSupportForFingerTracker: 0
+  androidEnableGamepadSupportForToeTracker: 0
+  androidEnableGamepadSupportForLipTracker: 0
+  androidEnableGamepadSupportForEarTracker: 0
+  androidEnableGamepadSupportForNoseTracker: 0
+  androidEnableGamepadSupportForChinTracker: 0
+  androidEnableGamepadSupportForNeckTracker: 0
+  androidEnableGamepadSupportForShoulderTracker: 0
+  androidEnableGamepadSupportForElbowTracker: 0
+  androidEnableGamepadSupportForWristTracker: 0
+  androidEnableGamepadSupportForKneeTracker: 0
+  androidEnableGamepadSupportForAnkleTracker: 0
+  androidEnableGamepadSupportForHipTracker: 0
+  androidEnableGamepadSupportForSpineTracker: 0
+  androidEnableGamepadSupportForChestTracker: 0
+  androidEnableGamepadSupportForBackTracker: 0
+  androidEnableGamepadSupportForAbdomenTracker: 0
+  androidEnableGamepadSupportForPelvisTracker: 0
+  androidEnableGamepadSupportForThighTracker: 0
+  androidEnableGamepadSupportForCalfTracker: 0
+  androidEnableGamepadSupportForFootTracker: 0
+  androidSupportedABIs: 1
+  androidArchitecture: 1
+  androidScriptingBackend: 1
+  androidIl2CppCompilerConfiguration: 1
+  androidManagedStripping: 1
+  androidUseIncrementalGC: 1
+  androidTargetArchitectures: 1
+  androidSplashScreenScale: 0
+  androidKeystoreName: 
+  androidKeyaliasName: 
+  androidBuildApkPerCpuArchitecture: 0
+  androidTVCompatibility: 0
+  androidGamepadSupportLevel: 0
+  androidMaxAspectRatio: 2.1
+  androidMinSdkVersion: 29
+  androidTargetSdkVersion: 34

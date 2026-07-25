@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chronicles of Aetherion — Game Design Document</title>
+<meta name="description" content="GDD completo do jogo AAA Android Chronicles of Aetherion: voxel HD, exploração, sobrevivência, construção, universo original de fantasia medieval.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Rubik:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-logo">A</div>
+      <div class="brand-name">AETHERION<small>GAME DESIGN DOC</small></div>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="visao-geral.html">Visão Geral</a>
+      <a href="lore.html">Lore</a>
+      <a href="reinos.html">Reinos</a>
+      <a href="biomas.html">Biomas</a>
+      <a href="rpg.html">RPG</a>
+      <a href="criaturas.html">Criaturas</a>
+      <a href="chefoes.html">Chefões</a>
+      <a href="itens-craft.html">Itens & Craft</a>
+      <a href="npcs-mundo.html">NPCs & Mundo</a>
+      <a href="arquitetura.html">Arquitetura</a>
+      <a href="codigo.html">Código C#</a>
+      <a href="pipeline-roadmap.html">Pipeline</a>
+    </nav>
+  </div>
+</div>
+<div class="voxel-edge"></div>
+
+<header class="hero">
+  <div class="hero-tag">Documento de Design de Jogo · v1.0</div>
+  <h1>Chronicles of Aetherion</h1>
+  <p class="sub">Um RPG AAA para Android de exploração, sobrevivência e construção em voxel HD, ambientado num universo 100% original de fantasia medieval — um mundo vivo que respira mesmo quando você está offline.</p>
+  <div class="hero-meta">
+    <div><div class="n">200+</div><div class="l">Biomas</div></div>
+    <div><div class="n">12</div><div class="l">Reinos</div></div>
+    <div><div class="n">500+</div><div class="l">Criaturas</div></div>
+    <div><div class="n">40+</div><div class="l">Chefões</div></div>
+    <div><div class="n">2.000+</div><div class="l">Itens</div></div>
+    <div><div class="n">5.000+</div><div class="l">Receitas</div></div>
+    <div><div class="n">300+</div><div class="l">Capítulos</div></div>
+    <div><div class="n">100h+</div><div class="l">Campanha</div></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section">
+    <div class="eyebrow">Navegação do Documento</div>
+    <h2 class="section-title">Índice do GDD</h2>
+    <p class="section-sub">Este documento é dividido em 13 seções, cobrindo desde a visão criativa e a narrativa completa até a arquitetura técnica Unity 6 e o código C# funcional dos sistemas fundamentais.</p>
+
+    <div class="grid grid-3">
+      <a class="hub-card" href="visao-geral.html"><span class="num">01</span><span class="icon">🎯</span><h3>Visão Geral</h3><p>Conceito, pilares de design, público-alvo, USP, engine e stack tecnológico completo.</p></a>
+      <a class="hub-card" href="lore.html"><span class="num">02</span><span class="icon">📖</span><h3>Lore & Livro do Mundo</h3><p>Cronologia completa em 300+ capítulos: origem, guerras, corrupção, queda dos reis.</p></a>
+      <a class="hub-card" href="reinos.html"><span class="num">03</span><span class="icon">🏰</span><h3>Os 12 Reinos</h3><p>Geografia, política, cultura, facções e conflitos de cada reino do mundo de Aetherion.</p></a>
+      <a class="hub-card" href="biomas.html"><span class="num">04</span><span class="icon">🌲</span><h3>Biomas</h3><p>Catálogo de 200+ biomas com regras de geração procedural, recursos e perigos.</p></a>
+      <a class="hub-card" href="rpg.html"><span class="num">05</span><span class="icon">⚔️</span><h3>Sistema RPG</h3><p>Classes, árvore de habilidades, magias, talentos, atributos e progressão.</p></a>
+      <a class="hub-card" href="criaturas.html"><span class="num">06</span><span class="icon">🐉</span><h3>Criaturas</h3><p>50 criaturas detalhadas + estrutura de dados para as 500+ do bestiário.</p></a>
+      <a class="hub-card" href="chefoes.html"><span class="num">07</span><span class="icon">💀</span><h3>Chefões</h3><p>10 chefões detalhados com arenas, fases, músicas, cinemáticas e drops.</p></a>
+      <a class="hub-card" href="itens-craft.html"><span class="num">08</span><span class="icon">🛡️</span><h3>Itens & Craft</h3><p>2.000+ itens, armadilhas e sistema de crafting com 5.000+ receitas.</p></a>
+      <a class="hub-card" href="npcs-mundo.html"><span class="num">09</span><span class="icon">🧠</span><h3>NPCs & Mundo Vivo</h3><p>IA de NPCs com rotina, memória e emoções; simulação offline; 500+ missões.</p></a>
+      <a class="hub-card" href="arquitetura.html"><span class="num">10</span><span class="icon">🏗️</span><h3>Arquitetura Técnica</h3><p>Unity 6 + URP, DOTS, estrutura de pastas e organização dos sistemas.</p></a>
+      <a class="hub-card" href="codigo.html"><span class="num">11</span><span class="icon">💻</span><h3>Código C#</h3><p>Scripts completos: GameManager, VoxelEngine, WorldGenerator, CreatureAI e mais.</p></a>
+      <a class="hub-card" href="pipeline-roadmap.html"><span class="num">12</span><span class="icon">🚀</span><h3>Pipeline & Roadmap</h3><p>Pipeline de assets, plano de otimização mobile e roadmap de desenvolvimento.</p></a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow">A Essência do Jogo</div>
+    <h2 class="section-title">Pilares de Design</h2>
+    <div class="grid grid-4">
+      <div class="card"><h3>🌍 Exploração</h3><p>Um mundo procedural infinito de 200+ biomas e 1.000+ estruturas, recompensando a curiosidade a cada horizonte.</p></div>
+      <div class="card"><h3>🪓 Sobrevivência</h3><p>Fome, frio, clima extremo e criaturas noturnas. O ambiente é um antagonista tão real quanto qualquer chefe.</p></div>
+      <div class="card"><h3>🧱 Construção</h3><p>Voxels destrutíveis e colocáveis: erga fortalezas, cave masmorras, remodele o próprio terreno.</p></div>
+      <div class="card"><h3>🐲 Mundo Vivo</h3><p>Reinos guerreiam, reis morrem e dragões destroem fortalezas — mesmo com o jogo fechado.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow">Referências Criativas</div>
+    <h2 class="section-title">Inspirações</h2>
+    <p class="section-sub">Aetherion sintetiza o melhor de oito pilares do gênero, fundindo-os num único mundo coeso.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Jogo</th><th>O que herdamos</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Minecraft</strong></td><td>Construção voxel livre, blocos destrutíveis/colocáveis</td></tr>
+          <tr><td><strong>Terraria</strong></td><td>Curva de progressão baseada em tiers de material e boss gating</td></tr>
+          <tr><td><strong>Valheim</strong></td><td>Sobrevivência com biomas de dificuldade crescente e bosses de portão</td></tr>
+          <tr><td><strong>Elden Ring</strong></td><td>Chefões memoráveis com arenas, fases e lore ambiental</td></tr>
+          <tr><td><strong>Skyrim</strong></td><td>Exploração aberta, masmorras, lore por livros encontrados</td></tr>
+          <tr><td><strong>No Man's Sky</strong></td><td>Geração procedural de mundos, criaturas e estruturas</td></tr>
+          <tr><td><strong>RimWorld</strong></td><td>NPCs com necessidades, rotinas, relacionamentos e emoções</td></tr>
+          <tr><td><strong>Dwarf Fortress</strong></td><td>Simulação de mundo que evolui de forma autônoma</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Chronicles of Aetherion</strong> — Game Design Document · Documento técnico e criativo completo</p>
+    <p>Unity 6 · URP · Android 10+ · C# / DOTS · Universo original © Aetherion</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

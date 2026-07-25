@@ -1,0 +1,1782 @@
+[
+  {
+    "Id": "wolf",
+    "Name": "Forest Wolf",
+    "Category": "Beast",
+    "Level": 3,
+    "MaxHealth": 80,
+    "Damage": 12,
+    "Defense": 5,
+    "Speed": 6,
+    "XPValue": 30,
+    "GoldDrop": [
+      0,
+      5
+    ],
+    "Biomes": [
+      "forest"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [],
+    "Loot": [
+      {
+        "ItemId": "Raw_Meat",
+        "Chance": 0.8,
+        "Min": 1,
+        "Max": 2
+      },
+      {
+        "ItemId": "Leather",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 1
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Pack hunter of the northern forests."
+  },
+  {
+    "Id": "orc_warrior",
+    "Name": "Orc Warrior",
+    "Category": "Humanoid",
+    "Level": 8,
+    "MaxHealth": 200,
+    "Damage": 25,
+    "Defense": 15,
+    "Speed": 4,
+    "XPValue": 80,
+    "GoldDrop": [
+      5,
+      20
+    ],
+    "Biomes": [
+      "plains",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Holy"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Iron_Sword",
+        "Chance": 0.1,
+        "Min": 1,
+        "Max": 1
+      },
+      {
+        "ItemId": "Iron_Ingot",
+        "Chance": 0.4,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Brutal warriors of the Ashlands."
+  },
+  {
+    "Id": "skeleton",
+    "Name": "Skeleton",
+    "Category": "Undead",
+    "Level": 5,
+    "MaxHealth": 100,
+    "Damage": 15,
+    "Defense": 8,
+    "Speed": 3,
+    "XPValue": 40,
+    "GoldDrop": [
+      2,
+      10
+    ],
+    "Biomes": [
+      "ruins",
+      "dungeon"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Blunt"
+    ],
+    "Resistances": [
+      "Poison",
+      "Bleed"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Bone",
+        "Chance": 0.9,
+        "Min": 1,
+        "Max": 3
+      },
+      {
+        "ItemId": "Arrow",
+        "Chance": 0.3,
+        "Min": 5,
+        "Max": 15
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Animated bones of fallen warriors."
+  },
+  {
+    "Id": "zombie",
+    "Name": "Zombie",
+    "Category": "Undead",
+    "Level": 4,
+    "MaxHealth": 120,
+    "Damage": 12,
+    "Defense": 5,
+    "Speed": 2,
+    "XPValue": 35,
+    "GoldDrop": [
+      1,
+      8
+    ],
+    "Biomes": [
+      "ruins",
+      "swamp"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Raw_Meat",
+        "Chance": 0.6,
+        "Min": 1,
+        "Max": 2
+      },
+      {
+        "ItemId": "Bone",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 2
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Shambling undead driven by hunger."
+  },
+  {
+    "Id": "spider",
+    "Name": "Giant Spider",
+    "Category": "Beast",
+    "Level": 6,
+    "MaxHealth": 90,
+    "Damage": 18,
+    "Defense": 6,
+    "Speed": 7,
+    "XPValue": 50,
+    "GoldDrop": [
+      0,
+      8
+    ],
+    "Biomes": [
+      "forest",
+      "cave"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.7,
+        "Min": 1,
+        "Max": 2
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Venomous arachnid that ambushes prey."
+  },
+  {
+    "Id": "troll",
+    "Name": "Cave Troll",
+    "Category": "Giant",
+    "Level": 15,
+    "MaxHealth": 500,
+    "Damage": 45,
+    "Defense": 25,
+    "Speed": 3,
+    "XPValue": 200,
+    "GoldDrop": [
+      20,
+      60
+    ],
+    "Biomes": [
+      "cave",
+      "mountain"
+    ],
+    "Weaknesses": [
+      "Fire",
+      "Light"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Iron_Ingot",
+        "Chance": 0.5,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive cave dweller that regenerates in darkness."
+  },
+  {
+    "Id": "goblin",
+    "Name": "Goblin",
+    "Category": "Humanoid",
+    "Level": 2,
+    "MaxHealth": 50,
+    "Damage": 8,
+    "Defense": 3,
+    "Speed": 6,
+    "XPValue": 20,
+    "GoldDrop": [
+      1,
+      10
+    ],
+    "Biomes": [
+      "forest",
+      "cave"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [],
+    "Loot": [
+      {
+        "ItemId": "Gold",
+        "Chance": 0.8,
+        "Min": 1,
+        "Max": 10
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Cunning thieves that attack in packs."
+  },
+  {
+    "Id": "dragon_young",
+    "Name": "Young Dragon",
+    "Category": "Dragon",
+    "Level": 30,
+    "MaxHealth": 2000,
+    "Damage": 80,
+    "Defense": 50,
+    "Speed": 8,
+    "XPValue": 1000,
+    "GoldDrop": [
+      100,
+      300
+    ],
+    "Biomes": [
+      "mountain",
+      "volcano"
+    ],
+    "Weaknesses": [
+      "Ice"
+    ],
+    "Resistances": [
+      "Fire",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Dragon_Scale",
+        "Chance": 0.8,
+        "Min": 2,
+        "Max": 5
+      },
+      {
+        "ItemId": "Dragon_Bone",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "A juvenile dragon, still deadly."
+  },
+  {
+    "Id": "demon",
+    "Name": "Demon",
+    "Category": "Demon",
+    "Level": 20,
+    "MaxHealth": 600,
+    "Damage": 60,
+    "Defense": 30,
+    "Speed": 6,
+    "XPValue": 400,
+    "GoldDrop": [
+      50,
+      150
+    ],
+    "Biomes": [
+      "corrupted_land"
+    ],
+    "Weaknesses": [
+      "Holy"
+    ],
+    "Resistances": [
+      "Fire",
+      "Dark"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Corrupted_Shard",
+        "Chance": 0.9,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Servant of the Void Emperor."
+  },
+  {
+    "Id": "golem_stone",
+    "Name": "Stone Golem",
+    "Category": "Construct",
+    "Level": 18,
+    "MaxHealth": 800,
+    "Damage": 50,
+    "Defense": 60,
+    "Speed": 2,
+    "XPValue": 350,
+    "GoldDrop": [
+      30,
+      80
+    ],
+    "Biomes": [
+      "ruins",
+      "mountain"
+    ],
+    "Weaknesses": [
+      "Magic",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Physical",
+      "Fire"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Stone",
+        "Chance": 1.0,
+        "Min": 5,
+        "Max": 15
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Ancient construct animated by forgotten magic."
+  },
+  {
+    "Id": "bandit",
+    "Name": "Bandit",
+    "Category": "Humanoid",
+    "Level": 7,
+    "MaxHealth": 150,
+    "Damage": 22,
+    "Defense": 12,
+    "Speed": 5,
+    "XPValue": 60,
+    "GoldDrop": [
+      10,
+      40
+    ],
+    "Biomes": [
+      "plains",
+      "forest"
+    ],
+    "Weaknesses": [],
+    "Resistances": [],
+    "Loot": [
+      {
+        "ItemId": "Gold",
+        "Chance": 0.9,
+        "Min": 5,
+        "Max": 30
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Outlaw preying on travelers."
+  },
+  {
+    "Id": "dark_knight",
+    "Name": "Dark Knight",
+    "Category": "Humanoid",
+    "Level": 25,
+    "MaxHealth": 700,
+    "Damage": 70,
+    "Defense": 45,
+    "Speed": 4,
+    "XPValue": 500,
+    "GoldDrop": [
+      80,
+      200
+    ],
+    "Biomes": [
+      "shadow_realm",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Light"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Corrupted_Shard",
+        "Chance": 0.6,
+        "Min": 2,
+        "Max": 4
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Fallen paladin consumed by darkness."
+  },
+  {
+    "Id": "giant",
+    "Name": "Stone Giant",
+    "Category": "Giant",
+    "Level": 35,
+    "MaxHealth": 3000,
+    "Damage": 100,
+    "Defense": 70,
+    "Speed": 3,
+    "XPValue": 1500,
+    "GoldDrop": [
+      200,
+      500
+    ],
+    "Biomes": [
+      "mountain"
+    ],
+    "Weaknesses": [
+      "Magic"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Stone",
+        "Chance": 1.0,
+        "Min": 20,
+        "Max": 50
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Ancient giant of the mountain peaks."
+  },
+  {
+    "Id": "serpent_giant",
+    "Name": "Giant Serpent",
+    "Category": "Beast",
+    "Level": 22,
+    "MaxHealth": 900,
+    "Damage": 65,
+    "Defense": 35,
+    "Speed": 7,
+    "XPValue": 600,
+    "GoldDrop": [
+      60,
+      150
+    ],
+    "Biomes": [
+      "swamp",
+      "desert"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Holy"
+    ],
+    "Resistances": [
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.8,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive serpent that constricts its prey."
+  },
+  {
+    "Id": "corrupted_beast",
+    "Name": "Corrupted Beast",
+    "Category": "Corrupted",
+    "Level": 28,
+    "MaxHealth": 1200,
+    "Damage": 85,
+    "Defense": 40,
+    "Speed": 6,
+    "XPValue": 800,
+    "GoldDrop": [
+      100,
+      250
+    ],
+    "Biomes": [
+      "corrupted_land"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Aether"
+    ],
+    "Resistances": [
+      "Dark",
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Corrupted_Shard",
+        "Chance": 1.0,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "A creature twisted by the Void's corruption."
+  },
+  {
+    "Id": "lich",
+    "Name": "Lich",
+    "Category": "Undead",
+    "Level": 40,
+    "MaxHealth": 2500,
+    "Damage": 90,
+    "Defense": 55,
+    "Speed": 4,
+    "XPValue": 2000,
+    "GoldDrop": [
+      300,
+      800
+    ],
+    "Biomes": [
+      "dungeon",
+      "shadow_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Dark",
+      "Ice",
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Void_Shard",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Undead sorcerer of immense power."
+  },
+  {
+    "Id": "harpy",
+    "Name": "Harpy",
+    "Category": "Beast",
+    "Level": 10,
+    "MaxHealth": 180,
+    "Damage": 28,
+    "Defense": 10,
+    "Speed": 9,
+    "XPValue": 90,
+    "GoldDrop": [
+      5,
+      20
+    ],
+    "Biomes": [
+      "mountain",
+      "sky_islands"
+    ],
+    "Weaknesses": [
+      "Lightning",
+      "Ice"
+    ],
+    "Resistances": [],
+    "Loot": [
+      {
+        "ItemId": "Feather",
+        "Chance": 0.9,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Winged creature that dives from above."
+  },
+  {
+    "Id": "minotaur",
+    "Name": "Minotaur",
+    "Category": "Humanoid",
+    "Level": 20,
+    "MaxHealth": 700,
+    "Damage": 60,
+    "Defense": 35,
+    "Speed": 5,
+    "XPValue": 450,
+    "GoldDrop": [
+      50,
+      120
+    ],
+    "Biomes": [
+      "dungeon",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Magic"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.7,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Half-man, half-bull guardian of labyrinths."
+  },
+  {
+    "Id": "vampire",
+    "Name": "Vampire",
+    "Category": "Undead",
+    "Level": 30,
+    "MaxHealth": 1000,
+    "Damage": 75,
+    "Defense": 40,
+    "Speed": 8,
+    "XPValue": 900,
+    "GoldDrop": [
+      100,
+      300
+    ],
+    "Biomes": [
+      "shadow_realm",
+      "castle"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Sunlight",
+      "Fire"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Gold",
+        "Chance": 0.8,
+        "Min": 20,
+        "Max": 80
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Ancient undead that feeds on life force."
+  },
+  {
+    "Id": "phoenix",
+    "Name": "Phoenix",
+    "Category": "Elemental",
+    "Level": 45,
+    "MaxHealth": 3000,
+    "Damage": 110,
+    "Defense": 60,
+    "Speed": 10,
+    "XPValue": 3000,
+    "GoldDrop": [
+      500,
+      1000
+    ],
+    "Biomes": [
+      "volcano",
+      "sky_islands"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Water"
+    ],
+    "Resistances": [
+      "Fire",
+      "Light"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Aether_Crystal",
+        "Chance": 0.5,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Immortal fire bird reborn from its own ashes."
+  },
+  {
+    "Id": "wyvern",
+    "Name": "Wyvern",
+    "Category": "Dragon",
+    "Level": 25,
+    "MaxHealth": 1200,
+    "Damage": 75,
+    "Defense": 45,
+    "Speed": 9,
+    "XPValue": 800,
+    "GoldDrop": [
+      150,
+      400
+    ],
+    "Biomes": [
+      "mountain",
+      "dragon_realm"
+    ],
+    "Weaknesses": [
+      "Ice"
+    ],
+    "Resistances": [
+      "Fire",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Dragon_Scale",
+        "Chance": 0.6,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Two-legged dragon cousin with a venomous tail."
+  },
+  {
+    "Id": "elemental_fire",
+    "Name": "Fire Elemental",
+    "Category": "Elemental",
+    "Level": 18,
+    "MaxHealth": 400,
+    "Damage": 55,
+    "Defense": 20,
+    "Speed": 6,
+    "XPValue": 300,
+    "GoldDrop": [
+      20,
+      60
+    ],
+    "Biomes": [
+      "volcano"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Water"
+    ],
+    "Resistances": [
+      "Fire"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Glowstone_Dust",
+        "Chance": 0.8,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Living flame given form."
+  },
+  {
+    "Id": "elemental_ice",
+    "Name": "Ice Elemental",
+    "Category": "Elemental",
+    "Level": 18,
+    "MaxHealth": 400,
+    "Damage": 50,
+    "Defense": 25,
+    "Speed": 4,
+    "XPValue": 300,
+    "GoldDrop": [
+      20,
+      60
+    ],
+    "Biomes": [
+      "glacier"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [
+      "Ice"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Snowball",
+        "Chance": 1.0,
+        "Min": 3,
+        "Max": 8
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Frozen entity of the glacial wastes."
+  },
+  {
+    "Id": "treant",
+    "Name": "Ancient Treant",
+    "Category": "Plant",
+    "Level": 20,
+    "MaxHealth": 1000,
+    "Damage": 55,
+    "Defense": 50,
+    "Speed": 2,
+    "XPValue": 400,
+    "GoldDrop": [
+      10,
+      30
+    ],
+    "Biomes": [
+      "enchanted_forest"
+    ],
+    "Weaknesses": [
+      "Fire",
+      "Axe"
+    ],
+    "Resistances": [
+      "Physical",
+      "Water"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Wood_Oak",
+        "Chance": 1.0,
+        "Min": 5,
+        "Max": 15
+      }
+    ],
+    "Behavior": "Neutral",
+    "Description": "Ancient tree spirit that protects the forest."
+  },
+  {
+    "Id": "witch",
+    "Name": "Forest Witch",
+    "Category": "Humanoid",
+    "Level": 15,
+    "MaxHealth": 300,
+    "Damage": 45,
+    "Defense": 15,
+    "Speed": 5,
+    "XPValue": 200,
+    "GoldDrop": [
+      30,
+      80
+    ],
+    "Biomes": [
+      "swamp"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Poison",
+      "Magic"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Health_Potion_Medium",
+        "Chance": 0.4,
+        "Min": 1,
+        "Max": 2
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Practitioner of dark forest magic."
+  },
+  {
+    "Id": "necromancer_enemy",
+    "Name": "Necromancer",
+    "Category": "Humanoid",
+    "Level": 28,
+    "MaxHealth": 600,
+    "Damage": 70,
+    "Defense": 20,
+    "Speed": 4,
+    "XPValue": 600,
+    "GoldDrop": [
+      80,
+      200
+    ],
+    "Biomes": [
+      "ruins",
+      "dungeon"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Dark",
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Void_Shard",
+        "Chance": 0.3,
+        "Min": 1,
+        "Max": 2
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Sorcerer who commands the undead."
+  },
+  {
+    "Id": "sea_serpent",
+    "Name": "Sea Serpent",
+    "Category": "Beast",
+    "Level": 35,
+    "MaxHealth": 2500,
+    "Damage": 90,
+    "Defense": 55,
+    "Speed": 8,
+    "XPValue": 1500,
+    "GoldDrop": [
+      200,
+      500
+    ],
+    "Biomes": [
+      "ocean"
+    ],
+    "Weaknesses": [
+      "Lightning"
+    ],
+    "Resistances": [
+      "Water",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.8,
+        "Min": 5,
+        "Max": 10
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive serpent of the deep ocean."
+  },
+  {
+    "Id": "gargoyle",
+    "Name": "Gargoyle",
+    "Category": "Construct",
+    "Level": 16,
+    "MaxHealth": 350,
+    "Damage": 40,
+    "Defense": 40,
+    "Speed": 5,
+    "XPValue": 180,
+    "GoldDrop": [
+      15,
+      40
+    ],
+    "Biomes": [
+      "ruins",
+      "castle"
+    ],
+    "Weaknesses": [
+      "Magic",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Physical",
+      "Fire"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Stone",
+        "Chance": 0.8,
+        "Min": 3,
+        "Max": 8
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Stone guardian that comes alive at night."
+  },
+  {
+    "Id": "werewolf",
+    "Name": "Werewolf",
+    "Category": "Humanoid",
+    "Level": 22,
+    "MaxHealth": 600,
+    "Damage": 65,
+    "Defense": 30,
+    "Speed": 8,
+    "XPValue": 500,
+    "GoldDrop": [
+      40,
+      100
+    ],
+    "Biomes": [
+      "forest",
+      "plains"
+    ],
+    "Weaknesses": [
+      "Silver",
+      "Holy"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.7,
+        "Min": 2,
+        "Max": 4
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Human cursed to transform under the full moon."
+  },
+  {
+    "Id": "basilisk",
+    "Name": "Basilisk",
+    "Category": "Beast",
+    "Level": 32,
+    "MaxHealth": 1500,
+    "Damage": 80,
+    "Defense": 50,
+    "Speed": 5,
+    "XPValue": 1200,
+    "GoldDrop": [
+      150,
+      400
+    ],
+    "Biomes": [
+      "desert",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Mirror"
+    ],
+    "Resistances": [
+      "Poison",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.6,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Serpent whose gaze turns flesh to stone."
+  },
+  {
+    "Id": "chimera",
+    "Name": "Chimera",
+    "Category": "Beast",
+    "Level": 38,
+    "MaxHealth": 2000,
+    "Damage": 95,
+    "Defense": 55,
+    "Speed": 7,
+    "XPValue": 2000,
+    "GoldDrop": [
+      300,
+      700
+    ],
+    "Biomes": [
+      "ruins",
+      "mountain"
+    ],
+    "Weaknesses": [
+      "Ice"
+    ],
+    "Resistances": [
+      "Fire",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Dragon_Scale",
+        "Chance": 0.4,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Three-headed beast of lion, goat, and serpent."
+  },
+  {
+    "Id": "banshee",
+    "Name": "Banshee",
+    "Category": "Undead",
+    "Level": 25,
+    "MaxHealth": 500,
+    "Damage": 60,
+    "Defense": 10,
+    "Speed": 7,
+    "XPValue": 450,
+    "GoldDrop": [
+      50,
+      120
+    ],
+    "Biomes": [
+      "shadow_realm",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Light"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Void_Shard",
+        "Chance": 0.3,
+        "Min": 1,
+        "Max": 2
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Wailing spirit that drains life with its scream."
+  },
+  {
+    "Id": "cyclops",
+    "Name": "Cyclops",
+    "Category": "Giant",
+    "Level": 28,
+    "MaxHealth": 1800,
+    "Damage": 85,
+    "Defense": 60,
+    "Speed": 3,
+    "XPValue": 1000,
+    "GoldDrop": [
+      150,
+      400
+    ],
+    "Biomes": [
+      "mountain",
+      "cave"
+    ],
+    "Weaknesses": [
+      "Magic",
+      "Eye"
+    ],
+    "Resistances": [
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Stone",
+        "Chance": 1.0,
+        "Min": 10,
+        "Max": 25
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "One-eyed giant with devastating strength."
+  },
+  {
+    "Id": "shadow_wolf",
+    "Name": "Shadow Wolf",
+    "Category": "Beast",
+    "Level": 18,
+    "MaxHealth": 300,
+    "Damage": 45,
+    "Defense": 20,
+    "Speed": 9,
+    "XPValue": 200,
+    "GoldDrop": [
+      10,
+      30
+    ],
+    "Biomes": [
+      "shadow_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Light"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Corrupted_Shard",
+        "Chance": 0.6,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Wolf born from shadow magic."
+  },
+  {
+    "Id": "earth_golem",
+    "Name": "Earth Golem",
+    "Category": "Construct",
+    "Level": 25,
+    "MaxHealth": 1500,
+    "Damage": 70,
+    "Defense": 80,
+    "Speed": 2,
+    "XPValue": 700,
+    "GoldDrop": [
+      50,
+      150
+    ],
+    "Biomes": [
+      "mountain",
+      "plains"
+    ],
+    "Weaknesses": [
+      "Magic",
+      "Water"
+    ],
+    "Resistances": [
+      "Physical",
+      "Fire"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Stone",
+        "Chance": 1.0,
+        "Min": 10,
+        "Max": 20
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive golem of living earth."
+  },
+  {
+    "Id": "void_wraith",
+    "Name": "Void Wraith",
+    "Category": "Corrupted",
+    "Level": 45,
+    "MaxHealth": 1500,
+    "Damage": 100,
+    "Defense": 30,
+    "Speed": 8,
+    "XPValue": 2500,
+    "GoldDrop": [
+      400,
+      1000
+    ],
+    "Biomes": [
+      "void_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Aether"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Void_Shard",
+        "Chance": 0.8,
+        "Min": 2,
+        "Max": 5
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Pure manifestation of the Void."
+  },
+  {
+    "Id": "forest_sprite",
+    "Name": "Forest Sprite",
+    "Category": "Fae",
+    "Level": 5,
+    "MaxHealth": 60,
+    "Damage": 10,
+    "Defense": 5,
+    "Speed": 8,
+    "XPValue": 25,
+    "GoldDrop": [
+      0,
+      5
+    ],
+    "Biomes": [
+      "enchanted_forest"
+    ],
+    "Weaknesses": [
+      "Dark",
+      "Fire"
+    ],
+    "Resistances": [
+      "Nature",
+      "Water"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Apple",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Neutral",
+    "Description": "Tiny magical being of the forest."
+  },
+  {
+    "Id": "sand_worm",
+    "Name": "Sand Worm",
+    "Category": "Beast",
+    "Level": 30,
+    "MaxHealth": 2000,
+    "Damage": 80,
+    "Defense": 45,
+    "Speed": 6,
+    "XPValue": 1200,
+    "GoldDrop": [
+      100,
+      300
+    ],
+    "Biomes": [
+      "desert"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Fire",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Sand",
+        "Chance": 1.0,
+        "Min": 10,
+        "Max": 30
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive burrowing worm of the desert."
+  },
+  {
+    "Id": "frost_giant",
+    "Name": "Frost Giant",
+    "Category": "Giant",
+    "Level": 40,
+    "MaxHealth": 4000,
+    "Damage": 110,
+    "Defense": 75,
+    "Speed": 3,
+    "XPValue": 2500,
+    "GoldDrop": [
+      400,
+      1000
+    ],
+    "Biomes": [
+      "glacier"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [
+      "Ice",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Ice",
+        "Chance": 1.0,
+        "Min": 10,
+        "Max": 20
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Ancient giant of the frozen north."
+  },
+  {
+    "Id": "plague_rat",
+    "Name": "Plague Rat",
+    "Category": "Beast",
+    "Level": 3,
+    "MaxHealth": 40,
+    "Damage": 8,
+    "Defense": 2,
+    "Speed": 7,
+    "XPValue": 15,
+    "GoldDrop": [
+      0,
+      3
+    ],
+    "Biomes": [
+      "swamp",
+      "ruins"
+    ],
+    "Weaknesses": [
+      "Fire"
+    ],
+    "Resistances": [
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Raw_Meat",
+        "Chance": 0.5,
+        "Min": 1,
+        "Max": 1
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Disease-carrying rat of the sewers."
+  },
+  {
+    "Id": "corrupted_knight",
+    "Name": "Corrupted Knight",
+    "Category": "Corrupted",
+    "Level": 35,
+    "MaxHealth": 1800,
+    "Damage": 90,
+    "Defense": 65,
+    "Speed": 4,
+    "XPValue": 1800,
+    "GoldDrop": [
+      200,
+      500
+    ],
+    "Biomes": [
+      "corrupted_land"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Aether"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Corrupted_Shard",
+        "Chance": 0.8,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Once-noble knight consumed by corruption."
+  },
+  {
+    "Id": "aether_guardian",
+    "Name": "Aether Guardian",
+    "Category": "Construct",
+    "Level": 50,
+    "MaxHealth": 5000,
+    "Damage": 120,
+    "Defense": 80,
+    "Speed": 5,
+    "XPValue": 5000,
+    "GoldDrop": [
+      1000,
+      3000
+    ],
+    "Biomes": [
+      "sky_islands"
+    ],
+    "Weaknesses": [
+      "Void",
+      "Dark"
+    ],
+    "Resistances": [
+      "Aether",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Aether_Crystal",
+        "Chance": 1.0,
+        "Min": 5,
+        "Max": 10
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Ancient guardian of the Aether realm."
+  },
+  {
+    "Id": "swamp_toad",
+    "Name": "Giant Swamp Toad",
+    "Category": "Beast",
+    "Level": 8,
+    "MaxHealth": 200,
+    "Damage": 20,
+    "Defense": 15,
+    "Speed": 4,
+    "XPValue": 60,
+    "GoldDrop": [
+      2,
+      10
+    ],
+    "Biomes": [
+      "swamp"
+    ],
+    "Weaknesses": [
+      "Fire",
+      "Lightning"
+    ],
+    "Resistances": [
+      "Poison",
+      "Water"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Raw_Meat",
+        "Chance": 0.7,
+        "Min": 1,
+        "Max": 3
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Massive toad with a paralyzing tongue."
+  },
+  {
+    "Id": "cave_bat",
+    "Name": "Cave Bat",
+    "Category": "Beast",
+    "Level": 2,
+    "MaxHealth": 30,
+    "Damage": 6,
+    "Defense": 2,
+    "Speed": 8,
+    "XPValue": 10,
+    "GoldDrop": [
+      0,
+      2
+    ],
+    "Biomes": [
+      "cave",
+      "dungeon"
+    ],
+    "Weaknesses": [
+      "Light",
+      "Fire"
+    ],
+    "Resistances": [],
+    "Loot": [
+      {
+        "ItemId": "Leather",
+        "Chance": 0.4,
+        "Min": 1,
+        "Max": 1
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Blind bat that hunts by echolocation."
+  },
+  {
+    "Id": "lava_golem",
+    "Name": "Lava Golem",
+    "Category": "Elemental",
+    "Level": 35,
+    "MaxHealth": 2500,
+    "Damage": 95,
+    "Defense": 70,
+    "Speed": 3,
+    "XPValue": 1800,
+    "GoldDrop": [
+      200,
+      600
+    ],
+    "Biomes": [
+      "volcano"
+    ],
+    "Weaknesses": [
+      "Ice",
+      "Water"
+    ],
+    "Resistances": [
+      "Fire",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Obsidian",
+        "Chance": 0.8,
+        "Min": 3,
+        "Max": 8
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Golem formed from living magma."
+  },
+  {
+    "Id": "undead_dragon",
+    "Name": "Undead Dragon",
+    "Category": "Undead",
+    "Level": 55,
+    "MaxHealth": 8000,
+    "Damage": 150,
+    "Defense": 90,
+    "Speed": 7,
+    "XPValue": 8000,
+    "GoldDrop": [
+      2000,
+      5000
+    ],
+    "Biomes": [
+      "shadow_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Fire"
+    ],
+    "Resistances": [
+      "Dark",
+      "Ice",
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Dragon_Bone",
+        "Chance": 0.8,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Dragon raised from death by dark magic."
+  },
+  {
+    "Id": "void_emperor_minion",
+    "Name": "Void Minion",
+    "Category": "Corrupted",
+    "Level": 48,
+    "MaxHealth": 2000,
+    "Damage": 110,
+    "Defense": 60,
+    "Speed": 7,
+    "XPValue": 3000,
+    "GoldDrop": [
+      500,
+      1500
+    ],
+    "Biomes": [
+      "void_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Aether"
+    ],
+    "Resistances": [
+      "Dark",
+      "Physical"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Void_Shard",
+        "Chance": 1.0,
+        "Min": 3,
+        "Max": 6
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Direct servant of the Void Emperor."
+  },
+  {
+    "Id": "ancient_ent",
+    "Name": "Ancient Ent",
+    "Category": "Plant",
+    "Level": 42,
+    "MaxHealth": 6000,
+    "Damage": 120,
+    "Defense": 80,
+    "Speed": 2,
+    "XPValue": 4000,
+    "GoldDrop": [
+      300,
+      800
+    ],
+    "Biomes": [
+      "ancient_forest"
+    ],
+    "Weaknesses": [
+      "Fire",
+      "Axe"
+    ],
+    "Resistances": [
+      "Physical",
+      "Water"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Wood_Oak",
+        "Chance": 1.0,
+        "Min": 20,
+        "Max": 40
+      }
+    ],
+    "Behavior": "Neutral",
+    "Description": "The oldest living tree, guardian of the ancient forest."
+  },
+  {
+    "Id": "shadow_assassin",
+    "Name": "Shadow Assassin",
+    "Category": "Humanoid",
+    "Level": 38,
+    "MaxHealth": 800,
+    "Damage": 120,
+    "Defense": 25,
+    "Speed": 10,
+    "XPValue": 2000,
+    "GoldDrop": [
+      300,
+      800
+    ],
+    "Biomes": [
+      "shadow_realm"
+    ],
+    "Weaknesses": [
+      "Holy",
+      "Light"
+    ],
+    "Resistances": [
+      "Dark",
+      "Poison"
+    ],
+    "Loot": [
+      {
+        "ItemId": "Shadow_Dagger",
+        "Chance": 0.1,
+        "Min": 1,
+        "Max": 1
+      }
+    ],
+    "Behavior": "Aggressive",
+    "Description": "Elite assassin trained in shadow arts."
+  }
+]

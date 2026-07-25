@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lore & Livro do Mundo — Chronicles of Aetherion GDD v2</title>
+<meta name="description" content="Lore oficial de Chronicles of Aetherion: Crônicas do Reino das Sombras. História completa, prólogo, cronologia e capítulos do Codex Aetherion.">
+<meta name="author" content="Lucas.dev — https://lucascorrea-portfolio.vercel.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Rubik:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.lore-prologue{background:linear-gradient(135deg,rgba(80,20,20,0.55),rgba(20,10,40,0.7));border:1px solid rgba(200,100,60,0.4);border-radius:12px;padding:2.5rem;margin:2rem 0;position:relative;overflow:hidden;}
+.lore-prologue::before{content:'📜';position:absolute;top:1rem;right:1.5rem;font-size:3rem;opacity:0.15;}
+.lore-prologue blockquote{font-family:'Cinzel',serif;font-size:1.05rem;line-height:1.9;color:#e8d5b0;font-style:italic;margin:0;border:none;padding:0;}
+.lore-prologue blockquote p{margin-bottom:1rem;}
+.lore-prologue blockquote p:last-child{margin-bottom:0;}
+.chapter-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:1.5rem 1.75rem;margin-bottom:1.25rem;transition:border-color .2s;}
+.chapter-card:hover{border-color:rgba(200,160,80,0.4);}
+.chapter-num{font-family:'Cinzel',serif;font-size:0.75rem;color:#f0c060;letter-spacing:2px;text-transform:uppercase;margin-bottom:0.4rem;}
+.chapter-title{font-family:'Cinzel',serif;font-size:1.1rem;color:#e8d5b0;margin-bottom:0.6rem;}
+.chapter-body{font-size:0.95rem;line-height:1.8;color:#b0b8c8;}
+.era-header{background:linear-gradient(90deg,rgba(100,60,20,0.4),transparent);border-left:4px solid #f0c060;padding:1rem 1.5rem;margin:2.5rem 0 1.5rem;border-radius:0 8px 8px 0;}
+.era-header h3{font-family:'Cinzel',serif;font-size:1.3rem;color:#f0c060;margin:0 0 0.25rem;}
+.era-header p{font-size:0.9rem;color:#8090a8;margin:0;}
+.lore-quote{text-align:center;font-family:'Cinzel',serif;font-size:1.1rem;color:#c8a96e;font-style:italic;padding:2rem;border-top:1px solid rgba(255,255,255,0.08);border-bottom:1px solid rgba(255,255,255,0.08);margin:2rem 0;}
+.codex-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;margin:1.5rem 0;}
+.codex-era{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:1rem 1.25rem;}
+.codex-era h4{font-family:'Cinzel',serif;font-size:0.9rem;color:#f0c060;margin:0 0 0.5rem;}
+.codex-era ul{list-style:none;padding:0;margin:0;}
+.codex-era ul li{font-size:0.82rem;color:#8090a8;padding:0.2rem 0;border-bottom:1px solid rgba(255,255,255,0.05);}
+.codex-era ul li:last-child{border-bottom:none;}
+.lore-integration{background:rgba(20,60,40,0.3);border:1px solid rgba(60,160,80,0.3);border-radius:10px;padding:1.5rem;margin:1.5rem 0;}
+.lore-integration h4{color:#60d080;font-family:'Cinzel',serif;margin:0 0 0.75rem;}
+.lore-integration ul{margin:0;padding-left:1.25rem;}
+.lore-integration ul li{font-size:0.9rem;color:#a0c0a8;margin-bottom:0.4rem;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-logo">A</div>
+      <div class="brand-name">AETHERION<small>GAME DESIGN DOC v2</small></div>
+    </a>
+    <button class="menu-toggle" aria-label="Menu">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="visao-geral.html">Visão Geral</a>
+      <a href="lore.html" class="active">Lore</a>
+      <a href="reinos.html">Reinos</a>
+      <a href="biomas.html">Biomas</a>
+      <a href="rpg.html">RPG</a>
+      <a href="criaturas.html">Criaturas</a>
+      <a href="chefoes.html">Chefões</a>
+      <a href="itens-craft.html">Itens & Craft</a>
+      <a href="npcs-mundo.html">NPCs & Mundo</a>
+      <a href="arquitetura.html">Arquitetura</a>
+      <a href="codigo.html">Código C#</a>
+      <a href="pipeline-roadmap.html">Pipeline</a>
+    </nav>
+  </div>
+</div>
+<div class="voxel-edge"></div>
+
+<header class="hero" style="min-height:320px;">
+  <div class="hero-tag">Seção 02 · Lore & Narrativa Oficial · v2.0 · <a href="https://lucascorrea-portfolio.vercel.app/" target="_blank" rel="noopener" style="color:#f0c060;">Lucas.dev</a></div>
+  <h1>Lore & Livro do Mundo</h1>
+  <p class="sub">Crônicas do Reino das Sombras — A história oficial de Chronicles of Aetherion, com prólogo, cronologia completa e os primeiros capítulos do Codex Aetherion.</p>
+</header>
+
+<main class="wrap">
+
+  <!-- PRÓLOGO OFICIAL -->
+  <section class="section">
+    <div class="eyebrow">História Oficial</div>
+    <h2 class="section-title">Prólogo — Crônicas do Reino das Sombras</h2>
+    <p class="section-sub">Este é o texto canônico que abre o jogo, narrado durante a cutscene de introdução e exibido na tela de loading inicial.</p>
+
+    <div class="lore-prologue">
+      <blockquote>
+        <p>Muito antes dos homens erguerem castelos e cidades, o mundo era governado por antigos reis, magos e criaturas extraordinárias. Havia paz entre os povos, e os dragões voavam livremente pelos céus.</p>
+        <p>Mas, das profundezas da terra, surgiu um Senhor das Trevas. Seu exército era formado por orcs, trolls, aranhas gigantes e outras criaturas corrompidas. Em poucos anos, fortalezas caíram, florestas foram queimadas e montanhas se tornaram lares de monstros.</p>
+        <p>Os sábios reuniram suas últimas forças para esconder relíquias capazes de derrotar a escuridão. Espadas antigas, armaduras encantadas, anéis de poder e livros de magia foram espalhados pelo mundo, protegidos por armadilhas e guardiões.</p>
+        <p>Muitos heróis tentaram recuperar essas relíquias, mas nenhum retornou.</p>
+        <p>Agora, uma nova era começou.</p>
+        <p>Você desperta sem memória em um reino devastado. À sua frente existe apenas um caminho: explorar terras esquecidas, sobreviver aos perigos, enfrentar criaturas terríveis e descobrir a verdade por trás da queda do reino.</p>
+        <p>Cada castelo guarda um segredo. Cada caverna esconde um perigo. Cada vitória aproxima você da batalha final.</p>
+        <p>O destino do mundo está, mais uma vez, nas mãos de um único aventureiro.</p>
+      </blockquote>
+    </div>
+
+    <div class="lore-integration">
+      <h4>🔗 Integração nos Sistemas do Jogo</h4>
+      <ul>
+        <li><strong>Cutscene de Abertura:</strong> Narração em voz over com animação voxel — dragões voando, exército das trevas marchando, relíquias sendo escondidas, herói despertando</li>
+        <li><strong>Loading Screen Tips:</strong> Fragmentos do prólogo aparecem como dicas durante carregamento</li>
+        <li><strong>Quest Principal (Q001):</strong> "O Despertar" — missão inicial que contextualiza a amnésia do jogador</li>
+        <li><strong>Diálogos de NPCs:</strong> Aldeões referenciam "a queda do reino" e "os heróis que não voltaram"</li>
+        <li><strong>Livros Encontrados:</strong> Capítulos do Codex espalhados pelo mundo expandem cada parágrafo do prólogo</li>
+        <li><strong>Tela de Créditos:</strong> Prólogo exibido novamente ao final do jogo, com o desfecho do jogador</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CRONOLOGIA -->
+  <section class="section">
+    <div class="eyebrow">Cronologia do Mundo</div>
+    <h2 class="section-title">As Eras de Aetherion</h2>
+    <p class="section-sub">O mundo de Aetherion tem uma história de mais de 10.000 anos, dividida em 8 Eras. Cada era corresponde a um conjunto de capítulos do Codex Aetherion, encontrados durante a aventura.</p>
+
+    <div class="codex-index">
+      <div class="codex-era">
+        <h4>Era I — A Origem (Cap. 1–30)</h4>
+        <ul>
+          <li>Criação do mundo pelos Primeiros</li>
+          <li>Surgimento dos dragões</li>
+          <li>Os 12 reinos originais</li>
+          <li>A Grande Aliança</li>
+          <li>Primeiros magos e feiticeiros</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era II — Os Primeiros Reinos (Cap. 31–70)</h4>
+        <ul>
+          <li>Construção das grandes cidades</li>
+          <li>Guerras de fronteira</li>
+          <li>Descoberta da magia das runas</li>
+          <li>Tratado dos Dragões</li>
+          <li>Florescimento das artes</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era III — A Grande Guerra (Cap. 71–110)</h4>
+        <ul>
+          <li>Surgimento do Senhor das Trevas</li>
+          <li>Queda das primeiras fortalezas</li>
+          <li>Batalha dos Mil Guerreiros</li>
+          <li>Corrupção das florestas</li>
+          <li>Exércitos de orcs e trolls</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era IV — O Surgimento das Criaturas (Cap. 111–140)</h4>
+        <ul>
+          <li>Criaturas corrompidas emergem</li>
+          <li>Aranhas gigantes nas montanhas</li>
+          <li>Dragões corrompidos</li>
+          <li>Golems de pedra negra</li>
+          <li>Mortos-vivos nos cemitérios</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era V — A Corrupção (Cap. 141–170)</h4>
+        <ul>
+          <li>Escuridão se espalha</li>
+          <li>Sábios escondem as relíquias</li>
+          <li>Armadilhas e guardiões criados</li>
+          <li>Últimas cidades resistem</li>
+          <li>O Pacto dos Magos</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era VI — A Queda dos Reis (Cap. 171–210)</h4>
+        <ul>
+          <li>Reis assassinados ou corrompidos</li>
+          <li>Reinos fragmentados</li>
+          <li>Refugiados e exilados</li>
+          <li>Últimos heróis partem</li>
+          <li>Nenhum retorna</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era VII — O Silêncio (Cap. 211–260)</h4>
+        <ul>
+          <li>Décadas de escuridão</li>
+          <li>Vilas abandonadas</li>
+          <li>Criaturas dominam o mundo</li>
+          <li>Sobreviventes em ruínas</li>
+          <li>Lendas dos heróis perdidos</li>
+        </ul>
+      </div>
+      <div class="codex-era">
+        <h4>Era VIII — O Despertar (Cap. 261–300+)</h4>
+        <ul>
+          <li>O jogador desperta</li>
+          <li>Primeiros aliados encontrados</li>
+          <li>Relíquias redescobertass</li>
+          <li>Confronto final</li>
+          <li>O destino do mundo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAPÍTULOS DETALHADOS -->
+  <section class="section">
+    <div class="eyebrow">Codex Aetherion</div>
+    <h2 class="section-title">Capítulos Detalhados — Era I & II</h2>
+    <p class="section-sub">Os primeiros capítulos do Codex Aetherion, encontrados como livros físicos no mundo do jogo. Cada livro tem modelo 3D único, textura envelhecida e narração em voz over ao ser aberto.</p>
+
+    <div class="era-header">
+      <h3>⚡ Era I — A Origem do Mundo</h3>
+      <p>Capítulos 1 a 30 · Encontrados em ruínas antigas e templos esquecidos</p>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 1 · Codex Aetherion</div>
+      <div class="chapter-title">O Vazio e os Primeiros</div>
+      <div class="chapter-body">
+        <p>No princípio, havia apenas o Vazio — uma escuridão sem forma, sem tempo, sem propósito. Então, de algum lugar além da compreensão mortal, surgiram os Primeiros: seis seres de luz pura, cada um portando um fragmento da criação.</p>
+        <p>Aetherion, o mais poderoso deles, estendeu as mãos e moldou a terra. Onde seus dedos tocaram o Vazio, montanhas surgiram. Onde seu sopro aqueceu o ar, florestas brotaram. Onde suas lágrimas caíram, oceanos se formaram.</p>
+        <p>Os outros cinco Primeiros trouxeram o fogo, o vento, a vida, a magia e o tempo. Juntos, criaram um mundo de beleza incomparável — e o chamaram pelo nome de seu criador: Aetherion.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume I, encontrado nas Ruínas de Valdris</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 2 · Codex Aetherion</div>
+      <div class="chapter-title">O Nascimento dos Dragões</div>
+      <div class="chapter-body">
+        <p>Os Primeiros criaram os dragões como guardiões do mundo recém-nascido. Cada dragão nasceu de um elemento: os dragões de fogo das profundezas vulcânicas, os dragões de gelo dos picos eternos, os dragões de tempestade das nuvens mais altas.</p>
+        <p>Por milênios, os dragões voaram livremente pelos céus de Aetherion, mantendo o equilíbrio entre os elementos. Eles não eram criaturas de destruição — eram criaturas de ordem, de propósito, de harmonia.</p>
+        <p>Os maiores entre eles, os Dragões Ancestrais, podiam falar a língua dos Primeiros e conheciam os segredos da criação. Eram sábios, pacientes e imortais — até que a escuridão chegou.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume I, encontrado na Torre do Dragão Branco</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 3 · Codex Aetherion</div>
+      <div class="chapter-title">Os Primeiros Povos</div>
+      <div class="chapter-body">
+        <p>Depois dos dragões, os Primeiros criaram os povos mortais — não como servos, mas como companheiros. Os humanos receberam a capacidade de aprender e adaptar. Os elfos receberam a conexão com a natureza e a magia. Os anões receberam a força da terra e o dom da forja.</p>
+        <p>Por séculos, esses povos viveram em harmonia, aprendendo uns com os outros. Os humanos construíam cidades. Os elfos cultivavam florestas. Os anões escavavam montanhas. E os dragões observavam tudo, mantendo a paz.</p>
+        <p>Era uma era de ouro — uma era que nunca mais voltaria.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume I, encontrado na Biblioteca de Aelindra</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 4 · Codex Aetherion</div>
+      <div class="chapter-title">Os Doze Reinos</div>
+      <div class="chapter-body">
+        <p>Com o tempo, os povos se organizaram em doze reinos, cada um governado por um rei escolhido pelos Primeiros. Esses reis não eram apenas governantes — eram guardiões, responsáveis por manter o equilíbrio em suas terras.</p>
+        <p>Cada reino tinha sua própria magia, sua própria cultura, seus próprios segredos. O Reino de Valdris, ao norte, dominava o gelo e a forja. O Reino de Solara, ao sul, controlava o fogo e a luz. O Reino de Sylvara, a leste, era o lar das florestas encantadas e dos elfos mais antigos.</p>
+        <p>Por mil anos, os doze reinos viveram em paz relativa, unidos pela Grande Aliança — um pacto sagrado que prometia que nenhum reino atacaria outro enquanto os Primeiros observassem.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume II, encontrado no Arquivo Real de Solara</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 5 · Codex Aetherion</div>
+      <div class="chapter-title">A Descoberta da Magia das Runas</div>
+      <div class="chapter-body">
+        <p>Foi um anão chamado Thordak Pedra-de-Ferro quem primeiro descobriu as runas — símbolos gravados nas paredes das cavernas mais profundas, deixados pelos Primeiros como presentes para os mortais que fossem sábios o suficiente para encontrá-los.</p>
+        <p>As runas podiam fazer qualquer coisa: curar feridas, criar fogo, mover montanhas, falar com os mortos. Mas cada runa tinha um preço — quanto mais poderosa a magia, maior o custo para quem a usava.</p>
+        <p>Thordak compartilhou seu conhecimento com os outros reinos, e logo magos de todas as raças estudavam as runas. Academias foram construídas. Livros foram escritos. A magia floresceu.</p>
+        <p>Mas nem todos usavam as runas com sabedoria.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume II, encontrado na Academia de Magia de Valdris</em></p>
+      </div>
+    </div>
+
+    <div class="era-header">
+      <h3>🔥 Era III — A Grande Guerra</h3>
+      <p>Capítulos 71 a 110 · Encontrados em campos de batalha e fortalezas destruídas</p>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 71 · Codex Aetherion</div>
+      <div class="chapter-title">Das Profundezas, Ele Surgiu</div>
+      <div class="chapter-body">
+        <p>Ninguém sabe ao certo de onde ele veio. Alguns dizem que era um mago que foi longe demais em sua busca pelo poder. Outros dizem que era um dos Primeiros que se corrompeu. Outros ainda dizem que ele sempre existiu, esperando nas profundezas da terra, paciente como a própria escuridão.</p>
+        <p>O que todos concordam é que, no ano 3.847 da Era dos Reinos, algo despertou nas profundezas. Terremotos sacudiram o mundo. Vulcões que dormiam há séculos entraram em erupção. E das fissuras abertas na terra, criaturas nunca antes vistas emergiram — criaturas de sombra e ódio, lideradas por uma figura encoberta em escuridão.</p>
+        <p>Ele se chamava a si mesmo de Malachar, o Senhor das Trevas. E ele havia vindo para consumir o mundo.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume VII, encontrado nas Ruínas da Fortaleza de Ironhold</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 72 · Codex Aetherion</div>
+      <div class="chapter-title">O Exército das Trevas</div>
+      <div class="chapter-body">
+        <p>O exército de Malachar era diferente de qualquer coisa que o mundo havia visto. Orcs corrompidos pela escuridão, maiores e mais ferozes do que qualquer orc natural. Trolls de pedra negra que regeneravam feridas em segundos. Aranhas gigantes que teciam teias de sombra. Cavaleiros negros montados em dragões corrompidos.</p>
+        <p>Mas o mais aterrorizante eram os mortos-vivos — os corpos dos guerreiros caídos, levantados pela magia negra de Malachar para lutar contra seus próprios companheiros. Cada guerreiro morto em batalha se tornava mais um soldado no exército das trevas.</p>
+        <p>Em três anos, o exército de Malachar havia destruído quatro dos doze reinos. As fortalezas que haviam resistido por séculos caíam em dias. As florestas eram queimadas. As montanhas eram escavadas para criar masmorras.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume VII, encontrado no Memorial dos Caídos de Valdris</em></p>
+      </div>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 85 · Codex Aetherion</div>
+      <div class="chapter-title">O Plano dos Sábios</div>
+      <div class="chapter-body">
+        <p>Quando ficou claro que nenhum exército poderia derrotar Malachar em batalha aberta, os sábios dos reinos restantes se reuniram em segredo. Eram doze — um de cada reino — e eles sabiam que o tempo estava acabando.</p>
+        <p>Seu plano era simples em conceito, mas extraordinário em execução: criar relíquias de poder suficiente para destruir Malachar, e escondê-las pelo mundo, protegidas por armadilhas e guardiões, esperando por um herói digno de empunhá-las.</p>
+        <p>Por um ano, os doze sábios trabalharam sem parar. Forjaram espadas com o fogo dos dragões ancestrais. Encantaram armaduras com a magia das runas mais antigas. Criaram anéis que amplificavam o poder de seus portadores. Escreveram livros que continham o conhecimento de gerações.</p>
+        <p>Então, quando Malachar estava a apenas três dias de marcha da última cidade livre, os sábios espalharam as relíquias pelo mundo — e cada um deles morreu para selar os guardiões que as protegeriam.</p>
+        <p><em>— Fragmento do Codex Aetherion, Volume IX, encontrado na Câmara Secreta sob o Templo de Solara</em></p>
+      </div>
+    </div>
+
+    <div class="era-header">
+      <h3>🌑 Era VIII — O Despertar (Presente do Jogo)</h3>
+      <p>Capítulos 261 a 300+ · A história do jogador começa aqui</p>
+    </div>
+
+    <div class="chapter-card">
+      <div class="chapter-num">Capítulo 261 · Codex Aetherion</div>
+      <div class="chapter-title">O Despertar — Prólogo Jogável</div>
+      <div class="chapter-body">
+        <p>Você abre os olhos.</p>
+        <p>O céu acima de você é cinza, carregado de nuvens que nunca parecem se dissipar. Você está deitado em ruínas — pedras antigas cobertas de musgo, paredes que um dia foram parte de algo grandioso. Agora são apenas escombros.</p>
+        <p>Você não sabe seu nome. Não sabe de onde veio. Não sabe quanto tempo ficou inconsciente. Mas você sabe, de alguma forma que não consegue explicar, que algo importante depende de você.</p>
+        <p>Ao seu lado, há uma espada enferrujada e um escudo rachado. Na sua mão, há um fragmento de pedra com uma runa gravada — uma runa que você não reconhece, mas que parece pulsar com uma luz fraca, como se estivesse esperando por você.</p>
+        <p>Ao longe, você ouve o rugido de uma criatura. E mais perto, o som de passos — alguém, ou algo, se aproximando.</p>
+        <p>A aventura começa agora.</p>
+        <p><em>— Início da Quest Principal Q001: "O Despertar"</em></p>
+      </div>
+    </div>
+
+    <div class="lore-quote">
+      "Cada castelo guarda um segredo. Cada caverna esconde um perigo. Cada vitória aproxima você da batalha final."
+      <br><small style="color:#8090a8;font-size:0.85rem;font-style:normal;">— Prólogo de Chronicles of Aetherion</small>
+    </div>
+  </section>
+
+  <!-- RELÍQUIAS -->
+  <section class="section">
+    <div class="eyebrow">Objetos Centrais da Narrativa</div>
+    <h2 class="section-title">As Relíquias Escondidas</h2>
+    <p class="section-sub">As relíquias criadas pelos sábios são o objetivo central da campanha principal. Cada uma está escondida em uma região diferente do mundo, protegida por armadilhas e um guardião boss.</p>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Relíquia</th><th>Tipo</th><th>Localização</th><th>Guardião</th><th>Poder</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Espada da Aurora</strong></td><td>Arma</td><td>Fortaleza de Valdris (norte)</td><td>Cavaleiro Negro Eterno</td><td>Dano massivo contra mortos-vivos e corrompidos</td></tr>
+          <tr><td><strong>Armadura do Sol</strong></td><td>Armadura</td><td>Templo de Solara (sul)</td><td>Dragão Corrompido Ignarath</td><td>Imunidade a fogo e corrupção</td></tr>
+          <tr><td><strong>Anel da Floresta</strong></td><td>Acessório</td><td>Floresta Encantada de Sylvara</td><td>Aranha Rainha Vespira</td><td>Controle sobre criaturas naturais</td></tr>
+          <tr><td><strong>Escudo das Montanhas</strong></td><td>Escudo</td><td>Minas de Thordak (leste)</td><td>Golem Rei Granitus</td><td>Absorção de dano mágico</td></tr>
+          <tr><td><strong>Livro dos Primeiros</strong></td><td>Grimório</td><td>Biblioteca Perdida de Aelindra</td><td>Lich Arquimago Valdris</td><td>Acesso a magias dos Primeiros</td></tr>
+          <tr><td><strong>Coroa dos Reis</strong></td><td>Capacete</td><td>Palácio Submerso de Aquaris</td><td>Serpente Marinha Thalassa</td><td>Liderança de exércitos e NPCs aliados</td></tr>
+          <tr><td><strong>Botas do Vento</strong></td><td>Botas</td><td>Ilhas Flutuantes de Aerion</td><td>Grifo Ancião Zephyros</td><td>Velocidade e voo temporário</td></tr>
+          <tr><td><strong>Amuleto das Sombras</strong></td><td>Amuleto</td><td>Reino Sombrio de Umbra</td><td>Senhor das Sombras Noctis</td><td>Invisibilidade e viagem entre sombras</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LOADING TIPS -->
+  <section class="section">
+    <div class="eyebrow">Integração — Loading Screen</div>
+    <h2 class="section-title">Dicas de Loading Screen (Lore)</h2>
+    <p class="section-sub">Estas frases aparecem aleatoriamente durante os carregamentos, contextualizando a lore e dando dicas narrativas ao jogador.</p>
+
+    <div class="grid grid-2">
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Os dragões não foram destruídos — foram corrompidos. Procure a verdade nas cavernas mais profundas."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Os sábios morreram para proteger as relíquias. Honre seu sacrifício encontrando-as."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Malachar não pode ser derrotado com força bruta. Você precisará das oito relíquias."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Cada NPC que você encontra tem uma história. Ouça-os — eles guardam segredos do mundo antigo."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"As armadilhas nos castelos foram criadas pelos próprios sábios. Elas protegem as relíquias — e você."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Os heróis que vieram antes de você não falharam por falta de coragem. Falharam por falta de conhecimento."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"O mundo continua vivendo mesmo quando você descansa. Reinos caem. Dragões atacam. Volte logo."</p></div>
+      <div class="card"><p style="font-style:italic;color:#c8a96e;">"Sua amnésia não é acidente. Alguém não quer que você se lembre de quem você é."</p></div>
+    </div>
+  </section>
+
+  <div class="page-nav">
+    <a href="visao-geral.html" class="btn-prev">← Visão Geral</a>
+    <a href="reinos.html" class="btn-next">Os 12 Reinos →</a>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>Chronicles of Aetherion</strong> — "Crônicas do Reino das Sombras" · Game Design Document v2.0</p>
+    <p>Unity 6 · URP · Android 10+ · C# / DOTS · Universo original © Aetherion</p>
+    <p style="margin-top:0.75rem;padding-top:0.75rem;border-top:1px solid rgba(255,255,255,0.1);">
+      Criado por <a href="https://lucascorrea-portfolio.vercel.app/" target="_blank" rel="noopener" style="color:#f0c060;font-weight:600;text-decoration:none;">Lucas.dev</a>
+      &nbsp;·&nbsp; <a href="https://lucascorrea-portfolio.vercel.app/" target="_blank" rel="noopener" style="color:#a0b8d0;font-size:0.85rem;">lucascorrea-portfolio.vercel.app</a>
+    </p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

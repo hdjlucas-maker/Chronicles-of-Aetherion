@@ -1,0 +1,2560 @@
+[
+  {
+    "Id": "oak_forest",
+    "Name": "Oak Forest",
+    "Family": "Forest",
+    "Temperature": -6.3,
+    "Humidity": 0.08,
+    "Elevation": 114.4,
+    "SpawnableCreatures": [
+      "zombie",
+      "undead_dragon",
+      "werewolf"
+    ],
+    "StructureChance": 0.176,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.35,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "pine_forest",
+    "Name": "Pine Forest",
+    "Family": "Forest",
+    "Temperature": 33.7,
+    "Humidity": 0.52,
+    "Elevation": 71.0,
+    "SpawnableCreatures": [
+      "forest_sprite",
+      "dragon_young",
+      "skeleton",
+      "spider",
+      "skeleton"
+    ],
+    "StructureChance": 0.05,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.35,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "birch_forest",
+    "Name": "Birch Forest",
+    "Family": "Forest",
+    "Temperature": 0.3,
+    "Humidity": 0.39,
+    "Elevation": 68.2,
+    "SpawnableCreatures": [
+      "wolf",
+      "shadow_assassin",
+      "void_wraith"
+    ],
+    "StructureChance": 0.114,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.02,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "dark_forest",
+    "Name": "Dark Forest",
+    "Family": "Forest",
+    "Temperature": 33.8,
+    "Humidity": 0.25,
+    "Elevation": 67.6,
+    "SpawnableCreatures": [
+      "elemental_fire",
+      "zombie",
+      "ancient_ent",
+      "ancient_ent",
+      "harpy",
+      "sand_worm"
+    ],
+    "StructureChance": 0.031,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.26,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "bamboo_forest",
+    "Name": "Bamboo Forest",
+    "Family": "Forest",
+    "Temperature": -20.0,
+    "Humidity": 0.08,
+    "Elevation": 142.2,
+    "SpawnableCreatures": [
+      "demon",
+      "werewolf",
+      "sea_serpent",
+      "earth_golem"
+    ],
+    "StructureChance": 0.191,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.35,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "jungle",
+    "Name": "Jungle",
+    "Family": "Forest",
+    "Temperature": -17.3,
+    "Humidity": 0.87,
+    "Elevation": 151.1,
+    "SpawnableCreatures": [
+      "undead_dragon",
+      "elemental_ice",
+      "treant",
+      "corrupted_knight",
+      "treant",
+      "lava_golem"
+    ],
+    "StructureChance": 0.011,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.21,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "mangrove_forest",
+    "Name": "Mangrove Forest",
+    "Family": "Forest",
+    "Temperature": 17.5,
+    "Humidity": 0.27,
+    "Elevation": 69.0,
+    "SpawnableCreatures": [
+      "demon",
+      "chimera",
+      "orc_warrior",
+      "vampire",
+      "golem_stone"
+    ],
+    "StructureChance": 0.158,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.22,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "ancient_forest",
+    "Name": "Ancient Forest",
+    "Family": "Forest",
+    "Temperature": 2.8,
+    "Humidity": 0.38,
+    "Elevation": 72.2,
+    "SpawnableCreatures": [
+      "swamp_toad",
+      "skeleton",
+      "lava_golem",
+      "corrupted_beast",
+      "forest_sprite",
+      "necromancer_enemy"
+    ],
+    "StructureChance": 0.02,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.39,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "enchanted_forest",
+    "Name": "Enchanted Forest",
+    "Family": "Forest",
+    "Temperature": 12.0,
+    "Humidity": 0.84,
+    "Elevation": 71.9,
+    "SpawnableCreatures": [
+      "shadow_wolf",
+      "elemental_fire",
+      "orc_warrior",
+      "serpent_giant",
+      "ancient_ent"
+    ],
+    "StructureChance": 0.07,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.11,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "haunted_forest",
+    "Name": "Haunted Forest",
+    "Family": "Forest",
+    "Temperature": 15.3,
+    "Humidity": 0.51,
+    "Elevation": 14.3,
+    "SpawnableCreatures": [
+      "forest_sprite",
+      "goblin",
+      "shadow_wolf",
+      "swamp_toad",
+      "swamp_toad"
+    ],
+    "StructureChance": 0.154,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.43,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "crystal_forest",
+    "Name": "Crystal Forest",
+    "Family": "Forest",
+    "Temperature": 0.4,
+    "Humidity": 0.86,
+    "Elevation": 191.1,
+    "SpawnableCreatures": [
+      "wolf",
+      "sand_worm",
+      "harpy",
+      "forest_sprite",
+      "dragon_young"
+    ],
+    "StructureChance": 0.123,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.27,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "mushroom_forest",
+    "Name": "Mushroom Forest",
+    "Family": "Forest",
+    "Temperature": -6.3,
+    "Humidity": 0.94,
+    "Elevation": 165.0,
+    "SpawnableCreatures": [
+      "cyclops",
+      "zombie",
+      "sand_worm",
+      "sea_serpent",
+      "void_wraith"
+    ],
+    "StructureChance": 0.085,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.2,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "frozen_forest",
+    "Name": "Frozen Forest",
+    "Family": "Forest",
+    "Temperature": -18.5,
+    "Humidity": 0.34,
+    "Elevation": 7.5,
+    "SpawnableCreatures": [
+      "dark_knight",
+      "shadow_assassin",
+      "ancient_ent",
+      "corrupted_beast"
+    ],
+    "StructureChance": 0.06,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.02,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "corrupted_forest",
+    "Name": "Corrupted Forest",
+    "Family": "Forest",
+    "Temperature": 13.0,
+    "Humidity": 0.48,
+    "Elevation": 178.0,
+    "SpawnableCreatures": [
+      "elemental_ice",
+      "wyvern",
+      "chimera"
+    ],
+    "StructureChance": 0.191,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.31,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "aether_forest",
+    "Name": "Aether Forest",
+    "Family": "Forest",
+    "Temperature": -5.3,
+    "Humidity": 0.01,
+    "Elevation": 40.8,
+    "SpawnableCreatures": [
+      "earth_golem",
+      "spider",
+      "basilisk"
+    ],
+    "StructureChance": 0.193,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.28,
+    "AmbientSound": "ambient_forest"
+  },
+  {
+    "Id": "grassland",
+    "Name": "Grassland",
+    "Family": "Plains",
+    "Temperature": 35.5,
+    "Humidity": 0.7,
+    "Elevation": 69.1,
+    "SpawnableCreatures": [
+      "lich",
+      "demon",
+      "golem_stone",
+      "void_wraith",
+      "corrupted_knight"
+    ],
+    "StructureChance": 0.173,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.22,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "savanna",
+    "Name": "Savanna",
+    "Family": "Plains",
+    "Temperature": -2.0,
+    "Humidity": 0.88,
+    "Elevation": 71.8,
+    "SpawnableCreatures": [
+      "swamp_toad",
+      "corrupted_beast",
+      "elemental_fire",
+      "skeleton",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.115,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.33,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "meadow",
+    "Name": "Meadow",
+    "Family": "Plains",
+    "Temperature": -4.2,
+    "Humidity": 0.86,
+    "Elevation": 82.0,
+    "SpawnableCreatures": [
+      "dragon_young",
+      "sand_worm",
+      "wolf",
+      "shadow_wolf",
+      "frost_giant"
+    ],
+    "StructureChance": 0.163,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.47,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "flower_plains",
+    "Name": "Flower Plains",
+    "Family": "Plains",
+    "Temperature": 20.3,
+    "Humidity": 0.6,
+    "Elevation": 64.6,
+    "SpawnableCreatures": [
+      "earth_golem",
+      "shadow_wolf",
+      "harpy"
+    ],
+    "StructureChance": 0.178,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.31,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "windswept_plains",
+    "Name": "Windswept Plains",
+    "Family": "Plains",
+    "Temperature": -5.7,
+    "Humidity": 0.0,
+    "Elevation": 55.7,
+    "SpawnableCreatures": [
+      "chimera",
+      "goblin",
+      "corrupted_beast",
+      "minotaur"
+    ],
+    "StructureChance": 0.031,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.04,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "volcanic_plains",
+    "Name": "Volcanic Plains",
+    "Family": "Plains",
+    "Temperature": -15.5,
+    "Humidity": 0.29,
+    "Elevation": 23.0,
+    "SpawnableCreatures": [
+      "chimera",
+      "lich",
+      "void_wraith",
+      "wolf"
+    ],
+    "StructureChance": 0.041,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.04,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "corrupted_plains",
+    "Name": "Corrupted Plains",
+    "Family": "Plains",
+    "Temperature": 17.6,
+    "Humidity": 0.69,
+    "Elevation": 34.7,
+    "SpawnableCreatures": [
+      "aether_guardian",
+      "forest_sprite",
+      "goblin",
+      "sand_worm"
+    ],
+    "StructureChance": 0.094,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.3,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "aether_plains",
+    "Name": "Aether Plains",
+    "Family": "Plains",
+    "Temperature": 11.8,
+    "Humidity": 0.86,
+    "Elevation": 172.1,
+    "SpawnableCreatures": [
+      "lava_golem",
+      "orc_warrior",
+      "wyvern",
+      "vampire",
+      "werewolf",
+      "plague_rat"
+    ],
+    "StructureChance": 0.122,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.24,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "frozen_plains",
+    "Name": "Frozen Plains",
+    "Family": "Plains",
+    "Temperature": 3.0,
+    "Humidity": 0.27,
+    "Elevation": 95.8,
+    "SpawnableCreatures": [
+      "corrupted_knight",
+      "cyclops",
+      "void_emperor_minion",
+      "undead_dragon",
+      "banshee",
+      "lich"
+    ],
+    "StructureChance": 0.059,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.19,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "desert_plains",
+    "Name": "Desert Plains",
+    "Family": "Plains",
+    "Temperature": 14.3,
+    "Humidity": 0.43,
+    "Elevation": 195.8,
+    "SpawnableCreatures": [
+      "shadow_assassin",
+      "banshee",
+      "vampire",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.183,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.24,
+    "AmbientSound": "ambient_plains"
+  },
+  {
+    "Id": "rocky_mountains",
+    "Name": "Rocky Mountains",
+    "Family": "Mountain",
+    "Temperature": 37.3,
+    "Humidity": 0.02,
+    "Elevation": 159.9,
+    "SpawnableCreatures": [
+      "earth_golem",
+      "vampire",
+      "dark_knight",
+      "elemental_fire",
+      "void_emperor_minion"
+    ],
+    "StructureChance": 0.194,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.25,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "snowy_mountains",
+    "Name": "Snowy Mountains",
+    "Family": "Mountain",
+    "Temperature": 19.9,
+    "Humidity": 0.4,
+    "Elevation": 49.6,
+    "SpawnableCreatures": [
+      "shadow_wolf",
+      "wolf",
+      "corrupted_beast",
+      "spider",
+      "earth_golem",
+      "demon"
+    ],
+    "StructureChance": 0.129,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.44,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "volcanic_mountains",
+    "Name": "Volcanic Mountains",
+    "Family": "Mountain",
+    "Temperature": 18.8,
+    "Humidity": 0.03,
+    "Elevation": 142.2,
+    "SpawnableCreatures": [
+      "undead_dragon",
+      "werewolf",
+      "spider",
+      "skeleton"
+    ],
+    "StructureChance": 0.023,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.0,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "crystal_mountains",
+    "Name": "Crystal Mountains",
+    "Family": "Mountain",
+    "Temperature": -2.2,
+    "Humidity": 0.15,
+    "Elevation": 105.2,
+    "SpawnableCreatures": [
+      "serpent_giant",
+      "plague_rat",
+      "lich"
+    ],
+    "StructureChance": 0.147,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.48,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "floating_mountains",
+    "Name": "Floating Mountains",
+    "Family": "Mountain",
+    "Temperature": 5.5,
+    "Humidity": 0.96,
+    "Elevation": 62.0,
+    "SpawnableCreatures": [
+      "elemental_ice",
+      "void_emperor_minion",
+      "corrupted_beast",
+      "elemental_fire"
+    ],
+    "StructureChance": 0.191,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.44,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "shadow_mountains",
+    "Name": "Shadow Mountains",
+    "Family": "Mountain",
+    "Temperature": 28.1,
+    "Humidity": 0.66,
+    "Elevation": 162.1,
+    "SpawnableCreatures": [
+      "harpy",
+      "witch",
+      "phoenix"
+    ],
+    "StructureChance": 0.148,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.01,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "aether_peaks",
+    "Name": "Aether Peaks",
+    "Family": "Mountain",
+    "Temperature": -5.4,
+    "Humidity": 0.08,
+    "Elevation": 158.1,
+    "SpawnableCreatures": [
+      "harpy",
+      "skeleton",
+      "corrupted_beast",
+      "golem_stone",
+      "skeleton"
+    ],
+    "StructureChance": 0.025,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.31,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "giant_mountains",
+    "Name": "Giant Mountains",
+    "Family": "Mountain",
+    "Temperature": -13.9,
+    "Humidity": 0.33,
+    "Elevation": 91.9,
+    "SpawnableCreatures": [
+      "lich",
+      "earth_golem",
+      "skeleton"
+    ],
+    "StructureChance": 0.062,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.22,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "dragon_mountains",
+    "Name": "Dragon Mountains",
+    "Family": "Mountain",
+    "Temperature": 36.5,
+    "Humidity": 0.89,
+    "Elevation": 9.1,
+    "SpawnableCreatures": [
+      "golem_stone",
+      "golem_stone",
+      "skeleton"
+    ],
+    "StructureChance": 0.185,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.09,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "ancient_mountains",
+    "Name": "Ancient Mountains",
+    "Family": "Mountain",
+    "Temperature": -13.8,
+    "Humidity": 0.53,
+    "Elevation": 91.3,
+    "SpawnableCreatures": [
+      "forest_sprite",
+      "skeleton",
+      "banshee"
+    ],
+    "StructureChance": 0.04,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.23,
+    "AmbientSound": "ambient_mountain"
+  },
+  {
+    "Id": "sandy_desert",
+    "Name": "Sandy Desert",
+    "Family": "Desert",
+    "Temperature": -0.9,
+    "Humidity": 0.66,
+    "Elevation": 55.9,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "giant",
+      "aether_guardian",
+      "orc_warrior"
+    ],
+    "StructureChance": 0.109,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.27,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "red_desert",
+    "Name": "Red Desert",
+    "Family": "Desert",
+    "Temperature": 39.8,
+    "Humidity": 0.06,
+    "Elevation": 10.0,
+    "SpawnableCreatures": [
+      "bandit",
+      "golem_stone",
+      "earth_golem"
+    ],
+    "StructureChance": 0.185,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.03,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "salt_flats",
+    "Name": "Salt Flats",
+    "Family": "Desert",
+    "Temperature": -1.8,
+    "Humidity": 0.94,
+    "Elevation": 98.3,
+    "SpawnableCreatures": [
+      "aether_guardian",
+      "demon",
+      "banshee"
+    ],
+    "StructureChance": 0.137,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.41,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "oasis",
+    "Name": "Oasis",
+    "Family": "Desert",
+    "Temperature": 0.4,
+    "Humidity": 0.15,
+    "Elevation": 117.2,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "cave_bat",
+      "serpent_giant",
+      "troll",
+      "swamp_toad",
+      "sea_serpent"
+    ],
+    "StructureChance": 0.159,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.27,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "dune_sea",
+    "Name": "Dune Sea",
+    "Family": "Desert",
+    "Temperature": -9.1,
+    "Humidity": 0.03,
+    "Elevation": 20.4,
+    "SpawnableCreatures": [
+      "shadow_assassin",
+      "necromancer_enemy",
+      "chimera"
+    ],
+    "StructureChance": 0.107,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.2,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "corrupted_desert",
+    "Name": "Corrupted Desert",
+    "Family": "Desert",
+    "Temperature": 37.9,
+    "Humidity": 0.63,
+    "Elevation": 168.2,
+    "SpawnableCreatures": [
+      "chimera",
+      "earth_golem",
+      "earth_golem",
+      "necromancer_enemy"
+    ],
+    "StructureChance": 0.127,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.44,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "crystal_desert",
+    "Name": "Crystal Desert",
+    "Family": "Desert",
+    "Temperature": -13.0,
+    "Humidity": 0.25,
+    "Elevation": 89.1,
+    "SpawnableCreatures": [
+      "treant",
+      "shadow_assassin",
+      "zombie"
+    ],
+    "StructureChance": 0.102,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.34,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "bone_desert",
+    "Name": "Bone Desert",
+    "Family": "Desert",
+    "Temperature": 17.8,
+    "Humidity": 0.02,
+    "Elevation": 143.4,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "gargoyle",
+      "demon",
+      "zombie",
+      "spider"
+    ],
+    "StructureChance": 0.108,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.28,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "lava_desert",
+    "Name": "Lava Desert",
+    "Family": "Desert",
+    "Temperature": -14.9,
+    "Humidity": 0.82,
+    "Elevation": 147.3,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "goblin",
+      "corrupted_knight",
+      "giant"
+    ],
+    "StructureChance": 0.14,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.41,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "ancient_desert",
+    "Name": "Ancient Desert",
+    "Family": "Desert",
+    "Temperature": 19.8,
+    "Humidity": 0.09,
+    "Elevation": 165.8,
+    "SpawnableCreatures": [
+      "golem_stone",
+      "zombie",
+      "bandit",
+      "werewolf",
+      "earth_golem",
+      "golem_stone"
+    ],
+    "StructureChance": 0.158,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.23,
+    "AmbientSound": "ambient_desert"
+  },
+  {
+    "Id": "murky_swamp",
+    "Name": "Murky Swamp",
+    "Family": "Swamp",
+    "Temperature": -9.0,
+    "Humidity": 0.94,
+    "Elevation": 175.6,
+    "SpawnableCreatures": [
+      "spider",
+      "elemental_fire",
+      "werewolf",
+      "dragon_young",
+      "vampire"
+    ],
+    "StructureChance": 0.088,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.23,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "mangrove_swamp",
+    "Name": "Mangrove Swamp",
+    "Family": "Swamp",
+    "Temperature": -3.1,
+    "Humidity": 0.54,
+    "Elevation": 141.7,
+    "SpawnableCreatures": [
+      "vampire",
+      "cyclops",
+      "corrupted_beast",
+      "forest_sprite",
+      "orc_warrior"
+    ],
+    "StructureChance": 0.19,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.12,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "toxic_swamp",
+    "Name": "Toxic Swamp",
+    "Family": "Swamp",
+    "Temperature": 18.5,
+    "Humidity": 0.06,
+    "Elevation": 191.4,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "minotaur",
+      "treant"
+    ],
+    "StructureChance": 0.098,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.17,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "haunted_swamp",
+    "Name": "Haunted Swamp",
+    "Family": "Swamp",
+    "Temperature": 6.7,
+    "Humidity": 0.82,
+    "Elevation": 181.2,
+    "SpawnableCreatures": [
+      "chimera",
+      "giant",
+      "troll",
+      "aether_guardian",
+      "chimera"
+    ],
+    "StructureChance": 0.174,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.07,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "frozen_swamp",
+    "Name": "Frozen Swamp",
+    "Family": "Swamp",
+    "Temperature": 15.4,
+    "Humidity": 0.79,
+    "Elevation": 158.7,
+    "SpawnableCreatures": [
+      "demon",
+      "minotaur",
+      "shadow_assassin",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.152,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.34,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "corrupted_swamp",
+    "Name": "Corrupted Swamp",
+    "Family": "Swamp",
+    "Temperature": 21.7,
+    "Humidity": 0.04,
+    "Elevation": 42.9,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "spider",
+      "lava_golem",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.175,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.2,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "aether_swamp",
+    "Name": "Aether Swamp",
+    "Family": "Swamp",
+    "Temperature": 20.7,
+    "Humidity": 0.45,
+    "Elevation": 67.4,
+    "SpawnableCreatures": [
+      "lich",
+      "bandit",
+      "zombie",
+      "troll"
+    ],
+    "StructureChance": 0.193,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "ancient_swamp",
+    "Name": "Ancient Swamp",
+    "Family": "Swamp",
+    "Temperature": -17.1,
+    "Humidity": 0.97,
+    "Elevation": 165.8,
+    "SpawnableCreatures": [
+      "sea_serpent",
+      "corrupted_beast",
+      "corrupted_knight"
+    ],
+    "StructureChance": 0.039,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.48,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "mushroom_swamp",
+    "Name": "Mushroom Swamp",
+    "Family": "Swamp",
+    "Temperature": 12.6,
+    "Humidity": 0.08,
+    "Elevation": 21.9,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "werewolf",
+      "shadow_assassin",
+      "minotaur"
+    ],
+    "StructureChance": 0.148,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.27,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "crystal_swamp",
+    "Name": "Crystal Swamp",
+    "Family": "Swamp",
+    "Temperature": 37.1,
+    "Humidity": 0.22,
+    "Elevation": 64.5,
+    "SpawnableCreatures": [
+      "troll",
+      "lich",
+      "sea_serpent",
+      "treant",
+      "minotaur"
+    ],
+    "StructureChance": 0.122,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.48,
+    "AmbientSound": "ambient_swamp"
+  },
+  {
+    "Id": "shallow_ocean",
+    "Name": "Shallow Ocean",
+    "Family": "Ocean",
+    "Temperature": 32.2,
+    "Humidity": 0.59,
+    "Elevation": 136.4,
+    "SpawnableCreatures": [
+      "void_emperor_minion",
+      "forest_sprite",
+      "lich",
+      "corrupted_knight",
+      "cyclops"
+    ],
+    "StructureChance": 0.1,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.13,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "deep_ocean",
+    "Name": "Deep Ocean",
+    "Family": "Ocean",
+    "Temperature": -5.7,
+    "Humidity": 0.83,
+    "Elevation": 36.3,
+    "SpawnableCreatures": [
+      "necromancer_enemy",
+      "cyclops",
+      "lava_golem",
+      "orc_warrior",
+      "void_emperor_minion"
+    ],
+    "StructureChance": 0.093,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "coral_reef",
+    "Name": "Coral Reef",
+    "Family": "Ocean",
+    "Temperature": 3.3,
+    "Humidity": 0.12,
+    "Elevation": 135.3,
+    "SpawnableCreatures": [
+      "gargoyle",
+      "cyclops",
+      "wolf",
+      "earth_golem",
+      "wyvern"
+    ],
+    "StructureChance": 0.092,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.43,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "kelp_forest",
+    "Name": "Kelp Forest",
+    "Family": "Ocean",
+    "Temperature": -5.7,
+    "Humidity": 0.05,
+    "Elevation": 157.2,
+    "SpawnableCreatures": [
+      "lich",
+      "elemental_ice",
+      "harpy"
+    ],
+    "StructureChance": 0.108,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.26,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "abyssal_trench",
+    "Name": "Abyssal Trench",
+    "Family": "Ocean",
+    "Temperature": -18.9,
+    "Humidity": 0.1,
+    "Elevation": 124.4,
+    "SpawnableCreatures": [
+      "elemental_fire",
+      "necromancer_enemy",
+      "basilisk",
+      "wolf"
+    ],
+    "StructureChance": 0.066,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.5,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "frozen_ocean",
+    "Name": "Frozen Ocean",
+    "Family": "Ocean",
+    "Temperature": 11.2,
+    "Humidity": 0.8,
+    "Elevation": 131.6,
+    "SpawnableCreatures": [
+      "lava_golem",
+      "corrupted_knight",
+      "harpy",
+      "cave_bat",
+      "cave_bat",
+      "skeleton"
+    ],
+    "StructureChance": 0.011,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.19,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "corrupted_ocean",
+    "Name": "Corrupted Ocean",
+    "Family": "Ocean",
+    "Temperature": 23.9,
+    "Humidity": 0.13,
+    "Elevation": 129.9,
+    "SpawnableCreatures": [
+      "forest_sprite",
+      "corrupted_beast",
+      "vampire"
+    ],
+    "StructureChance": 0.177,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.11,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "aether_ocean",
+    "Name": "Aether Ocean",
+    "Family": "Ocean",
+    "Temperature": 30.5,
+    "Humidity": 0.94,
+    "Elevation": 147.0,
+    "SpawnableCreatures": [
+      "harpy",
+      "sea_serpent",
+      "gargoyle"
+    ],
+    "StructureChance": 0.159,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.5,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "volcanic_ocean",
+    "Name": "Volcanic Ocean",
+    "Family": "Ocean",
+    "Temperature": -8.6,
+    "Humidity": 0.88,
+    "Elevation": 186.0,
+    "SpawnableCreatures": [
+      "aether_guardian",
+      "elemental_ice",
+      "necromancer_enemy"
+    ],
+    "StructureChance": 0.124,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.03,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "ancient_ocean",
+    "Name": "Ancient Ocean",
+    "Family": "Ocean",
+    "Temperature": 2.6,
+    "Humidity": 0.24,
+    "Elevation": 121.5,
+    "SpawnableCreatures": [
+      "zombie",
+      "frost_giant",
+      "skeleton",
+      "goblin"
+    ],
+    "StructureChance": 0.068,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.38,
+    "AmbientSound": "ambient_ocean"
+  },
+  {
+    "Id": "cave_system",
+    "Name": "Cave System",
+    "Family": "Underground",
+    "Temperature": 6.9,
+    "Humidity": 0.86,
+    "Elevation": 199.2,
+    "SpawnableCreatures": [
+      "troll",
+      "golem_stone",
+      "cave_bat",
+      "forest_sprite",
+      "witch",
+      "troll"
+    ],
+    "StructureChance": 0.192,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.0,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "lava_caves",
+    "Name": "Lava Caves",
+    "Family": "Underground",
+    "Temperature": -3.4,
+    "Humidity": 1.0,
+    "Elevation": 114.6,
+    "SpawnableCreatures": [
+      "elemental_ice",
+      "harpy",
+      "minotaur",
+      "shadow_wolf",
+      "vampire"
+    ],
+    "StructureChance": 0.04,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.31,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "crystal_caves",
+    "Name": "Crystal Caves",
+    "Family": "Underground",
+    "Temperature": 23.0,
+    "Humidity": 0.89,
+    "Elevation": 175.5,
+    "SpawnableCreatures": [
+      "void_emperor_minion",
+      "banshee",
+      "dark_knight",
+      "shadow_assassin",
+      "chimera",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.13,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.07,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "mushroom_caves",
+    "Name": "Mushroom Caves",
+    "Family": "Underground",
+    "Temperature": 22.3,
+    "Humidity": 0.74,
+    "Elevation": 107.4,
+    "SpawnableCreatures": [
+      "shadow_assassin",
+      "dragon_young",
+      "cave_bat"
+    ],
+    "StructureChance": 0.057,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.49,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "ancient_ruins_underground",
+    "Name": "Ancient Ruins Underground",
+    "Family": "Underground",
+    "Temperature": 29.9,
+    "Humidity": 0.35,
+    "Elevation": 65.2,
+    "SpawnableCreatures": [
+      "banshee",
+      "lava_golem",
+      "golem_stone",
+      "basilisk"
+    ],
+    "StructureChance": 0.088,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.05,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "corrupted_underground",
+    "Name": "Corrupted Underground",
+    "Family": "Underground",
+    "Temperature": -17.9,
+    "Humidity": 0.54,
+    "Elevation": 174.5,
+    "SpawnableCreatures": [
+      "vampire",
+      "wyvern",
+      "elemental_fire"
+    ],
+    "StructureChance": 0.124,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.1,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "aether_underground",
+    "Name": "Aether Underground",
+    "Family": "Underground",
+    "Temperature": -12.7,
+    "Humidity": 0.26,
+    "Elevation": 144.4,
+    "SpawnableCreatures": [
+      "shadow_assassin",
+      "shadow_wolf",
+      "sand_worm",
+      "swamp_toad"
+    ],
+    "StructureChance": 0.188,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "giant_caves",
+    "Name": "Giant Caves",
+    "Family": "Underground",
+    "Temperature": 33.0,
+    "Humidity": 0.04,
+    "Elevation": 178.0,
+    "SpawnableCreatures": [
+      "elemental_fire",
+      "orc_warrior",
+      "gargoyle",
+      "cave_bat"
+    ],
+    "StructureChance": 0.063,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.49,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "dragon_caves",
+    "Name": "Dragon Caves",
+    "Family": "Underground",
+    "Temperature": 14.7,
+    "Humidity": 0.52,
+    "Elevation": 83.5,
+    "SpawnableCreatures": [
+      "cave_bat",
+      "goblin",
+      "void_emperor_minion",
+      "lava_golem",
+      "lava_golem"
+    ],
+    "StructureChance": 0.143,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.37,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "void_caves",
+    "Name": "Void Caves",
+    "Family": "Underground",
+    "Temperature": -15.1,
+    "Humidity": 0.62,
+    "Elevation": 98.2,
+    "SpawnableCreatures": [
+      "serpent_giant",
+      "serpent_giant",
+      "elemental_ice"
+    ],
+    "StructureChance": 0.055,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.07,
+    "AmbientSound": "ambient_underground"
+  },
+  {
+    "Id": "sky_islands",
+    "Name": "Sky Islands",
+    "Family": "Sky",
+    "Temperature": 4.7,
+    "Humidity": 0.18,
+    "Elevation": 161.1,
+    "SpawnableCreatures": [
+      "chimera",
+      "dark_knight",
+      "gargoyle",
+      "frost_giant",
+      "corrupted_beast",
+      "banshee"
+    ],
+    "StructureChance": 0.19,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.3,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "floating_ruins",
+    "Name": "Floating Ruins",
+    "Family": "Sky",
+    "Temperature": 5.3,
+    "Humidity": 0.93,
+    "Elevation": 147.6,
+    "SpawnableCreatures": [
+      "lich",
+      "gargoyle",
+      "lava_golem",
+      "corrupted_beast",
+      "orc_warrior"
+    ],
+    "StructureChance": 0.17,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.0,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "cloud_forest",
+    "Name": "Cloud Forest",
+    "Family": "Sky",
+    "Temperature": -18.3,
+    "Humidity": 0.45,
+    "Elevation": 64.3,
+    "SpawnableCreatures": [
+      "werewolf",
+      "wolf",
+      "goblin",
+      "cave_bat",
+      "banshee"
+    ],
+    "StructureChance": 0.098,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.35,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "aether_islands",
+    "Name": "Aether Islands",
+    "Family": "Sky",
+    "Temperature": 11.7,
+    "Humidity": 0.57,
+    "Elevation": 80.5,
+    "SpawnableCreatures": [
+      "shadow_assassin",
+      "golem_stone",
+      "shadow_wolf",
+      "dark_knight"
+    ],
+    "StructureChance": 0.127,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.28,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "storm_islands",
+    "Name": "Storm Islands",
+    "Family": "Sky",
+    "Temperature": -11.3,
+    "Humidity": 0.4,
+    "Elevation": 65.5,
+    "SpawnableCreatures": [
+      "orc_warrior",
+      "treant",
+      "zombie"
+    ],
+    "StructureChance": 0.048,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.11,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "crystal_sky",
+    "Name": "Crystal Sky",
+    "Family": "Sky",
+    "Temperature": 8.7,
+    "Humidity": 0.24,
+    "Elevation": 7.5,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "goblin",
+      "corrupted_knight",
+      "cave_bat",
+      "vampire"
+    ],
+    "StructureChance": 0.136,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.48,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "dragon_sky",
+    "Name": "Dragon Sky",
+    "Family": "Sky",
+    "Temperature": 14.0,
+    "Humidity": 0.08,
+    "Elevation": 194.3,
+    "SpawnableCreatures": [
+      "earth_golem",
+      "wolf",
+      "corrupted_knight"
+    ],
+    "StructureChance": 0.124,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.18,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "ancient_sky",
+    "Name": "Ancient Sky",
+    "Family": "Sky",
+    "Temperature": 11.6,
+    "Humidity": 0.16,
+    "Elevation": 177.9,
+    "SpawnableCreatures": [
+      "aether_guardian",
+      "lava_golem",
+      "troll"
+    ],
+    "StructureChance": 0.193,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "corrupted_sky",
+    "Name": "Corrupted Sky",
+    "Family": "Sky",
+    "Temperature": 39.1,
+    "Humidity": 0.33,
+    "Elevation": 87.2,
+    "SpawnableCreatures": [
+      "demon",
+      "sea_serpent",
+      "banshee"
+    ],
+    "StructureChance": 0.101,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.37,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "void_sky",
+    "Name": "Void Sky",
+    "Family": "Sky",
+    "Temperature": 11.3,
+    "Humidity": 0.62,
+    "Elevation": 47.4,
+    "SpawnableCreatures": [
+      "zombie",
+      "wolf",
+      "spider",
+      "orc_warrior",
+      "corrupted_knight"
+    ],
+    "StructureChance": 0.153,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.41,
+    "AmbientSound": "ambient_sky"
+  },
+  {
+    "Id": "ancient_ruins",
+    "Name": "Ancient Ruins",
+    "Family": "Ruins",
+    "Temperature": 15.5,
+    "Humidity": 0.54,
+    "Elevation": 47.8,
+    "SpawnableCreatures": [
+      "wyvern",
+      "golem_stone",
+      "witch",
+      "skeleton",
+      "phoenix"
+    ],
+    "StructureChance": 0.179,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.1,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "corrupted_ruins",
+    "Name": "Corrupted Ruins",
+    "Family": "Ruins",
+    "Temperature": 27.9,
+    "Humidity": 0.3,
+    "Elevation": 198.6,
+    "SpawnableCreatures": [
+      "zombie",
+      "cave_bat",
+      "treant",
+      "harpy",
+      "aether_guardian",
+      "forest_sprite"
+    ],
+    "StructureChance": 0.029,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.21,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "underwater_ruins",
+    "Name": "Underwater Ruins",
+    "Family": "Ruins",
+    "Temperature": -15.1,
+    "Humidity": 0.18,
+    "Elevation": 132.5,
+    "SpawnableCreatures": [
+      "demon",
+      "earth_golem",
+      "golem_stone",
+      "witch"
+    ],
+    "StructureChance": 0.052,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.14,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "sky_ruins",
+    "Name": "Sky Ruins",
+    "Family": "Ruins",
+    "Temperature": 39.1,
+    "Humidity": 0.92,
+    "Elevation": 94.0,
+    "SpawnableCreatures": [
+      "troll",
+      "golem_stone",
+      "minotaur",
+      "wyvern",
+      "gargoyle",
+      "treant"
+    ],
+    "StructureChance": 0.025,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.24,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "desert_ruins",
+    "Name": "Desert Ruins",
+    "Family": "Ruins",
+    "Temperature": 13.0,
+    "Humidity": 0.26,
+    "Elevation": 106.2,
+    "SpawnableCreatures": [
+      "harpy",
+      "elemental_ice",
+      "skeleton",
+      "treant",
+      "plague_rat",
+      "treant"
+    ],
+    "StructureChance": 0.154,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.34,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "forest_ruins",
+    "Name": "Forest Ruins",
+    "Family": "Ruins",
+    "Temperature": 37.9,
+    "Humidity": 0.46,
+    "Elevation": 197.1,
+    "SpawnableCreatures": [
+      "troll",
+      "shadow_wolf",
+      "goblin",
+      "elemental_ice",
+      "witch",
+      "giant"
+    ],
+    "StructureChance": 0.138,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.04,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "mountain_ruins",
+    "Name": "Mountain Ruins",
+    "Family": "Ruins",
+    "Temperature": 35.9,
+    "Humidity": 0.99,
+    "Elevation": 58.7,
+    "SpawnableCreatures": [
+      "bandit",
+      "wyvern",
+      "lich"
+    ],
+    "StructureChance": 0.185,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.21,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "swamp_ruins",
+    "Name": "Swamp Ruins",
+    "Family": "Ruins",
+    "Temperature": -1.1,
+    "Humidity": 0.28,
+    "Elevation": 10.6,
+    "SpawnableCreatures": [
+      "lava_golem",
+      "cyclops",
+      "demon"
+    ],
+    "StructureChance": 0.181,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.09,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "volcanic_ruins",
+    "Name": "Volcanic Ruins",
+    "Family": "Ruins",
+    "Temperature": 14.3,
+    "Humidity": 0.31,
+    "Elevation": 40.7,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "demon",
+      "elemental_fire",
+      "necromancer_enemy",
+      "goblin"
+    ],
+    "StructureChance": 0.035,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.33,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "void_ruins",
+    "Name": "Void Ruins",
+    "Family": "Ruins",
+    "Temperature": 13.8,
+    "Humidity": 0.52,
+    "Elevation": 152.5,
+    "SpawnableCreatures": [
+      "banshee",
+      "demon",
+      "sea_serpent",
+      "necromancer_enemy",
+      "dark_knight"
+    ],
+    "StructureChance": 0.133,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.46,
+    "AmbientSound": "ambient_ruins"
+  },
+  {
+    "Id": "volcano",
+    "Name": "Volcano",
+    "Family": "Special",
+    "Temperature": 12.6,
+    "Humidity": 0.95,
+    "Elevation": 100.7,
+    "SpawnableCreatures": [
+      "golem_stone",
+      "orc_warrior",
+      "banshee",
+      "frost_giant",
+      "orc_warrior",
+      "sand_worm"
+    ],
+    "StructureChance": 0.191,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.13,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "glacier",
+    "Name": "Glacier",
+    "Family": "Special",
+    "Temperature": 20.1,
+    "Humidity": 0.1,
+    "Elevation": 58.4,
+    "SpawnableCreatures": [
+      "troll",
+      "banshee",
+      "minotaur",
+      "golem_stone"
+    ],
+    "StructureChance": 0.114,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.02,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "tundra",
+    "Name": "Tundra",
+    "Family": "Special",
+    "Temperature": 35.4,
+    "Humidity": 0.75,
+    "Elevation": 66.4,
+    "SpawnableCreatures": [
+      "wolf",
+      "sea_serpent",
+      "elemental_fire",
+      "undead_dragon",
+      "void_wraith"
+    ],
+    "StructureChance": 0.066,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "coral_island",
+    "Name": "Coral Island",
+    "Family": "Special",
+    "Temperature": 38.6,
+    "Humidity": 0.32,
+    "Elevation": 144.8,
+    "SpawnableCreatures": [
+      "lava_golem",
+      "ancient_ent",
+      "zombie",
+      "minotaur",
+      "frost_giant",
+      "dark_knight"
+    ],
+    "StructureChance": 0.083,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.45,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "lost_city",
+    "Name": "Lost City",
+    "Family": "Special",
+    "Temperature": 34.3,
+    "Humidity": 1.0,
+    "Elevation": 194.7,
+    "SpawnableCreatures": [
+      "corrupted_beast",
+      "necromancer_enemy",
+      "demon",
+      "plague_rat"
+    ],
+    "StructureChance": 0.162,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.18,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "dragon_realm",
+    "Name": "Dragon Realm",
+    "Family": "Special",
+    "Temperature": 25.3,
+    "Humidity": 0.63,
+    "Elevation": 18.2,
+    "SpawnableCreatures": [
+      "phoenix",
+      "serpent_giant",
+      "shadow_wolf",
+      "giant",
+      "chimera"
+    ],
+    "StructureChance": 0.192,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.46,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "shadow_realm",
+    "Name": "Shadow Realm",
+    "Family": "Special",
+    "Temperature": 36.0,
+    "Humidity": 0.11,
+    "Elevation": 83.0,
+    "SpawnableCreatures": [
+      "treant",
+      "cave_bat",
+      "forest_sprite",
+      "corrupted_beast",
+      "ancient_ent",
+      "earth_golem"
+    ],
+    "StructureChance": 0.025,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.46,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "void_realm",
+    "Name": "Void Realm",
+    "Family": "Special",
+    "Temperature": -9.3,
+    "Humidity": 0.39,
+    "Elevation": 74.3,
+    "SpawnableCreatures": [
+      "golem_stone",
+      "undead_dragon",
+      "skeleton"
+    ],
+    "StructureChance": 0.054,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.47,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "aether_realm",
+    "Name": "Aether Realm",
+    "Family": "Special",
+    "Temperature": 3.3,
+    "Humidity": 0.75,
+    "Elevation": 104.4,
+    "SpawnableCreatures": [
+      "bandit",
+      "witch",
+      "troll",
+      "plague_rat"
+    ],
+    "StructureChance": 0.093,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.38,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "corrupted_land",
+    "Name": "Corrupted Land",
+    "Family": "Special",
+    "Temperature": -3.4,
+    "Humidity": 0.83,
+    "Elevation": 156.6,
+    "SpawnableCreatures": [
+      "void_emperor_minion",
+      "aether_guardian",
+      "void_emperor_minion",
+      "orc_warrior"
+    ],
+    "StructureChance": 0.147,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.47,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "giant_lands",
+    "Name": "Giant Lands",
+    "Family": "Special",
+    "Temperature": -1.0,
+    "Humidity": 0.34,
+    "Elevation": 38.6,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "cyclops",
+      "vampire",
+      "demon"
+    ],
+    "StructureChance": 0.182,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.15,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "fae_realm",
+    "Name": "Fae Realm",
+    "Family": "Special",
+    "Temperature": -12.6,
+    "Humidity": 0.23,
+    "Elevation": 37.5,
+    "SpawnableCreatures": [
+      "witch",
+      "harpy",
+      "goblin",
+      "basilisk",
+      "corrupted_beast"
+    ],
+    "StructureChance": 0.135,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.23,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "undead_kingdom",
+    "Name": "Undead Kingdom",
+    "Family": "Special",
+    "Temperature": 25.1,
+    "Humidity": 0.24,
+    "Elevation": 170.4,
+    "SpawnableCreatures": [
+      "void_wraith",
+      "werewolf",
+      "cyclops",
+      "earth_golem",
+      "vampire"
+    ],
+    "StructureChance": 0.116,
+    "HasCaves": true,
+    "HasOres": true,
+    "FogDensity": 0.27,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "demon_realm",
+    "Name": "Demon Realm",
+    "Family": "Special",
+    "Temperature": 36.1,
+    "Humidity": 0.52,
+    "Elevation": 186.6,
+    "SpawnableCreatures": [
+      "vampire",
+      "sand_worm",
+      "forest_sprite"
+    ],
+    "StructureChance": 0.153,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.22,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "crystal_realm",
+    "Name": "Crystal Realm",
+    "Family": "Special",
+    "Temperature": 7.3,
+    "Humidity": 0.43,
+    "Elevation": 141.0,
+    "SpawnableCreatures": [
+      "swamp_toad",
+      "treant",
+      "vampire",
+      "void_emperor_minion",
+      "troll"
+    ],
+    "StructureChance": 0.053,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.34,
+    "AmbientSound": "ambient_special"
+  },
+  {
+    "Id": "aethoria_capital",
+    "Name": "Aethoria Capital",
+    "Family": "Kingdom",
+    "Temperature": -10.3,
+    "Humidity": 0.43,
+    "Elevation": 33.8,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "orc_warrior",
+      "minotaur"
+    ],
+    "StructureChance": 0.177,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.39,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "shadowmere_fortress",
+    "Name": "Shadowmere Fortress",
+    "Family": "Kingdom",
+    "Temperature": -18.1,
+    "Humidity": 0.53,
+    "Elevation": 187.2,
+    "SpawnableCreatures": [
+      "elemental_fire",
+      "undead_dragon",
+      "golem_stone",
+      "plague_rat"
+    ],
+    "StructureChance": 0.06,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.19,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "verdania_city",
+    "Name": "Verdania City",
+    "Family": "Kingdom",
+    "Temperature": 20.6,
+    "Humidity": 0.51,
+    "Elevation": 50.7,
+    "SpawnableCreatures": [
+      "giant",
+      "shadow_assassin",
+      "gargoyle",
+      "bandit",
+      "harpy"
+    ],
+    "StructureChance": 0.104,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.45,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "ironhold_mines",
+    "Name": "Ironhold Mines",
+    "Family": "Kingdom",
+    "Temperature": 3.6,
+    "Humidity": 0.83,
+    "Elevation": 66.9,
+    "SpawnableCreatures": [
+      "wolf",
+      "void_wraith",
+      "zombie",
+      "cyclops",
+      "sea_serpent"
+    ],
+    "StructureChance": 0.087,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.13,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "frostpeak_clan",
+    "Name": "Frostpeak Clan",
+    "Family": "Kingdom",
+    "Temperature": -0.6,
+    "Humidity": 0.03,
+    "Elevation": 181.8,
+    "SpawnableCreatures": [
+      "elemental_ice",
+      "troll",
+      "swamp_toad"
+    ],
+    "StructureChance": 0.047,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.25,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "sunvale_temple",
+    "Name": "Sunvale Temple",
+    "Family": "Kingdom",
+    "Temperature": 3.3,
+    "Humidity": 0.97,
+    "Elevation": 23.4,
+    "SpawnableCreatures": [
+      "giant",
+      "forest_sprite",
+      "undead_dragon",
+      "giant",
+      "zombie"
+    ],
+    "StructureChance": 0.035,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.46,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "deepstone_undercity",
+    "Name": "Deepstone Undercity",
+    "Family": "Kingdom",
+    "Temperature": 13.1,
+    "Humidity": 0.28,
+    "Elevation": 151.2,
+    "SpawnableCreatures": [
+      "spider",
+      "corrupted_knight",
+      "aether_guardian",
+      "swamp_toad",
+      "troll"
+    ],
+    "StructureChance": 0.061,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.47,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "ashlands_wasteland",
+    "Name": "Ashlands Wasteland",
+    "Family": "Kingdom",
+    "Temperature": 14.5,
+    "Humidity": 0.22,
+    "Elevation": 60.9,
+    "SpawnableCreatures": [
+      "elemental_fire",
+      "cave_bat",
+      "frost_giant",
+      "gargoyle",
+      "undead_dragon"
+    ],
+    "StructureChance": 0.149,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.16,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "crystalmere_tower",
+    "Name": "Crystalmere Tower",
+    "Family": "Kingdom",
+    "Temperature": 26.6,
+    "Humidity": 0.36,
+    "Elevation": 99.7,
+    "SpawnableCreatures": [
+      "giant",
+      "minotaur",
+      "corrupted_beast",
+      "harpy",
+      "shadow_assassin"
+    ],
+    "StructureChance": 0.025,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.04,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "tidehaven_port",
+    "Name": "Tidehaven Port",
+    "Family": "Kingdom",
+    "Temperature": -0.3,
+    "Humidity": 0.24,
+    "Elevation": 191.1,
+    "SpawnableCreatures": [
+      "swamp_toad",
+      "cyclops",
+      "swamp_toad",
+      "phoenix",
+      "chimera",
+      "corrupted_beast"
+    ],
+    "StructureChance": 0.141,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.22,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "thornwood_village",
+    "Name": "Thornwood Village",
+    "Family": "Kingdom",
+    "Temperature": -18.6,
+    "Humidity": 0.31,
+    "Elevation": 31.1,
+    "SpawnableCreatures": [
+      "ancient_ent",
+      "corrupted_beast",
+      "demon",
+      "ancient_ent",
+      "void_emperor_minion",
+      "forest_sprite"
+    ],
+    "StructureChance": 0.158,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.2,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "voidreach_citadel",
+    "Name": "Voidreach Citadel",
+    "Family": "Kingdom",
+    "Temperature": 15.7,
+    "Humidity": 0.8,
+    "Elevation": 128.3,
+    "SpawnableCreatures": [
+      "frost_giant",
+      "harpy",
+      "chimera"
+    ],
+    "StructureChance": 0.188,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.01,
+    "AmbientSound": "ambient_kingdom"
+  },
+  {
+    "Id": "goblin_dungeon",
+    "Name": "Goblin Dungeon",
+    "Family": "Dungeon",
+    "Temperature": -4.6,
+    "Humidity": 0.11,
+    "Elevation": 18.2,
+    "SpawnableCreatures": [
+      "sea_serpent",
+      "void_wraith",
+      "frost_giant",
+      "void_wraith"
+    ],
+    "StructureChance": 0.082,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.1,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "skeleton_crypt",
+    "Name": "Skeleton Crypt",
+    "Family": "Dungeon",
+    "Temperature": 33.6,
+    "Humidity": 0.55,
+    "Elevation": 194.8,
+    "SpawnableCreatures": [
+      "goblin",
+      "dragon_young",
+      "banshee"
+    ],
+    "StructureChance": 0.088,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.0,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "dragon_lair",
+    "Name": "Dragon Lair",
+    "Family": "Dungeon",
+    "Temperature": 39.4,
+    "Humidity": 0.43,
+    "Elevation": 31.8,
+    "SpawnableCreatures": [
+      "goblin",
+      "treant",
+      "forest_sprite"
+    ],
+    "StructureChance": 0.02,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.31,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "void_dungeon",
+    "Name": "Void Dungeon",
+    "Family": "Dungeon",
+    "Temperature": 37.7,
+    "Humidity": 0.08,
+    "Elevation": 32.9,
+    "SpawnableCreatures": [
+      "zombie",
+      "forest_sprite",
+      "sand_worm"
+    ],
+    "StructureChance": 0.183,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.48,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "ancient_temple",
+    "Name": "Ancient Temple",
+    "Family": "Dungeon",
+    "Temperature": 35.7,
+    "Humidity": 0.09,
+    "Elevation": 57.9,
+    "SpawnableCreatures": [
+      "lava_golem",
+      "elemental_fire",
+      "treant",
+      "plague_rat",
+      "corrupted_beast"
+    ],
+    "StructureChance": 0.088,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.26,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "corrupted_fortress",
+    "Name": "Corrupted Fortress",
+    "Family": "Dungeon",
+    "Temperature": 15.8,
+    "Humidity": 0.25,
+    "Elevation": 197.1,
+    "SpawnableCreatures": [
+      "werewolf",
+      "zombie",
+      "troll",
+      "lich",
+      "spider",
+      "giant"
+    ],
+    "StructureChance": 0.078,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.16,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "ice_dungeon",
+    "Name": "Ice Dungeon",
+    "Family": "Dungeon",
+    "Temperature": 8.5,
+    "Humidity": 0.79,
+    "Elevation": 144.3,
+    "SpawnableCreatures": [
+      "bandit",
+      "swamp_toad",
+      "bandit",
+      "demon",
+      "vampire",
+      "cave_bat"
+    ],
+    "StructureChance": 0.032,
+    "HasCaves": false,
+    "HasOres": true,
+    "FogDensity": 0.33,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "lava_dungeon",
+    "Name": "Lava Dungeon",
+    "Family": "Dungeon",
+    "Temperature": 22.0,
+    "Humidity": 0.16,
+    "Elevation": 30.3,
+    "SpawnableCreatures": [
+      "demon",
+      "minotaur",
+      "golem_stone",
+      "shadow_assassin"
+    ],
+    "StructureChance": 0.139,
+    "HasCaves": false,
+    "HasOres": false,
+    "FogDensity": 0.43,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "aether_dungeon",
+    "Name": "Aether Dungeon",
+    "Family": "Dungeon",
+    "Temperature": 0.8,
+    "Humidity": 0.56,
+    "Elevation": 138.3,
+    "SpawnableCreatures": [
+      "bandit",
+      "sea_serpent",
+      "werewolf",
+      "phoenix",
+      "corrupted_knight"
+    ],
+    "StructureChance": 0.071,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.45,
+    "AmbientSound": "ambient_dungeon"
+  },
+  {
+    "Id": "shadow_dungeon",
+    "Name": "Shadow Dungeon",
+    "Family": "Dungeon",
+    "Temperature": 10.3,
+    "Humidity": 0.82,
+    "Elevation": 2.3,
+    "SpawnableCreatures": [
+      "shadow_wolf",
+      "cave_bat",
+      "lich",
+      "cyclops"
+    ],
+    "StructureChance": 0.121,
+    "HasCaves": true,
+    "HasOres": false,
+    "FogDensity": 0.4,
+    "AmbientSound": "ambient_dungeon"
+  }
+]

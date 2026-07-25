@@ -1,0 +1,103 @@
+{
+  "books": [
+    {
+      "id": "lore_book_001",
+      "title": "O Vazio e os Primeiros",
+      "chapterNumber": 1,
+      "era": "Era I — A Origem",
+      "location": "Ruínas de Valdris",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_001",
+      "content": "No princípio, havia apenas o Vazio — uma escuridão sem forma, sem tempo, sem propósito. Então, de algum lugar além da compreensão mortal, surgiram os Primeiros: seis seres de luz pura, cada um portando um fragmento da criação. Aetherion, o mais poderoso deles, estendeu as mãos e moldou a terra. Onde seus dedos tocaram o Vazio, montanhas surgiram. Onde seu sopro aqueceu o ar, florestas brotaram. Onde suas lágrimas caíram, oceanos se formaram."
+    },
+    {
+      "id": "lore_book_002",
+      "title": "O Nascimento dos Dragões",
+      "chapterNumber": 2,
+      "era": "Era I — A Origem",
+      "location": "Torre do Dragão Branco",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_002",
+      "content": "Os Primeiros criaram os dragões como guardiões do mundo recém-nascido. Cada dragão nasceu de um elemento: os dragões de fogo das profundezas vulcânicas, os dragões de gelo dos picos eternos, os dragões de tempestade das nuvens mais altas. Por milênios, os dragões voaram livremente pelos céus de Aetherion, mantendo o equilíbrio entre os elementos."
+    },
+    {
+      "id": "lore_book_003",
+      "title": "Os Primeiros Povos",
+      "chapterNumber": 3,
+      "era": "Era I — A Origem",
+      "location": "Biblioteca de Aelindra",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_003",
+      "content": "Depois dos dragões, os Primeiros criaram os povos mortais — não como servos, mas como companheiros. Os humanos receberam a capacidade de aprender e adaptar. Os elfos receberam a conexão com a natureza e a magia. Os anões receberam a força da terra e o dom da forja. Por séculos, esses povos viveram em harmonia, aprendendo uns com os outros."
+    },
+    {
+      "id": "lore_book_004",
+      "title": "Os Doze Reinos",
+      "chapterNumber": 4,
+      "era": "Era II — Os Primeiros Reinos",
+      "location": "Arquivo Real de Solara",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_004",
+      "content": "Com o tempo, os povos se organizaram em doze reinos, cada um governado por um rei escolhido pelos Primeiros. Cada reino tinha sua própria magia, sua própria cultura, seus próprios segredos. O Reino de Valdris, ao norte, dominava o gelo e a forja. O Reino de Solara, ao sul, controlava o fogo e a luz. O Reino de Sylvara, a leste, era o lar das florestas encantadas e dos elfos mais antigos."
+    },
+    {
+      "id": "lore_book_005",
+      "title": "A Descoberta das Runas",
+      "chapterNumber": 5,
+      "era": "Era II — Os Primeiros Reinos",
+      "location": "Academia de Magia de Valdris",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_005",
+      "content": "Foi um anão chamado Thordak Pedra-de-Ferro quem primeiro descobriu as runas — símbolos gravados nas paredes das cavernas mais profundas, deixados pelos Primeiros como presentes para os mortais que fossem sábios o suficiente para encontrá-los. As runas podiam fazer qualquer coisa: curar feridas, criar fogo, mover montanhas, falar com os mortos."
+    },
+    {
+      "id": "lore_book_071",
+      "title": "Das Profundezas, Ele Surgiu",
+      "chapterNumber": 71,
+      "era": "Era III — A Grande Guerra",
+      "location": "Ruínas da Fortaleza de Ironhold",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_071",
+      "content": "Ninguém sabe ao certo de onde ele veio. Alguns dizem que era um mago que foi longe demais em sua busca pelo poder. Outros dizem que era um dos Primeiros que se corrompeu. O que todos concordam é que, no ano 3.847 da Era dos Reinos, algo despertou nas profundezas. Terremotos sacudiram o mundo. Vulcões que dormiam há séculos entraram em erupção. E das fissuras abertas na terra, criaturas nunca antes vistas emergiram — criaturas de sombra e ódio, lideradas por uma figura encoberta em escuridão. Ele se chamava a si mesmo de Malachar, o Senhor das Trevas."
+    },
+    {
+      "id": "lore_book_072",
+      "title": "O Exército das Trevas",
+      "chapterNumber": 72,
+      "era": "Era III — A Grande Guerra",
+      "location": "Memorial dos Caídos de Valdris",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_072",
+      "content": "O exército de Malachar era diferente de qualquer coisa que o mundo havia visto. Orcs corrompidos pela escuridão, maiores e mais ferozes do que qualquer orc natural. Trolls de pedra negra que regeneravam feridas em segundos. Aranhas gigantes que teciam teias de sombra. Cavaleiros negros montados em dragões corrompidos. Mas o mais aterrorizante eram os mortos-vivos — os corpos dos guerreiros caídos, levantados pela magia negra de Malachar para lutar contra seus próprios companheiros."
+    },
+    {
+      "id": "lore_book_085",
+      "title": "O Plano dos Sábios",
+      "chapterNumber": 85,
+      "era": "Era III — A Grande Guerra",
+      "location": "Câmara Secreta sob o Templo de Solara",
+      "isFound": false,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_085",
+      "content": "Quando ficou claro que nenhum exército poderia derrotar Malachar em batalha aberta, os sábios dos reinos restantes se reuniram em segredo. Eram doze — um de cada reino — e eles sabiam que o tempo estava acabando. Seu plano era simples em conceito, mas extraordinário em execução: criar relíquias de poder suficiente para destruir Malachar, e escondê-las pelo mundo, protegidas por armadilhas e guardiões, esperando por um herói digno de empunhá-las. Por um ano, os doze sábios trabalharam sem parar. Então, quando Malachar estava a apenas três dias de marcha da última cidade livre, os sábios espalharam as relíquias pelo mundo — e cada um deles morreu para selar os guardiões que as protegeriam."
+    },
+    {
+      "id": "lore_book_261",
+      "title": "O Despertar",
+      "chapterNumber": 261,
+      "era": "Era VIII — O Despertar",
+      "location": "Encontrado no início do jogo",
+      "isFound": true,
+      "isRead": false,
+      "audioClipPath": "Audio/Voice/lore_261",
+      "content": "Você abre os olhos. O céu acima de você é cinza, carregado de nuvens que nunca parecem se dissipar. Você está deitado em ruínas — pedras antigas cobertas de musgo, paredes que um dia foram parte de algo grandioso. Agora são apenas escombros. Você não sabe seu nome. Não sabe de onde veio. Não sabe quanto tempo ficou inconsciente. Mas você sabe, de alguma forma que não consegue explicar, que algo importante depende de você. Ao seu lado, há uma espada enferrujada e um escudo rachado. Na sua mão, há um fragmento de pedra com uma runa gravada — uma runa que você não reconhece, mas que parece pulsar com uma luz fraca, como se estivesse esperando por você."
+    }
+  ]
+}

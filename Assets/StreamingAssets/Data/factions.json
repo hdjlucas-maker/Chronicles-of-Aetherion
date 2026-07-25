@@ -1,0 +1,284 @@
+{
+  "factions": [
+    {
+      "id": "f_order_light",
+      "name": "Ordem da Luz",
+      "description": "Paladinos e guerreiros sagrados que combatem a corrupção de Malachar.",
+      "lore": "Fundada pelos últimos Paladinos após a queda dos reinos, a Ordem da Luz é a principal força de resistência contra Malachar.",
+      "headquarters": "Templo da Aurora, Valdoria",
+      "kingdomId": "k01",
+      "isHostileByDefault": false,
+      "ranks": [
+        "Hostile",
+        "Unfriendly",
+        "Neutral",
+        "Friendly",
+        "Honored",
+        "Revered",
+        "Exalted"
+      ],
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Acesso à Forja Sagrada",
+          "discountPercent": 10
+        },
+        {
+          "rank": "Honored",
+          "description": "Armadura da Luz (set)",
+          "itemIds": [
+            5001,
+            5002,
+            5003
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Espada da Luz Eterna",
+          "itemIds": [
+            1001
+          ],
+          "unlocksArea": "Santuário da Luz"
+        }
+      ],
+      "questIds": [
+        "q_order_01",
+        "q_order_02",
+        "q_order_03",
+        "q_order_04",
+        "q_order_05"
+      ]
+    },
+    {
+      "id": "f_shadow_guild",
+      "name": "Guilda das Sombras",
+      "description": "Ladinos e assassinos que operam nas sombras, neutros ao conflito.",
+      "lore": "A Guilda das Sombras sobreviveu à Grande Guerra vendendo seus serviços a todos os lados. Sua lealdade é ao ouro.",
+      "headquarters": "Taverna do Corvo Negro, Galeport",
+      "kingdomId": "k06",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Acesso ao Mercado Negro",
+          "discountPercent": 15
+        },
+        {
+          "rank": "Honored",
+          "description": "Adaga do Assassino",
+          "itemIds": [
+            2001
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Manto das Sombras",
+          "itemIds": [
+            5010
+          ],
+          "unlocksArea": "Covil das Sombras"
+        }
+      ],
+      "questIds": [
+        "q_shadow_01",
+        "q_shadow_02",
+        "q_shadow_03"
+      ]
+    },
+    {
+      "id": "f_mages_circle",
+      "name": "Círculo dos Magos",
+      "description": "Acadêmicos e pesquisadores de magia arcana.",
+      "lore": "O Círculo dos Magos guarda o conhecimento dos Sábios que esconderam as relíquias. Eles sabem mais do que dizem.",
+      "headquarters": "Torre de Cristal, Skyhaven",
+      "kingdomId": "k11",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Acesso à Biblioteca Arcana",
+          "discountPercent": 10
+        },
+        {
+          "rank": "Revered",
+          "description": "Grimório Arcano",
+          "itemIds": [
+            2001
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Cajado dos Sábios",
+          "itemIds": [
+            1010
+          ],
+          "unlocksArea": "Câmara dos Sábios"
+        }
+      ],
+      "questIds": [
+        "q_mages_01",
+        "q_mages_02",
+        "q_mages_03",
+        "q_mages_04"
+      ]
+    },
+    {
+      "id": "f_iron_forge",
+      "name": "Forja de Ferro",
+      "description": "Artesãos anões mestres em forja e construção.",
+      "lore": "Os anões de Ironforge forjaram as armaduras que protegeram os heróis na Grande Guerra.",
+      "headquarters": "Grande Forja, Deepholm",
+      "kingdomId": "k03",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Desconto na Forja",
+          "discountPercent": 20
+        },
+        {
+          "rank": "Honored",
+          "description": "Machado Anão",
+          "itemIds": [
+            1005
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Armadura de Mithril",
+          "itemIds": [
+            5020
+          ],
+          "unlocksArea": "Forja Secreta"
+        }
+      ],
+      "questIds": [
+        "q_forge_01",
+        "q_forge_02",
+        "q_forge_03"
+      ]
+    },
+    {
+      "id": "f_nature_druids",
+      "name": "Druidas da Natureza",
+      "description": "Guardiões das florestas e da vida selvagem.",
+      "lore": "Os Druidas conhecem os segredos das florestas encantadas e podem guiar o herói por caminhos ocultos.",
+      "headquarters": "Círculo das Árvores Antigas, Verdania",
+      "kingdomId": "k10",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Poções de Cura Aprimoradas",
+          "discountPercent": 15
+        },
+        {
+          "rank": "Honored",
+          "description": "Amuleto da Floresta",
+          "itemIds": [
+            3001
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Arco da Natureza",
+          "itemIds": [
+            1015
+          ],
+          "unlocksArea": "Coração da Floresta"
+        }
+      ],
+      "questIds": [
+        "q_druid_01",
+        "q_druid_02",
+        "q_druid_03"
+      ]
+    },
+    {
+      "id": "f_dark_cult",
+      "name": "Culto das Trevas",
+      "description": "Seguidores de Malachar, espalhados pelos reinos corrompidos.",
+      "lore": "O Culto das Trevas infiltrou-se em todos os reinos. Seus membros adoram Malachar e trabalham para acelerar a corrupção.",
+      "headquarters": "Templo Sombrio, Shadowmere",
+      "kingdomId": "k09",
+      "isHostileByDefault": true,
+      "rewards": [],
+      "questIds": []
+    },
+    {
+      "id": "f_merchants",
+      "name": "Liga dos Mercadores",
+      "description": "Comerciantes que mantêm o comércio entre os reinos.",
+      "lore": "A Liga dos Mercadores é a única organização que ainda mantém relações com todos os reinos.",
+      "headquarters": "Casa de Comércio, Galeport",
+      "kingdomId": "k06",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Preços especiais",
+          "discountPercent": 25
+        },
+        {
+          "rank": "Honored",
+          "description": "Anel do Mercador",
+          "itemIds": [
+            3010
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Carta de Crédito Universal",
+          "itemIds": [
+            9010
+          ],
+          "unlocksArea": "Mercado Secreto"
+        }
+      ],
+      "questIds": [
+        "q_merchant_01",
+        "q_merchant_02",
+        "q_merchant_03"
+      ]
+    },
+    {
+      "id": "f_dragon_riders",
+      "name": "Cavaleiros dos Dragões",
+      "description": "Os últimos cavaleiros que ainda montam dragões não corrompidos.",
+      "lore": "Antes da corrupção, os Cavaleiros dos Dragões eram a força mais poderosa de Aetherion. Agora são apenas doze.",
+      "headquarters": "Ninho dos Dragões, Wyrmrest",
+      "kingdomId": "k12",
+      "isHostileByDefault": false,
+      "rewards": [
+        {
+          "rank": "Friendly",
+          "description": "Escama de Dragão",
+          "itemIds": [
+            4001
+          ]
+        },
+        {
+          "rank": "Revered",
+          "description": "Armadura de Escamas",
+          "itemIds": [
+            5030
+          ]
+        },
+        {
+          "rank": "Exalted",
+          "description": "Ovo de Dragão",
+          "itemIds": [
+            9001
+          ],
+          "unlocksArea": "Mundo dos Dragões"
+        }
+      ],
+      "questIds": [
+        "q_dragon_01",
+        "q_dragon_02",
+        "q_dragon_03",
+        "q_dragon_04"
+      ]
+    }
+  ]
+}

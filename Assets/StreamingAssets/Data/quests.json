@@ -1,0 +1,2152 @@
+{
+  "quests": [
+    {
+      "id": "Q001",
+      "name": "O Despertar",
+      "category": "Main",
+      "description": "Você acorda sem memória em um reino devastado.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 500,
+      "rewardGold": 50,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q002",
+      "name": "A Primeira Relíquia",
+      "category": "Main",
+      "description": "Encontre a primeira relíquia dos Sábios.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1000,
+      "rewardGold": 100,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q001"
+      ],
+      "questGiverNPC": "Ancião Gareth",
+      "location": "Ruínas Antigas"
+    },
+    {
+      "id": "Q003",
+      "name": "O Caminho para Valdoria",
+      "category": "Main",
+      "description": "Siga para Valdoria.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 800,
+      "rewardGold": 80,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q002"
+      ],
+      "questGiverNPC": "Ancião Gareth",
+      "location": "Estrada"
+    },
+    {
+      "id": "Q004",
+      "name": "A Corte do Rei",
+      "category": "Main",
+      "description": "Ajude o Rei Aldric a defender Valdoria.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1500,
+      "rewardGold": 150,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q003"
+      ],
+      "questGiverNPC": "Rei Aldric",
+      "location": "Valdoria"
+    },
+    {
+      "id": "Q005",
+      "name": "O Espião nas Sombras",
+      "category": "Main",
+      "description": "Encontre o espião do Culto das Trevas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 2000,
+      "rewardGold": 200,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q004"
+      ],
+      "questGiverNPC": "Capitão Varen",
+      "location": "Valdoria"
+    },
+    {
+      "id": "Q006",
+      "name": "A Forja de Ironforge",
+      "category": "Main",
+      "description": "Forje uma arma sagrada em Ironforge.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 2500,
+      "rewardGold": 250,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q005"
+      ],
+      "questGiverNPC": "Rei Durgin",
+      "location": "Ironforge"
+    },
+    {
+      "id": "Q007",
+      "name": "O Segredo dos Elfos",
+      "category": "Main",
+      "description": "Os elfos conhecem a localização de uma relíquia.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3000,
+      "rewardGold": 300,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q006"
+      ],
+      "questGiverNPC": "Rainha Aelindra",
+      "location": "Sylvara"
+    },
+    {
+      "id": "Q008",
+      "name": "A Relíquia da Floresta",
+      "category": "Main",
+      "description": "Colete a segunda relíquia.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3500,
+      "rewardGold": 350,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q007"
+      ],
+      "questGiverNPC": "Rainha Aelindra",
+      "location": "Floresta Encantada"
+    },
+    {
+      "id": "Q009",
+      "name": "O Círculo dos Magos",
+      "category": "Main",
+      "description": "O Arquimago pode decifrar as relíquias.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4000,
+      "rewardGold": 400,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q008"
+      ],
+      "questGiverNPC": "Arquimago Zephyr",
+      "location": "Skyhaven"
+    },
+    {
+      "id": "Q010",
+      "name": "A Câmara dos Sábios",
+      "category": "Main",
+      "description": "Encontre a Câmara Secreta dos Sábios.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 5000,
+      "rewardGold": 500,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q009"
+      ],
+      "questGiverNPC": "Arquimago Zephyr",
+      "location": "Câmara dos Sábios"
+    },
+    {
+      "id": "Q011",
+      "name": "A Queda de Ashenveil",
+      "category": "Main",
+      "description": "Investigue a corrupção de Ashenveil.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 5500,
+      "rewardGold": 550,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q010"
+      ],
+      "questGiverNPC": "Refugiado Elara",
+      "location": "Ashenveil"
+    },
+    {
+      "id": "Q012",
+      "name": "O Exército das Sombras",
+      "category": "Main",
+      "description": "Destrua o acampamento inimigo.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 6000,
+      "rewardGold": 600,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q011"
+      ],
+      "questGiverNPC": "Capitão Varen",
+      "location": "Planícies Sombrias"
+    },
+    {
+      "id": "Q013",
+      "name": "A Relíquia do Fogo",
+      "category": "Main",
+      "description": "Colete a terceira relíquia em Embervast.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 7000,
+      "rewardGold": 700,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q012"
+      ],
+      "questGiverNPC": "Lorde Ignar",
+      "location": "Embervast"
+    },
+    {
+      "id": "Q014",
+      "name": "O Pacto dos Dragões",
+      "category": "Main",
+      "description": "Faça um pacto com os Cavaleiros dos Dragões.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 8000,
+      "rewardGold": 800,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q013"
+      ],
+      "questGiverNPC": "Ancião Drakar",
+      "location": "Wyrmrest"
+    },
+    {
+      "id": "Q015",
+      "name": "A Relíquia do Gelo",
+      "category": "Main",
+      "description": "Colete a quarta relíquia em Frostheim.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 9000,
+      "rewardGold": 900,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q014"
+      ],
+      "questGiverNPC": "Jarl Bjorn",
+      "location": "Frostheim"
+    },
+    {
+      "id": "Q016",
+      "name": "O Traidor",
+      "category": "Main",
+      "description": "Encontre o traidor dentro da Ordem da Luz.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 10000,
+      "rewardGold": 1000,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q015"
+      ],
+      "questGiverNPC": "Grão-Mestre Aldus",
+      "location": "Templo da Aurora"
+    },
+    {
+      "id": "Q017",
+      "name": "A Relíquia das Sombras",
+      "category": "Main",
+      "description": "Infiltre-se em Shadowmere para a quinta relíquia.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 12000,
+      "rewardGold": 1200,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q016"
+      ],
+      "questGiverNPC": "Espião Lyra",
+      "location": "Shadowmere"
+    },
+    {
+      "id": "Q018",
+      "name": "A Batalha de Valdoria",
+      "category": "Main",
+      "description": "Defenda Valdoria do ataque de Malachar.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 15000,
+      "rewardGold": 1500,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q017"
+      ],
+      "questGiverNPC": "Rei Aldric",
+      "location": "Valdoria"
+    },
+    {
+      "id": "Q019",
+      "name": "A Relíquia da Vida",
+      "category": "Main",
+      "description": "Colete a sexta relíquia em Verdania.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 18000,
+      "rewardGold": 1800,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q018"
+      ],
+      "questGiverNPC": "Druida Mestre Orin",
+      "location": "Verdania"
+    },
+    {
+      "id": "Q020",
+      "name": "A Última Relíquia",
+      "category": "Main",
+      "description": "Colete a sétima relíquia na Câmara Proibida.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 20000,
+      "rewardGold": 2000,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q019"
+      ],
+      "questGiverNPC": "Arquimago Zephyr",
+      "location": "Câmara Proibida"
+    },
+    {
+      "id": "Q021",
+      "name": "O Ritual de Selamento",
+      "category": "Main",
+      "description": "Realize o Ritual de Selamento com as 8 relíquias.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 25000,
+      "rewardGold": 2500,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q020"
+      ],
+      "questGiverNPC": "Arquimago Zephyr",
+      "location": "Altar Sagrado"
+    },
+    {
+      "id": "Q022",
+      "name": "A Fortaleza das Trevas",
+      "category": "Main",
+      "description": "Invada a Fortaleza de Malachar.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 30000,
+      "rewardGold": 3000,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q021"
+      ],
+      "questGiverNPC": "Ancião Drakar",
+      "location": "Fortaleza das Trevas"
+    },
+    {
+      "id": "Q023",
+      "name": "O Guardião da Fortaleza",
+      "category": "Main",
+      "description": "Derrote o Cavaleiro Negro Supremo.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 35000,
+      "rewardGold": 3500,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q022"
+      ],
+      "questGiverNPC": "",
+      "location": "Fortaleza das Trevas"
+    },
+    {
+      "id": "Q024",
+      "name": "A Batalha Final",
+      "category": "Main",
+      "description": "Enfrente Malachar, o Senhor das Trevas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 100000,
+      "rewardGold": 10000,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q023"
+      ],
+      "questGiverNPC": "",
+      "location": "Trono das Trevas"
+    },
+    {
+      "id": "Q025",
+      "name": "O Novo Amanhecer",
+      "category": "Main",
+      "description": "Ajude a reconstruir Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 50000,
+      "rewardGold": 5000,
+      "rewardItems": [],
+      "prerequisites": [
+        "Q024"
+      ],
+      "questGiverNPC": "Rei Aldric",
+      "location": "Valdoria"
+    },
+    {
+      "id": "Q026",
+      "name": "O Ferreiro Perdido",
+      "category": "Side",
+      "description": "Um ferreiro desapareceu nas minas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 300,
+      "rewardGold": 30,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q027",
+      "name": "A Colheita Envenenada",
+      "category": "Side",
+      "description": "As plantações foram envenenadas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 400,
+      "rewardGold": 40,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q028",
+      "name": "O Lobo Alfa",
+      "category": "Side",
+      "description": "Um lobo alfa ataca o gado.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 500,
+      "rewardGold": 50,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q029",
+      "name": "Cartas Perdidas",
+      "category": "Side",
+      "description": "Entregue cartas para 5 pessoas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 200,
+      "rewardGold": 20,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q030",
+      "name": "O Tesouro do Pirata",
+      "category": "Side",
+      "description": "Um mapa leva a um tesouro pirata.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 800,
+      "rewardGold": 200,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q031",
+      "name": "A Criança Perdida",
+      "category": "Side",
+      "description": "Uma criança se perdeu na floresta.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 600,
+      "rewardGold": 60,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q032",
+      "name": "O Duelo de Honra",
+      "category": "Side",
+      "description": "Um cavaleiro desafia você para um duelo.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 700,
+      "rewardGold": 70,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q033",
+      "name": "Ervas Medicinais",
+      "category": "Side",
+      "description": "O curandeiro precisa de ervas raras.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 400,
+      "rewardGold": 40,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q034",
+      "name": "O Fantasma do Castelo",
+      "category": "Side",
+      "description": "Um castelo é assombrado por um fantasma.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 900,
+      "rewardGold": 90,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q035",
+      "name": "A Corrida de Cavalos",
+      "category": "Side",
+      "description": "Participe da corrida anual.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 500,
+      "rewardGold": 100,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q036",
+      "name": "O Contrabandista",
+      "category": "Side",
+      "description": "Contrabandistas armam o Culto das Trevas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1200,
+      "rewardGold": 120,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q037",
+      "name": "A Biblioteca Perdida",
+      "category": "Side",
+      "description": "Uma biblioteca foi soterrada.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 800,
+      "rewardGold": 80,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q038",
+      "name": "O Torneio de Magia",
+      "category": "Side",
+      "description": "Participe do torneio de magia.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1500,
+      "rewardGold": 150,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q039",
+      "name": "A Mina Assombrada",
+      "category": "Side",
+      "description": "Mineiros se recusam a trabalhar.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1000,
+      "rewardGold": 100,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q040",
+      "name": "O Mercador Enganado",
+      "category": "Side",
+      "description": "Um mercador foi roubado.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 600,
+      "rewardGold": 60,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q041",
+      "name": "Caça Diária",
+      "category": "Daily",
+      "description": "Cace 10 animais selvagens.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 200,
+      "rewardGold": 20,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q042",
+      "name": "Coleta de Recursos",
+      "category": "Daily",
+      "description": "Colete madeira e pedra.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 150,
+      "rewardGold": 15,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q043",
+      "name": "Patrulha Noturna",
+      "category": "Daily",
+      "description": "Patrulhe as muralhas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 250,
+      "rewardGold": 25,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q044",
+      "name": "Entrega de Poções",
+      "category": "Daily",
+      "description": "Entregue poções para soldados.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 180,
+      "rewardGold": 18,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q045",
+      "name": "Pesca do Dia",
+      "category": "Daily",
+      "description": "Pesque 15 peixes.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 160,
+      "rewardGold": 16,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q046",
+      "name": "A Invasão do Norte",
+      "category": "World",
+      "description": "Frostheim está sendo invadida.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 5000,
+      "rewardGold": 500,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q047",
+      "name": "O Dragão Corrompido",
+      "category": "World",
+      "description": "Um dragão corrompido destrói vilas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 8000,
+      "rewardGold": 800,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q048",
+      "name": "A Praga das Colheitas",
+      "category": "World",
+      "description": "Uma praga mágica destrói colheitas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 6000,
+      "rewardGold": 600,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q049",
+      "name": "O Cerco de Thornwall",
+      "category": "World",
+      "description": "Thornwall está sitiada.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 10000,
+      "rewardGold": 1000,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q050",
+      "name": "A Tempestade Arcana",
+      "category": "World",
+      "description": "Uma tempestade ameaça Skyhaven.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 7000,
+      "rewardGold": 700,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q051",
+      "name": "O Segredo de Malachar",
+      "category": "Hidden",
+      "description": "Descubra a verdadeira origem de Malachar.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 15000,
+      "rewardGold": 1500,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q052",
+      "name": "O Herói Esquecido",
+      "category": "Hidden",
+      "description": "Descubra a identidade do herói anterior.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 12000,
+      "rewardGold": 1200,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q053",
+      "name": "A Sétima Classe",
+      "category": "Hidden",
+      "description": "Existe uma sétima classe esquecida.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 20000,
+      "rewardGold": 2000,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q054",
+      "name": "O Dragão Ancião",
+      "category": "Hidden",
+      "description": "Um dragão ancião dorme sob as montanhas.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 25000,
+      "rewardGold": 2500,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q055",
+      "name": "A Cidade Perdida",
+      "category": "Hidden",
+      "description": "Uma cidade perdida existe além do mapa.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 30000,
+      "rewardGold": 3000,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q056",
+      "name": "Prova de Lealdade",
+      "category": "Side",
+      "description": "Prove sua lealdade à Ordem da Luz.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1000,
+      "rewardGold": 100,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q057",
+      "name": "O Contrato da Guilda",
+      "category": "Side",
+      "description": "A Guilda das Sombras tem um contrato.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1500,
+      "rewardGold": 150,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q058",
+      "name": "Pesquisa Arcana",
+      "category": "Side",
+      "description": "O Círculo dos Magos precisa de componentes.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1200,
+      "rewardGold": 120,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q059",
+      "name": "A Encomenda Anã",
+      "category": "Side",
+      "description": "Ironforge precisa de metais raros.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1800,
+      "rewardGold": 180,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q060",
+      "name": "O Ritual dos Druidas",
+      "category": "Side",
+      "description": "Os Druidas precisam de ajuda.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 1400,
+      "rewardGold": 140,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q061",
+      "name": "Missão Secundária 61",
+      "category": "Side",
+      "description": "Missão 61 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3050,
+      "rewardGold": 305,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q062",
+      "name": "Missão Secundária 62",
+      "category": "Side",
+      "description": "Missão 62 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3100,
+      "rewardGold": 310,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q063",
+      "name": "Missão Secundária 63",
+      "category": "Side",
+      "description": "Missão 63 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3150,
+      "rewardGold": 315,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q064",
+      "name": "Missão Secundária 64",
+      "category": "Side",
+      "description": "Missão 64 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3200,
+      "rewardGold": 320,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q065",
+      "name": "Missão Secundária 65",
+      "category": "Side",
+      "description": "Missão 65 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3250,
+      "rewardGold": 325,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q066",
+      "name": "Missão Secundária 66",
+      "category": "Side",
+      "description": "Missão 66 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3300,
+      "rewardGold": 330,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q067",
+      "name": "Missão Secundária 67",
+      "category": "Side",
+      "description": "Missão 67 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3350,
+      "rewardGold": 335,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q068",
+      "name": "Missão Secundária 68",
+      "category": "Side",
+      "description": "Missão 68 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3400,
+      "rewardGold": 340,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q069",
+      "name": "Missão Secundária 69",
+      "category": "Side",
+      "description": "Missão 69 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3450,
+      "rewardGold": 345,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q070",
+      "name": "Missão Secundária 70",
+      "category": "Side",
+      "description": "Missão 70 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3500,
+      "rewardGold": 350,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q071",
+      "name": "Missão Secundária 71",
+      "category": "Side",
+      "description": "Missão 71 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3550,
+      "rewardGold": 355,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q072",
+      "name": "Missão Secundária 72",
+      "category": "Side",
+      "description": "Missão 72 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3600,
+      "rewardGold": 360,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q073",
+      "name": "Missão Secundária 73",
+      "category": "Side",
+      "description": "Missão 73 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3650,
+      "rewardGold": 365,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q074",
+      "name": "Missão Secundária 74",
+      "category": "Side",
+      "description": "Missão 74 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3700,
+      "rewardGold": 370,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q075",
+      "name": "Missão Secundária 75",
+      "category": "Side",
+      "description": "Missão 75 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3750,
+      "rewardGold": 375,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q076",
+      "name": "Missão Secundária 76",
+      "category": "Side",
+      "description": "Missão 76 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3800,
+      "rewardGold": 380,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q077",
+      "name": "Missão Secundária 77",
+      "category": "Side",
+      "description": "Missão 77 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3850,
+      "rewardGold": 385,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q078",
+      "name": "Missão Secundária 78",
+      "category": "Side",
+      "description": "Missão 78 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3900,
+      "rewardGold": 390,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q079",
+      "name": "Missão Secundária 79",
+      "category": "Side",
+      "description": "Missão 79 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 3950,
+      "rewardGold": 395,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q080",
+      "name": "Missão Secundária 80",
+      "category": "Side",
+      "description": "Missão 80 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4000,
+      "rewardGold": 400,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q081",
+      "name": "Missão Secundária 81",
+      "category": "Side",
+      "description": "Missão 81 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4050,
+      "rewardGold": 405,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q082",
+      "name": "Missão Secundária 82",
+      "category": "Side",
+      "description": "Missão 82 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4100,
+      "rewardGold": 410,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q083",
+      "name": "Missão Secundária 83",
+      "category": "Side",
+      "description": "Missão 83 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4150,
+      "rewardGold": 415,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q084",
+      "name": "Missão Secundária 84",
+      "category": "Side",
+      "description": "Missão 84 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4200,
+      "rewardGold": 420,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q085",
+      "name": "Missão Secundária 85",
+      "category": "Side",
+      "description": "Missão 85 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4250,
+      "rewardGold": 425,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q086",
+      "name": "Missão Secundária 86",
+      "category": "Side",
+      "description": "Missão 86 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4300,
+      "rewardGold": 430,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q087",
+      "name": "Missão Secundária 87",
+      "category": "Side",
+      "description": "Missão 87 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4350,
+      "rewardGold": 435,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q088",
+      "name": "Missão Secundária 88",
+      "category": "Side",
+      "description": "Missão 88 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4400,
+      "rewardGold": 440,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q089",
+      "name": "Missão Secundária 89",
+      "category": "Side",
+      "description": "Missão 89 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4450,
+      "rewardGold": 445,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q090",
+      "name": "Missão Secundária 90",
+      "category": "Side",
+      "description": "Missão 90 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4500,
+      "rewardGold": 450,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q091",
+      "name": "Missão Secundária 91",
+      "category": "Side",
+      "description": "Missão 91 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4550,
+      "rewardGold": 455,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q092",
+      "name": "Missão Secundária 92",
+      "category": "Side",
+      "description": "Missão 92 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4600,
+      "rewardGold": 460,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q093",
+      "name": "Missão Secundária 93",
+      "category": "Side",
+      "description": "Missão 93 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4650,
+      "rewardGold": 465,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q094",
+      "name": "Missão Secundária 94",
+      "category": "Side",
+      "description": "Missão 94 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4700,
+      "rewardGold": 470,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q095",
+      "name": "Missão Secundária 95",
+      "category": "Side",
+      "description": "Missão 95 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4750,
+      "rewardGold": 475,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q096",
+      "name": "Missão Secundária 96",
+      "category": "Side",
+      "description": "Missão 96 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4800,
+      "rewardGold": 480,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q097",
+      "name": "Missão Secundária 97",
+      "category": "Side",
+      "description": "Missão 97 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4850,
+      "rewardGold": 485,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q098",
+      "name": "Missão Secundária 98",
+      "category": "Side",
+      "description": "Missão 98 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4900,
+      "rewardGold": 490,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q099",
+      "name": "Missão Secundária 99",
+      "category": "Side",
+      "description": "Missão 99 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 4950,
+      "rewardGold": 495,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    },
+    {
+      "id": "Q100",
+      "name": "Missão Secundária 100",
+      "category": "Side",
+      "description": "Missão 100 de Aetherion.",
+      "objectives": [
+        {
+          "description": "Complete o objetivo",
+          "requiredCount": 1,
+          "currentCount": 0,
+          "isCompleted": false,
+          "type": "interact"
+        }
+      ],
+      "rewardXP": 5000,
+      "rewardGold": 500,
+      "rewardItems": [],
+      "prerequisites": [],
+      "questGiverNPC": "",
+      "location": ""
+    }
+  ]
+}

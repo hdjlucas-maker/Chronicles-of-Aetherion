@@ -1,0 +1,2346 @@
+{
+  "npcs": [
+    {
+      "id": "npc_aldric",
+      "name": "Rei Aldric",
+      "profession": "Rei",
+      "location": "Trono de Valdoria",
+      "kingdom": "k01",
+      "greeting": "Bem-vindo, aventureiro. Aetherion precisa de heróis como você.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Sou o Rei Aldric de Valdoria. Malachar ameaça nosso reino. Você pode nos ajudar?",
+          "responses": [
+            {
+              "text": "Sim, estou pronto para ajudar.",
+              "nextNodeId": "quest_offer",
+              "effects": []
+            },
+            {
+              "text": "Preciso de mais informações.",
+              "nextNodeId": "info",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "quest_offer",
+          "text": "Excelente! Primeiro, precisamos eliminar os soldados corrompidos que cercam a cidade.",
+          "responses": [
+            {
+              "text": "Aceito a missão.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Qual é a recompensa?",
+              "nextNodeId": "reward",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "info",
+          "text": "Malachar surgiu das profundezas há décadas. Seu exército cresce a cada dia. As relíquias dos Sábios são nossa única esperança.",
+          "responses": [
+            {
+              "text": "Entendo. Vou ajudar.",
+              "nextNodeId": "quest_offer",
+              "effects": []
+            },
+            {
+              "text": "Onde estão as relíquias?",
+              "nextNodeId": "relics",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "relics",
+          "text": "Os Sábios espalharam as relíquias pelo mundo antes de desaparecerem. Cada uma está protegida por um guardião poderoso.",
+          "responses": [
+            {
+              "text": "Vou encontrá-las.",
+              "nextNodeId": "quest_offer",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "reward",
+          "text": "A gratidão de Valdoria e ouro suficiente para equipar um exército.",
+          "responses": [
+            {
+              "text": "Aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Que os deuses guiem seus passos, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Volte quando estiver pronto. Valdoria aguarda.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_gareth",
+      "name": "Ancião Gareth",
+      "profession": "Ancião",
+      "location": "Ruínas do Despertar",
+      "kingdom": "k01",
+      "greeting": "Você acordou! Graças aos deuses. Eu sabia que você viria.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Você não se lembra de mim, mas eu o conheço. Você é o herói das profecias.",
+          "responses": [
+            {
+              "text": "Quem sou eu?",
+              "nextNodeId": "identity",
+              "effects": []
+            },
+            {
+              "text": "Que profecias?",
+              "nextNodeId": "prophecy",
+              "effects": []
+            },
+            {
+              "text": "Onde estou?",
+              "nextNodeId": "location",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "identity",
+          "text": "Sua memória foi apagada por Malachar quando ele o derrotou. Mas você sobreviveu. Isso é o que importa.",
+          "responses": [
+            {
+              "text": "Como recupero minha memória?",
+              "nextNodeId": "memory",
+              "effects": []
+            },
+            {
+              "text": "O que devo fazer agora?",
+              "nextNodeId": "quest",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "prophecy",
+          "text": "'Quando as trevas cobrirem Aetherion, um herói sem memória despertará para reunir as relíquias e derrotar o Senhor das Trevas.'",
+          "responses": [
+            {
+              "text": "Essa profecia fala de mim?",
+              "nextNodeId": "identity",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "location",
+          "text": "Você está nas Ruínas do Despertar, ao norte de Valdoria. Este lugar foi onde os Sábios realizaram o último ritual.",
+          "responses": [
+            {
+              "text": "O que aconteceu aqui?",
+              "nextNodeId": "history",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "history",
+          "text": "Os Sábios tentaram selar Malachar aqui. Quase conseguiram. Mas ele era poderoso demais. Eles espalharam as relíquias e desapareceram.",
+          "responses": [
+            {
+              "text": "Onde estão as relíquias?",
+              "nextNodeId": "relics",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "relics",
+          "text": "A primeira está nas Ruínas Antigas ao leste. Mas cuidado — um guardião poderoso a protege.",
+          "responses": [
+            {
+              "text": "Vou encontrá-la.",
+              "nextNodeId": "quest",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "memory",
+          "text": "As relíquias podem restaurar sua memória. Cada uma que você encontrar revelará um fragmento do passado.",
+          "responses": [
+            {
+              "text": "Entendo. Vou começar.",
+              "nextNodeId": "quest",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "quest",
+          "text": "Vá para as Ruínas Antigas. Encontre a primeira relíquia. E que os Sábios guiem seu caminho.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_durgin",
+      "name": "Rei Durgin",
+      "profession": "Rei Anão",
+      "location": "Grande Forja, Deepholm",
+      "kingdom": "k03",
+      "greeting": "Hmm. Um humano na Grande Forja. Deve ser importante.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Sou Durgin, Alto Rei de Ironforge. O que traz um humano às nossas forjas?",
+          "responses": [
+            {
+              "text": "Preciso forjar uma arma sagrada.",
+              "nextNodeId": "forge",
+              "effects": []
+            },
+            {
+              "text": "Vim em nome do Rei Aldric.",
+              "nextNodeId": "aldric",
+              "effects": []
+            },
+            {
+              "text": "Só estou explorando.",
+              "nextNodeId": "explore",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "forge",
+          "text": "Uma arma sagrada? Isso requer Mithril e o fogo do Coração da Montanha. Não é tarefa simples.",
+          "responses": [
+            {
+              "text": "Posso conseguir o Mithril.",
+              "nextNodeId": "mithril",
+              "effects": []
+            },
+            {
+              "text": "Quanto custará?",
+              "nextNodeId": "cost",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "aldric",
+          "text": "Aldric é um bom rei. Se ele enviou você, deve ser sério. O que precisa?",
+          "responses": [
+            {
+              "text": "Preciso forjar uma arma sagrada.",
+              "nextNodeId": "forge",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "mithril",
+          "text": "Há Mithril nas Minas Profundas, mas estão infestadas de criaturas corrompidas. Se você limpar as minas, teremos o material.",
+          "responses": [
+            {
+              "text": "Aceito o desafio.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "cost",
+          "text": "Para um aliado de Valdoria? Apenas os materiais. Os anões honram seus aliados.",
+          "responses": [
+            {
+              "text": "Obrigado, Rei Durgin.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "explore",
+          "text": "Explore à vontade. Mas não toque nas forjas sem permissão.",
+          "responses": []
+        },
+        {
+          "nodeId": "accept",
+          "text": "Bom. Volte com o Mithril e forjaremos algo digno de um herói.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_aelindra",
+      "name": "Rainha Aelindra",
+      "profession": "Rainha Elfa",
+      "location": "Moongrove, Sylvara",
+      "kingdom": "k04",
+      "greeting": "Aventureiro humano. Raramente recebemos visitantes. O que traz você a Sylvara?",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Sou Aelindra, Rainha de Sylvara. Os elfos vivem em paz aqui, longe das guerras dos humanos.",
+          "responses": [
+            {
+              "text": "Preciso de sua ajuda contra Malachar.",
+              "nextNodeId": "malachar",
+              "effects": []
+            },
+            {
+              "text": "Onde está a relíquia da floresta?",
+              "nextNodeId": "relic",
+              "effects": []
+            },
+            {
+              "text": "Vim aprender sobre magia élfica.",
+              "nextNodeId": "magic",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "malachar",
+          "text": "Malachar... Sim. Sentimos sua corrupção avançando. As árvores choram. Os animais fogem.",
+          "responses": [
+            {
+              "text": "Você vai nos ajudar?",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "O que os elfos sabem sobre ele?",
+              "nextNodeId": "lore",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Os elfos não guerreiam. Mas podemos guiar você pela Floresta Encantada e revelar onde a relíquia está escondida.",
+          "responses": [
+            {
+              "text": "Aceito sua ajuda.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "relic",
+          "text": "A relíquia está no Coração da Floresta. Mas o Guardião da Floresta não deixa ninguém passar sem provar seu valor.",
+          "responses": [
+            {
+              "text": "Como provar meu valor?",
+              "nextNodeId": "trial",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "trial",
+          "text": "Complete o Ritual da Floresta. Plante uma semente sagrada no local que eu indicar e regue-a com água do Rio Lunar.",
+          "responses": [
+            {
+              "text": "Farei isso.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "lore",
+          "text": "Malachar era um mago humano que buscou poder além dos limites. Ele abriu um portal para as Trevas e foi consumido por elas.",
+          "responses": [
+            {
+              "text": "Então ele era humano?",
+              "nextNodeId": "human",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "human",
+          "text": "Era. Agora é algo mais. Algo que não deveria existir.",
+          "responses": [
+            {
+              "text": "Vou pará-lo.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "magic",
+          "text": "A magia élfica vem da natureza. Não pode ser ensinada — apenas sentida.",
+          "responses": []
+        },
+        {
+          "nodeId": "accept",
+          "text": "Que a floresta proteja seus passos, aventureiro.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_zephyr",
+      "name": "Arquimago Zephyr",
+      "profession": "Arquimago",
+      "location": "Torre de Cristal, Skyhaven",
+      "kingdom": "k11",
+      "greeting": "Ah, um visitante! Raramente alguém chega até Skyhaven sem convite.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Sou Zephyr, Arquimago do Círculo. Skyhaven flutua acima das guerras do mundo por uma razão.",
+          "responses": [
+            {
+              "text": "Preciso de sua ajuda para decifrar as relíquias.",
+              "nextNodeId": "relics",
+              "effects": []
+            },
+            {
+              "text": "O que é o Círculo dos Magos?",
+              "nextNodeId": "circle",
+              "effects": []
+            },
+            {
+              "text": "Onde está a Câmara dos Sábios?",
+              "nextNodeId": "chamber",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "relics",
+          "text": "As relíquias dos Sábios... Sim. Eu as estudei por décadas. Cada uma contém um fragmento do poder original de Aetherion.",
+          "responses": [
+            {
+              "text": "Como usá-las contra Malachar?",
+              "nextNodeId": "use",
+              "effects": []
+            },
+            {
+              "text": "Onde estão todas?",
+              "nextNodeId": "locations",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "use",
+          "text": "Juntas, as 8 relíquias podem realizar o Ritual de Selamento — o mesmo que os Sábios tentaram. Mas desta vez, com um herói para canalizá-las.",
+          "responses": [
+            {
+              "text": "Eu serei esse herói.",
+              "nextNodeId": "hero",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "circle",
+          "text": "O Círculo dos Magos preserva o conhecimento arcano. Somos os guardiões do que os Sábios deixaram para trás.",
+          "responses": [
+            {
+              "text": "Vocês sabem onde estão as relíquias?",
+              "nextNodeId": "locations",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "locations",
+          "text": "Sei a localização de três. As outras estão espalhadas pelos reinos. Você precisará viajar muito.",
+          "responses": [
+            {
+              "text": "Diga-me onde estão.",
+              "nextNodeId": "relics",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "chamber",
+          "text": "A Câmara dos Sábios está escondida sob Skyhaven. Mas está protegida por enigmas que apenas os dignos podem resolver.",
+          "responses": [
+            {
+              "text": "Quero tentar.",
+              "nextNodeId": "trial",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "trial",
+          "text": "Prove que é digno passando pelo Teste Arcano. Três enigmas. Sem magia. Apenas mente.",
+          "responses": [
+            {
+              "text": "Aceito o desafio.",
+              "nextNodeId": "accept",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "hero",
+          "text": "Então passe pelo Teste Arcano primeiro. Preciso ter certeza de que você é o herói das profecias.",
+          "responses": [
+            {
+              "text": "Estou pronto.",
+              "nextNodeId": "trial",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Bem. Venha quando estiver pronto para o teste.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_06",
+      "name": "NPC 6",
+      "profession": "Minerador",
+      "location": "Localização 6",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 6.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_07",
+      "name": "NPC 7",
+      "profession": "Carpinteiro",
+      "location": "Localização 7",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 7.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_08",
+      "name": "NPC 8",
+      "profession": "Alquimista",
+      "location": "Localização 8",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 8.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_09",
+      "name": "NPC 9",
+      "profession": "Druida",
+      "location": "Localização 9",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 9.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_10",
+      "name": "NPC 10",
+      "profession": "Ferreiro",
+      "location": "Localização 10",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 10.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_11",
+      "name": "NPC 11",
+      "profession": "Comerciante",
+      "location": "Localização 11",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 11.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_12",
+      "name": "NPC 12",
+      "profession": "Guarda",
+      "location": "Localização 12",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 12.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_13",
+      "name": "NPC 13",
+      "profession": "Fazendeiro",
+      "location": "Localização 13",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 13.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_14",
+      "name": "NPC 14",
+      "profession": "Curandeiro",
+      "location": "Localização 14",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 14.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_15",
+      "name": "NPC 15",
+      "profession": "Pescador",
+      "location": "Localização 15",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 15.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_16",
+      "name": "NPC 16",
+      "profession": "Minerador",
+      "location": "Localização 16",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 16.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_17",
+      "name": "NPC 17",
+      "profession": "Carpinteiro",
+      "location": "Localização 17",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 17.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_18",
+      "name": "NPC 18",
+      "profession": "Alquimista",
+      "location": "Localização 18",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 18.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_19",
+      "name": "NPC 19",
+      "profession": "Druida",
+      "location": "Localização 19",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 19.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_20",
+      "name": "NPC 20",
+      "profession": "Ferreiro",
+      "location": "Localização 20",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 20.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_21",
+      "name": "NPC 21",
+      "profession": "Comerciante",
+      "location": "Localização 21",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 21.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_22",
+      "name": "NPC 22",
+      "profession": "Guarda",
+      "location": "Localização 22",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 22.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_23",
+      "name": "NPC 23",
+      "profession": "Fazendeiro",
+      "location": "Localização 23",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 23.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_24",
+      "name": "NPC 24",
+      "profession": "Curandeiro",
+      "location": "Localização 24",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 24.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_25",
+      "name": "NPC 25",
+      "profession": "Pescador",
+      "location": "Localização 25",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 25.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_26",
+      "name": "NPC 26",
+      "profession": "Minerador",
+      "location": "Localização 26",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 26.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_27",
+      "name": "NPC 27",
+      "profession": "Carpinteiro",
+      "location": "Localização 27",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 27.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_28",
+      "name": "NPC 28",
+      "profession": "Alquimista",
+      "location": "Localização 28",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 28.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_29",
+      "name": "NPC 29",
+      "profession": "Druida",
+      "location": "Localização 29",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 29.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_30",
+      "name": "NPC 30",
+      "profession": "Ferreiro",
+      "location": "Localização 30",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 30.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_31",
+      "name": "NPC 31",
+      "profession": "Comerciante",
+      "location": "Localização 31",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 31.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_32",
+      "name": "NPC 32",
+      "profession": "Guarda",
+      "location": "Localização 32",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 32.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_33",
+      "name": "NPC 33",
+      "profession": "Fazendeiro",
+      "location": "Localização 33",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 33.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_34",
+      "name": "NPC 34",
+      "profession": "Curandeiro",
+      "location": "Localização 34",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 34.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_35",
+      "name": "NPC 35",
+      "profession": "Pescador",
+      "location": "Localização 35",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 35.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_36",
+      "name": "NPC 36",
+      "profession": "Minerador",
+      "location": "Localização 36",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 36.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_37",
+      "name": "NPC 37",
+      "profession": "Carpinteiro",
+      "location": "Localização 37",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 37.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_38",
+      "name": "NPC 38",
+      "profession": "Alquimista",
+      "location": "Localização 38",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 38.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_39",
+      "name": "NPC 39",
+      "profession": "Druida",
+      "location": "Localização 39",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 39.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    },
+    {
+      "id": "npc_40",
+      "name": "NPC 40",
+      "profession": "Ferreiro",
+      "location": "Localização 40",
+      "kingdom": "k01",
+      "greeting": "Olá, aventureiro! Sou o NPC número 40.",
+      "dialogueNodes": [
+        {
+          "nodeId": "start",
+          "text": "Bem-vindo! Posso ajudar você com algo?",
+          "responses": [
+            {
+              "text": "Sim, preciso de ajuda.",
+              "nextNodeId": "help",
+              "effects": []
+            },
+            {
+              "text": "Não, obrigado.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "help",
+          "text": "Claro! Tenho uma tarefa que precisa ser feita. Você toparia?",
+          "responses": [
+            {
+              "text": "Sim, aceito.",
+              "nextNodeId": "accept",
+              "effects": []
+            },
+            {
+              "text": "Não agora.",
+              "nextNodeId": "farewell",
+              "effects": []
+            }
+          ]
+        },
+        {
+          "nodeId": "accept",
+          "text": "Ótimo! Boa sorte, aventureiro.",
+          "responses": []
+        },
+        {
+          "nodeId": "farewell",
+          "text": "Até logo, aventureiro. Cuide-se.",
+          "responses": []
+        }
+      ]
+    }
+  ]
+}
